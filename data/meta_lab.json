@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:09:49.575874+00:00",
+  "generated_at": "2026-11-28T22:17:20.325051+00:00",
   "game": "SMITE 2",
   "disclaimer": "Kit + patch model \u2014 not live win rates. Staples/coverage reflect algorithm recommended paths; flex chips are situational swaps.",
   "flex_catalog": {
@@ -3651,6 +3651,11 @@
           "pct": 45.8
         },
         {
+          "name": "Eye of the Storm",
+          "paths": 10,
+          "pct": 41.7
+        },
+        {
           "name": "Qin's Blade",
           "paths": 10,
           "pct": 41.7
@@ -3661,17 +3666,12 @@
           "pct": 41.7
         },
         {
-          "name": "Eye of the Storm",
-          "paths": 10,
-          "pct": 41.7
-        },
-        {
           "name": "The Cosmic Horror",
           "paths": 5,
           "pct": 20.8
         },
         {
-          "name": "Book of Thoth",
+          "name": "Spear of Desolation",
           "paths": 5,
           "pct": 20.8
         },
@@ -3681,7 +3681,7 @@
           "pct": 20.8
         },
         {
-          "name": "Spear of Desolation",
+          "name": "Book of Thoth",
           "paths": 5,
           "pct": 20.8
         },
@@ -3771,12 +3771,12 @@
           "pct": 14.8
         },
         {
-          "name": "Polynomicon",
+          "name": "Dreamer's Idol",
           "paths": 2,
           "pct": 7.4
         },
         {
-          "name": "Dreamer's Idol",
+          "name": "Polynomicon",
           "paths": 2,
           "pct": 7.4
         },
@@ -3796,12 +3796,12 @@
           "pct": 95.7
         },
         {
-          "name": "Hydra's Lament",
+          "name": "The Crusher",
           "paths": 21,
           "pct": 91.3
         },
         {
-          "name": "The Crusher",
+          "name": "Hydra's Lament",
           "paths": 21,
           "pct": 91.3
         },
@@ -3846,22 +3846,22 @@
           "pct": 13.0
         },
         {
-          "name": "Spear Of The Magus",
-          "paths": 1,
-          "pct": 4.3
-        },
-        {
-          "name": "Rod of Tahuti",
-          "paths": 1,
-          "pct": 4.3
-        },
-        {
           "name": "Soul Gem",
           "paths": 1,
           "pct": 4.3
         },
         {
+          "name": "The Cosmic Horror",
+          "paths": 1,
+          "pct": 4.3
+        },
+        {
           "name": "Spear of Desolation",
+          "paths": 1,
+          "pct": 4.3
+        },
+        {
+          "name": "Book of Thoth",
           "paths": 1,
           "pct": 4.3
         }
@@ -4303,8 +4303,8 @@
           "missing_sample": [
             "Ne Zha",
             "Tsukuyomi",
-            "Mordred",
             "Awilix",
+            "Mordred",
             "Ratatoskr",
             "Fenrir",
             "Odin",
@@ -4323,8 +4323,8 @@
           "missing_sample": [
             "Ne Zha",
             "Tsukuyomi",
-            "Mordred",
             "Awilix",
+            "Mordred",
             "Ratatoskr",
             "Fenrir",
             "Odin",
@@ -4352,14 +4352,14 @@
           ]
         },
         {
-          "god": "Mordred",
+          "god": "Awilix",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Awilix",
+          "god": "Mordred",
           "missing": [
             "heal",
             "tanks_hp"
@@ -5984,9 +5984,9 @@
           "trajectory": "rising",
           "recent_5_score": 2.4382377774603654,
           "recent_10_score": 2.4382377774603654,
-          "net_weighted_score": 2.322730319638654,
+          "net_weighted_score": 2.211367979871112,
           "buff_events": 4,
-          "nerf_events": 6,
+          "nerf_events": 7,
           "last_patch": "SMITE 2 Open Beta 48",
           "last_direction": "neutral",
           "patches_touched": 12
@@ -6937,7 +6937,7 @@
         {
           "name": "Hou Yi",
           "rank": 4,
-          "score": 65.4
+          "score": 65.2
         },
         {
           "name": "Sol",
@@ -6996,7 +6996,7 @@
         {
           "name": "Kukulkan",
           "rank": 6,
-          "score": 64.8
+          "score": 65.0
         },
         {
           "name": "Merlin",
@@ -7036,16 +7036,16 @@
           "score": 61.4
         },
         {
-          "name": "Mordred",
+          "name": "Awilix",
           "rank": 3,
-          "score": 59.7
+          "score": 59.8
         }
       ],
       "a_tier": [
         {
-          "name": "Awilix",
+          "name": "Mordred",
           "rank": 4,
-          "score": 59.6
+          "score": 59.7
         },
         {
           "name": "Ratatoskr",
@@ -7181,9 +7181,9 @@
     }
   },
   "weekly_themes": [
-    "Secret kit \u2192 item cheeses: Fresh Featured slate. These paths lean on kit text most players skip \u2014 Shield Bash scaling off both prots, ferry Max HP, Retribution reflect, Frost Breath stun stretch. Tap a chip for the short version.",
-    "Looking stronger: Bellona, Bellona, Charon, Nemesis, Ymir.",
-    "Items worth a look: Gauntlet of Thebes, Contagion, Hide of the Nemean Lion, Ethereal Staff, Mystical Mail.",
+    "Secret kit \u2192 item cheeses (new slate): Totally new Featured set \u2014 no Bellona/Charon/Nemesis/Ymir leftovers. Permanent Chronos INT, Chaac Rain Dampening, Poseidon Trident BAD, Ganesha permanent CDR, Mulan mastery stats.",
+    "Looking stronger: Chronos, Chaac, Poseidon, Ganesha, Hua Mulan.",
+    "Items worth a look: Book of Thoth, Chronos' Pendant, Breastplate of Valor / Genji's Guard, Alchemist Coat / Radiant Bulwark, Mantle Of Discord.",
     "Support paths under-buy anti-crit (Spectral on ~8.0% of recs) \u2014 flex Spectral almost every game.",
     "Support/Solo anti-heal is rare in defaults (~20.0% support) \u2014 Stygian/Brawler's is a live flex.",
     "Gods rising (r5 patch): Hachiman, Ne Zha, Ah Puch, Chronos.",
@@ -7193,66 +7193,66 @@
   "patch_overview": {
     "current_patch": "OB47",
     "current_patch_title": "The Night Update",
-    "headline": "Secret kit \u2192 item cheeses",
-    "summary": "Fresh Featured slate. These paths lean on kit text most players skip \u2014 Shield Bash scaling off both prots, ferry Max HP, Retribution reflect, Frost Breath stun stretch. Tap a chip for the short version.",
-    "disclaimer": "Guided cheese ideas from kit text and our build model \u2014 not a ranked copy-paste list. Try them, then keep what feels real.",
+    "headline": "Secret kit \u2192 item cheeses (new slate)",
+    "summary": "Totally new Featured set \u2014 no Bellona/Charon/Nemesis/Ymir leftovers. Permanent Chronos INT, Chaac Rain Dampening, Poseidon Trident BAD, Ganesha permanent CDR, Mulan mastery stats.",
+    "disclaimer": "Guided cheese from kit text. Try them; keep what feels real in-game.",
     "gods": [
       {
-        "name": "Bellona",
-        "role": "Solo",
+        "name": "Chronos",
+        "role": "Mid",
         "lean": "up",
-        "why": "Shield Bash damage and block reflect both scale with Physical and Magical Protection. Stack Thebes / Contagion / Nemean and max Bash \u2014 not Bludgeon."
+        "why": "Time Lord stacks permanent Intelligence. Accelerate and Time Rift also grow forever. Play for the long bank."
       },
       {
-        "name": "Bellona",
-        "role": "Support (Vindication)",
-        "lean": "up",
-        "why": "Aspect of Vindication shares block stacks and Scourge heals with nearby allies. Same prot-scaled Bash, duo peel job."
-      },
-      {
-        "name": "Charon",
+        "name": "Chaac",
         "role": "Solo",
         "lean": "up",
-        "why": "Ferry stacks cash into permanent Max Health when you back. Ethereal and Leviathan turn that bank into a real Solo shell."
+        "why": "Rain Dance heals and provides Dampening. Fight in your rain; flex Alchemist/Bulwark into heavy CC."
       },
       {
-        "name": "Nemesis",
-        "role": "Solo",
+        "name": "Poseidon",
+        "role": "Mid (Trident)",
         "lean": "up",
-        "why": "Retribution shield scales with Max HP and reflects while it holds. Contagion + Nemean make the Solo brick wall bite back."
+        "why": "Aspect of the Trident makes abilities deal extra Basic Attack damage. Mage core with a hybrid AS flex."
       },
       {
-        "name": "Ymir",
+        "name": "Ganesha",
+        "role": "Support (Triumphant)",
+        "lean": "up",
+        "why": "Each god kill grants permanent Cooldown Rate. Take finishes \u2014 your buttons get faster all game."
+      },
+      {
+        "name": "Hua Mulan",
         "role": "Solo",
         "lean": "up",
-        "why": "Frost Breath stun gains duration from Item Protections. Valor / Genji / Thebes are your damage budget."
+        "why": "Mastered abilities permanently grant Strength or Protections. Solo lane is where you live long enough to finish the tracks."
       }
     ],
     "items": [
       {
-        "name": "Gauntlet of Thebes",
+        "name": "Book of Thoth",
         "lean": "up",
-        "why": "Assist stacks of Health and both prot types \u2014 fuels Bellona Bash, Ymir stun stretch, and Nemesis Max-HP shields."
+        "why": "Chronos permanent INT and Poseidon\u2019s mage floor both want a real Intelligence bank."
       },
       {
-        "name": "Contagion",
+        "name": "Chronos' Pendant",
         "lean": "up",
-        "why": "Huge Max HP plus anti-heal. Shows up on almost every cheese path that wants to sit in melee and punish."
+        "why": "Cooldown for Poseidon Trident uptime and anyone stacking casts for permanent effects."
       },
       {
-        "name": "Hide of the Nemean Lion",
+        "name": "Breastplate of Valor / Genji's Guard",
         "lean": "up",
-        "why": "Reflect partner for Bellona block and Nemesis Retribution \u2014 stack thorns on thorns."
+        "why": "CDR shells that stack with Ganesha Triumphant\u2019s permanent Cooldown Rate."
       },
       {
-        "name": "Ethereal Staff",
+        "name": "Alchemist Coat / Radiant Bulwark",
         "lean": "up",
-        "why": "Turns Max HP into magical power and steals health. Charon's ferry bank and Nemesis shield both love it."
+        "why": "Dampening/tenacity flexes that ride Chaac\u2019s Rain Dance damp field."
       },
       {
-        "name": "Mystical Mail",
+        "name": "Mantle Of Discord",
         "lean": "up",
-        "why": "Aura damage while you body-block \u2014 pairs with every reflect / bash / breath melee plan."
+        "why": "Tenacity on Mulan Solo so mastery fights don\u2019t end on the first stun."
       }
     ]
   }

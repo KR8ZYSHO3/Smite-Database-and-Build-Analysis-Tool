@@ -1,209 +1,209 @@
 {
   "title": "Featured Builds",
-  "blurb": "Brand-new secret kit→item cheeses — abilities that secretly scale off protections, Max HP, or ferry stacks. Plain English on what the kit does, why the items are there, and how to play them.",
+  "blurb": "Brand-new secret kit→item cheeses — permanent stacks, Dampening, Basic-Attack ability damage, and mastery snowballs. None of these were Featured before.",
   "builds": [
     {
-      "id": "bellona-solo-shield-bash",
-      "god": "Bellona",
-      "role": "Solo",
+      "id": "chronos-mid-permanent-int",
+      "god": "Chronos",
+      "role": "Mid",
       "aspect": null,
       "patch": "CHEESE",
-      "patch_label": "Secret · Shield Bash prots",
-      "headline": "Shield Bash eats protections",
-      "tagline": "Bash damage and block reflect both scale off Physical AND Magical Protection — buy tank items that hit back.",
-      "hook_label": "Secret · bash + reflect scale with both prots",
-      "ability_plain": "Base Bellona (no aspect). Shield Bash dashes in, slows, and deals damage that scales 50% Strength plus 30% Physical and Magical Protection. While blocking, you reflect 25% of damage blocked plus 7% of both prot types. Scourge heals scale off Physical Protection. Eagle's Rally buffs also scale off protections. Most players max Bludgeon and build assassin items — this path maxes Bash and stacks Thebes / Contagion / Nemean / Mystical so every block and bash gets meaner.",
-      "playstyle": "Warrior's Axe into Mystical for lane aura. Shifter and Thebes grow the prot pool. Contagion and Nemean make the block window disgusting. Midgardian slows people who keep swinging. Level ult when you can, then max Shield Bash (1), then Scourge (3), Bludgeon last. Trade after you have a couple prot items — early Axe bash is fine; late Contagion bash should chunk.",
-      "starter_why": "Warrior's Axe — Solo pressure while you rush the prot shell that feeds Bash.",
-      "relics_why": "Beads and Aegis — live through the block window so reflect and Bash land.",
+      "patch_label": "Secret · permanent Intelligence",
+      "headline": "Time Lord permanent INT bank",
+      "tagline": "Stacks of permanent Intelligence over the match — plus Accelerate and Time Rift that also grow forever.",
+      "hook_label": "Secret · permanent INT / AS / Rift damage",
+      "ability_plain": "Base Chronos (no Relativity). Time Lord gives permanent Intelligence stacks as the match goes on — up to a huge INT bank if the game lasts. Accelerate can add more permanent Intelligence and permanent Attack Speed per stack. Time Rift permanently increases its own damage every time it hits an enemy god. Most people treat him like a normal Thoth Mid. The secret is playing for the snowball: live, hit Rifts, Accelerate on cooldown, and let the permanent stats take over.",
+      "playstyle": "Conduit into Book of Thoth so the permanent INT has a home. Spear of Desolation and Cosmic Horror punch through once you’re stacked. Soul Reaver finishes fat targets. Prophetic for a little shell; Totem late for execute. Skills 4 > 1 > 3 > 2. Don’t throw your life — every death slows the permanent bank. Hit gods with Rift whenever it’s free.",
+      "starter_why": "Conduit Gem — Mid starter into the Thoth bank that multiplies permanent INT.",
+      "relics_why": "Beads and Aegis — Chronos needs to live long enough for Time Lord to matter.",
       "item_why": [
         {
-          "match": "mystical",
-          "why": "Aura damage while you sit in their face — and more Magical Protection for Bash scaling."
+          "match": "thoth",
+          "why": "Huge Intelligence item — every permanent Time Lord stack makes Thoth hit harder."
         },
         {
-          "match": "shifter",
-          "why": "Adaptive power/prots while you stack — keeps lane pressure without going glass."
+          "match": "desolation",
+          "why": "Flat pen and power so Rifts and Stop Time actually chunk once you’re stacked."
         },
         {
-          "match": "thebes",
-          "why": "Assist stacks of Health and both prot types — the exact stats Bash and reflect read."
+          "match": "cosmic",
+          "why": "More pen and burst after the permanent INT is online."
         },
         {
-          "match": "midgardian",
-          "why": "Slow people who auto you during the block so reflect keeps ticking."
-        },
-        {
-          "match": "contagion",
-          "why": "Huge Max HP plus anti-heal — more body for Bash trades and less enemy sustain."
-        },
-        {
-          "match": "nemean",
-          "why": "Classic reflect partner. Stacks with Shield Bash's blocked-damage reflect."
-        }
-      ]
-    },
-    {
-      "id": "bellona-vindication-support",
-      "god": "Bellona",
-      "role": "Support",
-      "aspect": "Aspect of Vindication",
-      "patch": "CHEESE",
-      "patch_label": "Secret · shared block stacks",
-      "headline": "Shared Shield Bash Support",
-      "tagline": "Same prot-scaled Bash — and allies get your block stacks and Scourge heals too.",
-      "hook_label": "Aspect · shared blocks + Scourge heal",
-      "ability_plain": "Aspect of Vindication is the Shield Bash Support aspect. Bludgeon loses bonus Final Slam damage. In exchange, whenever you gain block stacks (Sword and Shield) or heal from Scourge, nearby allied gods get those benefits too. Shield Bash still scales off both prot types and still reflects. You are a duo peel machine: fat Thebes shell, Bash the diver, share blocks with your Carry, Scourge so both of you heal.",
-      "playstyle": "Selflessness into Thebes. Prophetic for dual prots. Contagion / Mystical / Nemean for the reflect pit. Ethereal steals HP when you tag people. Max Shield Bash first (4 > 1 > 3 > 2). Stay near your Carry so shared blocks and Scourge heals actually land. Beads and Aegis as usual.",
-      "starter_why": "Selflessness — Support gold and shared sustain into the Thebes stack.",
-      "relics_why": "Beads and Aegis — classic Support peel while you Bash and block for two.",
-      "item_why": [
-        {
-          "match": "thebes",
-          "why": "Assist HP/prot stacks — Bash scaling plus a body for shared block windows."
+          "match": "reaver",
+          "why": "Punishes high-HP targets once your permanent bank is real."
         },
         {
           "match": "prophetic",
-          "why": "Both Physical and Magical Protections in one item — Bash and reflect love the dual pool."
+          "why": "Dual prots so you survive rotates — dead Chronos farms zero permanent stacks."
         },
         {
-          "match": "contagion",
-          "why": "Max HP and anti-heal while you and your Carry sit in the shared block pit."
-        },
-        {
-          "match": "mystical",
-          "why": "Aura ticks while you body-block — pairs with reflecting divers."
-        },
-        {
-          "match": "ethereal",
-          "why": "More Max HP and HP steal on ability hits — stay fat after every Bash."
-        },
-        {
-          "match": "nemean",
-          "why": "Extra reflect that stacks with Shield Bash block reflect."
+          "match": "totem",
+          "why": "Late execute when Stop Time + Rift have already softened them."
         }
       ]
     },
     {
-      "id": "charon-solo-ferry-hp",
-      "god": "Charon",
+      "id": "chaac-solo-dampening",
+      "god": "Chaac",
       "role": "Solo",
       "aspect": null,
       "patch": "CHEESE",
-      "patch_label": "Secret · ferry Max HP",
-      "headline": "Ferry into permanent Max HP",
-      "tagline": "Cash ferry stacks at base for permanent Max Health — then Ethereal and Leviathan make the bank real.",
-      "hook_label": "Secret · permanent Max HP from ferry stacks",
-      "ability_plain": "Base Charon (no aspect). His passive builds stacks while you play; when you return to base you lose stacks and gain permanent Max Health from them. Most Mid paths go full glass Thoth. This Solo path buys Shifter, Ethereal, Genji, Leviathan — fat Magical bruiser items — so every ferry cash-in makes you harder to kill and Ethereal steals even more. You are testing whether the HP balloon is real, not copying Mid burst.",
-      "playstyle": "Warrior's Axe. Back often enough to cash ferry stacks — that is the cheese. Shifter for lane, Ethereal to turn Max HP into power and steal, Genji into magical lanes, Leviathan for raw Health. Alchemist softens poke; Draconic late for physical answers. Short trades, bank stacks, come back fatter. Skills 4 > 3 > 1 > 2.",
-      "starter_why": "Warrior's Axe — Solo lane pressure while the ferry HP plan comes online.",
-      "relics_why": "Beads and Aegis — survive the all-in so you can actually back and cash stacks.",
+      "patch_label": "Secret · Rain Dance Dampening",
+      "headline": "Rain Dance is a Dampening aura",
+      "tagline": "His heal storm also gives Dampening — lean into tenacity/damp items and sit in the rain.",
+      "hook_label": "Secret · Rain Dance provides Dampening",
+      "ability_plain": "Base Chaac (not Fulmination — that aspect removes the heal). Rain Dance heals over time and provides Dampening while slowing enemies’ movement and attack speed. Most Solo builds ignore that line and just buy generic warrior items. The cheese is treating Rain Dance like a personal damp field: fight inside your rain, stack protections, and flex Alchemist Coat / Radiant Bulwark / Mantle when the enemy is CC-heavy so their crowd control melts while you heal.",
+      "playstyle": "Warrior's Axe into Prophetic and Shifter for the Solo shell. Genji into mage poke. Eye of the Storm / Wyrmskin / Kinetic for lane answers. Drop Rain Dance on yourself before the trade — heal + Dampening + their AS slow. If they have lots of stun/root, first or second flex into Alchemist or Bulwark even if the default list doesn’t show it. Skills 4 > 2 > 1 > 3.",
+      "starter_why": "Warrior's Axe — Solo pressure while you set up rain trades.",
+      "relics_why": "Beads and Aegis — still bring cleanse; Rain Dance Dampening is bonus, not a full Beads replacement.",
       "item_why": [
         {
-          "match": "shifter",
-          "why": "Adaptive Solo item — power when ahead, prots when poked, while ferry stacks bank."
+          "match": "prophetic",
+          "why": "Dual prots early so you can stand in rain and actually use the Dampening window."
         },
         {
-          "match": "ethereal",
-          "why": "The cheese partner — Max HP into magical power, and steals HP on hits as you grow."
+          "match": "shifter",
+          "why": "Adaptive Solo item — power when winning the rain trade, prots when poked."
         },
         {
           "match": "genji",
-          "why": "Magical protections and cooldown for mage Solos / Mid rotates."
+          "why": "Magical shell + cooldown so Rain Dance is up for every all-in."
         },
         {
-          "match": "alchemist",
-          "why": "Softer ability poke so you can stay in lane long enough to stack ferry."
+          "match": "eye of the storm",
+          "why": "Attack-speed and power answer when you win the damp trade and start swinging."
         },
         {
-          "match": "leviathan",
-          "why": "Huge Health chunk — multiplies every permanent Max HP point you already cashed."
+          "match": "wyrmskin",
+          "why": "Physical shell when the enemy Solo or Jungle is the problem."
         },
         {
-          "match": "draconic",
-          "why": "Physical answer late when the enemy Solo or Jungle is the problem."
+          "match": "kinetic",
+          "why": "More Solo durability so you stay in the rain long enough for heal ticks to matter."
         }
       ]
     },
     {
-      "id": "nemesis-solo-reflect",
-      "god": "Nemesis",
-      "role": "Solo",
-      "aspect": null,
+      "id": "poseidon-trident-mid",
+      "god": "Poseidon",
+      "role": "Mid",
+      "aspect": "Aspect of the Trident",
       "patch": "CHEESE",
-      "patch_label": "Secret · Max-HP shield reflect",
-      "headline": "Retribution Solo brick wall",
-      "tagline": "Max-HP shield that reflects — Contagion and Nemean make their autos pay rent.",
-      "hook_label": "Secret · Max HP shield + damage reflect",
-      "ability_plain": "Base Nemesis Solo. Retribution gives a Health shield that scales with Max Health. While it holds she reflects a chunk of blocked damage and heals from what she blocks. Bigger Max HP = bigger shield = meaner reflect. Scales of Fate steals power; Divine Judgement chunks current HP. This path skips Tekko/Crusher glass and stacks Mystical, Ethereal, Thebes, Contagion, Nemean so every Retribution window is a thorn bush.",
-      "playstyle": "Warrior's Axe into Mystical. Ethereal and Thebes grow Max HP. Contagion anti-heals the lane bully. Chronos for more Retribution uptime. Nemean stacks with her reflect. Pop Retribution when they commit — that is your trade button. Aegis and Sundering for the all-in and anti-heal. Skills 4 > 2 > 1 > 3.",
-      "starter_why": "Warrior's Axe — Solo pressure into the HP/reflect shell.",
-      "relics_why": "Aegis and Sundering — live the dive, cut heals when you Judgement.",
+      "patch_label": "Secret · abilities scale with Basic Attack Damage",
+      "headline": "Trident turns abilities into BA damage",
+      "tagline": "Side waves always on; activate Trident so abilities deal extra Basic Attack damage — hybrid cheese on a mage shell.",
+      "hook_label": "Secret · Trident adds Basic Attack damage to abilities",
+      "ability_plain": "Aspect of the Trident. Attacks always fire side waves. Trident no longer buffs Tidal Surge the old way — activate it to focus the side waves so they pierce, and both abilities deal extra Basic Attack damage. Everyone still builds pure Thoth Mid. The secret is that Attack Speed and Basic Attack Damage items suddenly feed your abilities too. Use the exported mage core, then flex Eye of the Storm / AS / hybrid items when you’re ahead so Trident’s BAD line wakes up.",
+      "playstyle": "Conduit → Thoth → Chronos’ Pendant for tide uptime. Desolation and Cosmic for pen. Gem of Focus / Valor as the shell. Whirlpool, activate Trident, surf with Tide — side waves should feel chunkier than base Poseidon. If the BAD scaling is real in your hands, second flex into attack-speed items instead of a sixth pure INT item. Skills 4 > 1 > 3 > 2.",
+      "starter_why": "Conduit Gem — Mid opener into the Thoth core while you learn Trident timing.",
+      "relics_why": "Beads and Aegis — standard Mid; you still die if you surf in blind.",
       "item_why": [
         {
-          "match": "mystical",
-          "why": "Aura damage while you sit in melee with Retribution up."
-        },
-        {
-          "match": "ethereal",
-          "why": "Max HP (and power from it) — direct fuel for a fatter Retribution shield."
-        },
-        {
-          "match": "thebes",
-          "why": "Assist HP/prot stacks — more Max HP for the shield math."
-        },
-        {
-          "match": "contagion",
-          "why": "Huge Max HP plus anti-heal while you reflect their sustain trades."
+          "match": "thoth",
+          "why": "Still your Intelligence bank — whirlpool and tide need a real mage floor."
         },
         {
           "match": "chronos",
-          "why": "Cooldown so Retribution is ready for every big trade."
+          "why": "Cooldown so Trident, whirlpool, and tide are ready every rotate."
         },
         {
-          "match": "nemean",
-          "why": "Extra reflect that stacks with Retribution's blocked-damage reflect."
+          "match": "desolation",
+          "why": "Flat pen so the BAD-amped abilities punch tanks."
+        },
+        {
+          "match": "focus",
+          "why": "Mana and power while you spam the Trident pattern."
+        },
+        {
+          "match": "cosmic",
+          "why": "More pen/burst on the mage half of the hybrid."
+        },
+        {
+          "match": "valor",
+          "why": "Physical shell + cooldown if their Jungle is diving you mid-surf."
         }
       ]
     },
     {
-      "id": "ymir-solo-prot-stun",
-      "god": "Ymir",
-      "role": "Solo",
-      "aspect": null,
+      "id": "ganesha-triumphant-support",
+      "god": "Ganesha",
+      "role": "Support",
+      "aspect": "Aspect of the Triumphant",
       "patch": "CHEESE",
-      "patch_label": "Secret · item-prot stun",
-      "headline": "Protections stretch Frost Breath",
-      "tagline": "Stack item prots so the stun lasts longer — up to +0.4s — then wall and breathe.",
-      "hook_label": "Secret · Item Protections → longer stun",
-      "ability_plain": "Base Ymir Solo. Frost Breath stun duration scales +0.2 seconds per 100 Item Protections, up to two stacks (+0.4s). Physical and Magical protections from items literally make the breath stun longer. Shards of Ice also scales with protections. This is not a glass Mid path — Valor, Genji, Thebes, Prophetic, Contagion are your power budget. Wall them in, breathe for the stretched stun, ult when they cannot leave.",
-      "playstyle": "Warrior's Axe. Rush Prophetic or Valor for the Item Protections pool. Genji and Thebes fill both sides. Mystical ticks in the pit; Contagion keeps them from healing out. Skills 4 > 2 > 3 > 1 — max the breath path that carries the stun cheese. Aegis and Beads so you finish the cone.",
-      "starter_why": "Warrior's Axe — Solo opener into the protection stack that stretches the stun.",
-      "relics_why": "Aegis and Beads — land the breath; dying mid-cone wastes the cheese.",
+      "patch_label": "Secret · permanent Cooldown Rate",
+      "headline": "Kills buy permanent CDR",
+      "tagline": "Triumphant no longer gifts kills to allies — each god kill gives you permanent Cooldown Rate instead.",
+      "hook_label": "Secret · permanent Cooldown Rate per god kill",
+      "ability_plain": "Aspect of the Triumphant. Ohm no longer silences — it damages and gives Movement Speed to you and allies. Turn of Fate only procs on your next ability hit. You no longer bestow kills to allies; each god kill gives permanent Cooldown Rate. That is the cheese: you want kills and assists that finish, then spam more because every takedown makes every button faster forever. Build CDR shells (Valor, Genji, Alchemist) and play for the permanent haste snowball.",
+      "playstyle": "Selflessness into Breastplate of Valor and Genji — cooldown and prots. Alchemist and Kinetic for poke lanes. Isolation and Binding to lock people so you can secure the kill credit. Don’t gift the last hit away — this aspect wants YOUR kills for the permanent CDR. Skills 4 > 1 > 3 > 2.",
+      "starter_why": "Selflessness — Support income into the CDR/prot shell.",
+      "relics_why": "Beads and Aegis — classic Support while you stack permanent haste.",
       "item_why": [
         {
-          "match": "prophetic",
-          "why": "Both prot types early — Frost Breath reads total Item Protections."
-        },
-        {
           "match": "breastplate",
-          "why": "Big Physical protections + cooldown so breath is up more often."
-        },
-        {
-          "match": "mystical",
-          "why": "Aura while you sit in melee after the wall."
+          "why": "Physical prots + cooldown — stacks with the permanent Cooldown Rate you’re farming."
         },
         {
           "match": "genji",
-          "why": "Big Magical protections + cooldown — fills the other half of the pool."
+          "why": "Magical prots + cooldown — same idea on the other side."
         },
         {
-          "match": "thebes",
-          "why": "Assist stacks of both prot types — more stun stretch every fight."
+          "match": "alchemist",
+          "why": "Softer poke so you stay in fights long enough to snag kill credit."
         },
         {
-          "match": "contagion",
-          "why": "More protections and Health plus anti-heal in the stun window."
+          "match": "kinetic",
+          "why": "Extra Support durability while you contest finishes."
+        },
+        {
+          "match": "isolation",
+          "why": "Slow stick so Ohm and marks turn into secured kills."
+        },
+        {
+          "match": "binding",
+          "why": "Prot shred on CC’d targets — helps you claim the takedown that buys more CDR."
+        }
+      ]
+    },
+    {
+      "id": "mulan-solo-mastery",
+      "god": "Hua Mulan",
+      "role": "Solo",
+      "aspect": null,
+      "patch": "CHEESE",
+      "patch_label": "Secret · permanent STR / prots from mastery",
+      "headline": "Master abilities for permanent stats",
+      "tagline": "Mastered Spear Thrust, Grapple, and Cross Strike permanently grant Strength or Protections — live long and finish the mastery tracks.",
+      "hook_label": "Secret · mastery → permanent Strength / Protections",
+      "ability_plain": "Base Hua Mulan. Each ability has Skilled / Adept / Mastered ranks. Mastering Spear Thrust permanently gains Strength. Mastering Grapple permanently gains Protections. Cross Strike mastery adds more permanent power fantasy. Most Jungle paths just burst and die. Solo is the cheese lane: stay alive, hit the mastery breakpoints, and walk out of laning with free permanent stats the enemy Solo never got.",
+      "playstyle": "Warrior's Axe into Shifter and Genji. Eye of the Storm for AS trades. Mantle of Discord for tenacity in the brawl. Doublet and Draconic to finish the shell. Prioritize landing the abilities that finish mastery — don’t waste the game as Skilled-only. Skills 4 > 3 > 1 > 2. Short deaths; long mastery.",
+      "starter_why": "Warrior's Axe — Solo pressure while you grind mastery ranks.",
+      "relics_why": "Beads and Aegis — dying resets your tempo; mastery needs uptime.",
+      "item_why": [
+        {
+          "match": "shifter",
+          "why": "Adaptive Solo item while you trade to finish mastery stacks."
+        },
+        {
+          "match": "genji",
+          "why": "Magical shell + cooldown so Grapple and Spear are up for mastery progress."
+        },
+        {
+          "match": "eye of the storm",
+          "why": "Attack speed after Cross Strike so you win the extended mastery fight."
+        },
+        {
+          "match": "discord",
+          "why": "Tenacity so CC doesn’t delete you before Grapple mastery finishes."
+        },
+        {
+          "match": "doublet",
+          "why": "Extra bindings/prots shell — lives longer = more mastery uptime."
+        },
+        {
+          "match": "draconic",
+          "why": "Physical answer late once permanent STR/prots are already online."
         }
       ]
     }
@@ -211,66 +211,66 @@
   "current_patch": "OB47",
   "current_patch_title": "The Night Update",
   "overview": {
-    "headline": "Secret kit → item cheeses",
-    "summary": "Fresh Featured slate. These paths lean on kit text most players skip — Shield Bash scaling off both prots, ferry Max HP, Retribution reflect, Frost Breath stun stretch. Tap a chip for the short version.",
-    "disclaimer": "Guided cheese ideas from kit text and our build model — not a ranked copy-paste list. Try them, then keep what feels real.",
+    "headline": "Secret kit → item cheeses (new slate)",
+    "summary": "Totally new Featured set — no Bellona/Charon/Nemesis/Ymir leftovers. Permanent Chronos INT, Chaac Rain Dampening, Poseidon Trident BAD, Ganesha permanent CDR, Mulan mastery stats.",
+    "disclaimer": "Guided cheese from kit text. Try them; keep what feels real in-game.",
     "gods": [
       {
-        "name": "Bellona",
-        "role": "Solo",
+        "name": "Chronos",
+        "role": "Mid",
         "lean": "up",
-        "why": "Shield Bash damage and block reflect both scale with Physical and Magical Protection. Stack Thebes / Contagion / Nemean and max Bash — not Bludgeon."
+        "why": "Time Lord stacks permanent Intelligence. Accelerate and Time Rift also grow forever. Play for the long bank."
       },
       {
-        "name": "Bellona",
-        "role": "Support (Vindication)",
-        "lean": "up",
-        "why": "Aspect of Vindication shares block stacks and Scourge heals with nearby allies. Same prot-scaled Bash, duo peel job."
-      },
-      {
-        "name": "Charon",
+        "name": "Chaac",
         "role": "Solo",
         "lean": "up",
-        "why": "Ferry stacks cash into permanent Max Health when you back. Ethereal and Leviathan turn that bank into a real Solo shell."
+        "why": "Rain Dance heals and provides Dampening. Fight in your rain; flex Alchemist/Bulwark into heavy CC."
       },
       {
-        "name": "Nemesis",
-        "role": "Solo",
+        "name": "Poseidon",
+        "role": "Mid (Trident)",
         "lean": "up",
-        "why": "Retribution shield scales with Max HP and reflects while it holds. Contagion + Nemean make the Solo brick wall bite back."
+        "why": "Aspect of the Trident makes abilities deal extra Basic Attack damage. Mage core with a hybrid AS flex."
       },
       {
-        "name": "Ymir",
+        "name": "Ganesha",
+        "role": "Support (Triumphant)",
+        "lean": "up",
+        "why": "Each god kill grants permanent Cooldown Rate. Take finishes — your buttons get faster all game."
+      },
+      {
+        "name": "Hua Mulan",
         "role": "Solo",
         "lean": "up",
-        "why": "Frost Breath stun gains duration from Item Protections. Valor / Genji / Thebes are your damage budget."
+        "why": "Mastered abilities permanently grant Strength or Protections. Solo lane is where you live long enough to finish the tracks."
       }
     ],
     "items": [
       {
-        "name": "Gauntlet of Thebes",
+        "name": "Book of Thoth",
         "lean": "up",
-        "why": "Assist stacks of Health and both prot types — fuels Bellona Bash, Ymir stun stretch, and Nemesis Max-HP shields."
+        "why": "Chronos permanent INT and Poseidon’s mage floor both want a real Intelligence bank."
       },
       {
-        "name": "Contagion",
+        "name": "Chronos' Pendant",
         "lean": "up",
-        "why": "Huge Max HP plus anti-heal. Shows up on almost every cheese path that wants to sit in melee and punish."
+        "why": "Cooldown for Poseidon Trident uptime and anyone stacking casts for permanent effects."
       },
       {
-        "name": "Hide of the Nemean Lion",
+        "name": "Breastplate of Valor / Genji's Guard",
         "lean": "up",
-        "why": "Reflect partner for Bellona block and Nemesis Retribution — stack thorns on thorns."
+        "why": "CDR shells that stack with Ganesha Triumphant’s permanent Cooldown Rate."
       },
       {
-        "name": "Ethereal Staff",
+        "name": "Alchemist Coat / Radiant Bulwark",
         "lean": "up",
-        "why": "Turns Max HP into magical power and steals health. Charon's ferry bank and Nemesis shield both love it."
+        "why": "Dampening/tenacity flexes that ride Chaac’s Rain Dance damp field."
       },
       {
-        "name": "Mystical Mail",
+        "name": "Mantle Of Discord",
         "lean": "up",
-        "why": "Aura damage while you body-block — pairs with every reflect / bash / breath melee plan."
+        "why": "Tenacity on Mulan Solo so mastery fights don’t end on the first stun."
       }
     ]
   }
