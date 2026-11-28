@@ -10,6 +10,14 @@
       "archetype": "sustain_mage"
     }
   },
+  "Bellona": {
+    "_why": "Base kit (no aspect): Shield Bash damage + reflect scale with Physical AND Magical Protection; Scourge/ult also scale off prots. Prot-shell roles (Solo/Support/Mid with Thebes/Contagion/Nemean) max 1 Shield Bash first, then 3 Scourge, then 2 Bludgeon. Jungle assassin path keeps default Bludgeon max.",
+    "skill_max_order_by_role": {
+      "Solo": [1, 3, 2],
+      "Support": [1, 3, 2],
+      "Mid": [1, 3, 2]
+    }
+  },
   "Cu Chulainn": {
     "_why": "Solo identity: max-HP sustain (Yogi's) + melee aura (Mystical Mail). Mana→HP passive makes Yogi's core; fights in melee range for Mystical ticks. Not ADC/assassin toys.",
     "force_tags": ["self_sustain", "sustained", "shield"],

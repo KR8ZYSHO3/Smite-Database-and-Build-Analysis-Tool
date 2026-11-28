@@ -7316,6 +7316,7 @@ def build_god_build(
             int(god["god_id"]),
             role=role,
             tags=tags,
+            god_name=str(god.get("entity_name") or god.get("name") or ""),
         )
     except Exception:  # noqa: BLE001
         skill = None

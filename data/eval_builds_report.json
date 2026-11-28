@@ -156,10 +156,10 @@
         "errors": [],
         "items": [
           "Lotus Sickle",
-          "Eye of the Storm",
           "The Reaper",
-          "Odysseus' Bow",
+          "Riptalon",
           "Musashi's Dual Swords",
+          "Gauntlet of Thebes",
           "Rod Of Asclepius"
         ],
         "starter": "Gilded Arrow",
@@ -178,8 +178,8 @@
           "Gem of Isolation",
           "Ethereal Staff",
           "Gauntlet of Thebes",
-          "Contagion",
           "Leviathan's Hide",
+          "Contagion",
           "Gladiator's Shield"
         ],
         "starter": "Gilded Arrow",
@@ -197,10 +197,10 @@
         "items": [
           "The Crusher",
           "Titan's Bane",
-          "Gauntlet of Thebes",
-          "Contagion",
           "Leviathan's Hide",
-          "Gladiator's Shield"
+          "Contagion",
+          "Gladiator's Shield",
+          "Hide of the Nemean Lion"
         ],
         "starter": "Bumba's Golden Dagger",
         "confidence": "medium",
@@ -296,27 +296,27 @@
     "n": 49,
     "holdout": 0.3,
     "min_games": 4,
-    "mean_holdout_hit_rate": 0.255,
-    "mean_train_hit_rate": 0.435,
-    "mean_path_win_affinity": -0.033,
-    "corr_hit_vs_wr": -0.117,
+    "mean_holdout_hit_rate": 0.262,
+    "mean_train_hit_rate": 0.422,
+    "mean_path_win_affinity": -0.0281,
+    "corr_hit_vs_wr": -0.099,
     "win_association": {
       "n": 48,
       "median_wr": 0.5,
       "high_wr_n": 29,
       "low_wr_n": 19,
-      "high_wr_mean_affinity": -0.0303,
-      "low_wr_mean_affinity": -0.0378,
-      "gap": 0.0075
+      "high_wr_mean_affinity": -0.0228,
+      "low_wr_mean_affinity": -0.0367,
+      "gap": 0.014
     },
     "thin_sample_n": 40,
-    "thin_mean_holdout_hit_rate": 0.229,
+    "thin_mean_holdout_hit_rate": 0.238,
     "fat_sample_n": 0,
     "fat_mean_holdout_hit_rate": null,
     "locked_n": 5,
     "locked_mean_holdout_hit_rate": 0.1,
     "unlocked_n": 44,
-    "unlocked_mean_holdout_hit_rate": 0.273,
+    "unlocked_mean_holdout_hit_rate": 0.28,
     "rows": [
       {
         "god": "Aphrodite",
@@ -328,15 +328,15 @@
         "confidence": "low",
         "algo_items": [
           "Lotus Sickle",
+          "Gauntlet of Thebes",
           "Rod Of Asclepius",
-          "Alchemist Coat",
-          "Magi's Cloak",
-          "Oni Hunter's Garb",
-          "Stygian Anchor"
+          "Shogun's Ofuda",
+          "Stone of Binding",
+          "Xibalban Effigy"
         ],
-        "holdout_hit_rate": 0.167,
+        "holdout_hit_rate": 0.333,
         "train_hit_rate": 0.167,
-        "path_win_affinity": 0.0352,
+        "path_win_affinity": 0.0564,
         "holdout_size": 9,
         "identity_lock": false
       },
@@ -374,13 +374,13 @@
           "Book of Thoth",
           "Chronos' Pendant",
           "The Cosmic Horror",
-          "Soul Reaver",
           "Spear of Desolation",
+          "Divine Ruin",
           "Gem of Isolation"
         ],
         "holdout_hit_rate": 0.5,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": -0.0585,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0547,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -394,15 +394,15 @@
         "confidence": "low",
         "algo_items": [
           "Prophetic Cloak",
-          "Runeforged Hammer",
           "Genji's Guard",
-          "Midgardian Mail",
+          "Shield of the Phoenix",
+          "Brawler\u2019s Beat Stick",
           "Eye of the Storm",
           "Doublet of Binding"
         ],
         "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.167,
-        "path_win_affinity": -0.0184,
+        "path_win_affinity": -0.0329,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -418,8 +418,8 @@
           "Mystical Mail",
           "Shifter's Shield",
           "Gauntlet of Thebes",
-          "Contagion",
           "Midgardian Mail",
+          "Contagion",
           "Hide of the Nemean Lion"
         ],
         "holdout_hit_rate": 0.333,
@@ -460,7 +460,7 @@
         "confidence": "low",
         "algo_items": [
           "Tyrfing",
-          "Devourer's Gauntlet",
+          "Transcendence",
           "Pendulum Blade",
           "Qin's Blade",
           "Odysseus' Bow",
@@ -468,7 +468,7 @@
         ],
         "holdout_hit_rate": 0.333,
         "train_hit_rate": 0.167,
-        "path_win_affinity": -0.0189,
+        "path_win_affinity": 0.0134,
         "holdout_size": 3,
         "identity_lock": false
       },
@@ -569,16 +569,16 @@
         "ladder_weight": 0.1,
         "confidence": "low",
         "algo_items": [
+          "Shifter's Shield",
           "Prophetic Cloak",
           "Gladiator's Shield",
           "Gauntlet of Thebes",
           "Leviathan's Hide",
-          "Wyrmskin Hide",
           "Contagion"
         ],
         "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0341,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0408,
         "holdout_size": 12,
         "identity_lock": false
       },
@@ -593,14 +593,14 @@
         "algo_items": [
           "Tyrfing",
           "Devourer's Gauntlet",
+          "Qin's Blade",
           "Tekko-Kagi",
-          "The Executioner",
-          "Odysseus' Bow",
+          "Riptalon",
           "Deathbringer"
         ],
         "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": -0.0397,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0303,
         "holdout_size": 7,
         "identity_lock": false
       },
@@ -769,8 +769,8 @@
         "algo_items": [
           "Gauntlet of Thebes",
           "Prophetic Cloak",
-          "Contagion",
           "Leviathan's Hide",
+          "Contagion",
           "Gladiator's Shield",
           "Ethereal Staff"
         ],
@@ -812,15 +812,15 @@
         "confidence": "low",
         "algo_items": [
           "Lotus Sickle",
+          "Kinetic Cuirass",
+          "Leviathan's Hide",
           "Gem of Isolation",
           "Heartwood Charm",
-          "Xibalban Effigy",
-          "Midgardian Mail",
           "Rod Of Asclepius"
         ],
         "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0127,
+        "path_win_affinity": 0.0812,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -900,15 +900,15 @@
         "confidence": "low",
         "algo_items": [
           "Book of Thoth",
+          "Divine Ruin",
           "The Cosmic Horror",
           "Spear of Desolation",
           "Totem of Death",
-          "Soul Reaver",
-          "Dreamer's Idol"
+          "Soul Reaver"
         ],
-        "holdout_hit_rate": 0.0,
+        "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.167,
-        "path_win_affinity": -0.0014,
+        "path_win_affinity": -0.0133,
         "holdout_size": 7,
         "identity_lock": false
       },
@@ -925,12 +925,12 @@
           "Prophetic Cloak",
           "Contagion",
           "Gladiator's Shield",
-          "Ethereal Staff",
+          "Mystical Mail",
           "Breastplate of Valor"
         ],
         "holdout_hit_rate": 0.333,
         "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0827,
+        "path_win_affinity": -0.0784,
         "holdout_size": 7,
         "identity_lock": true
       },
@@ -966,15 +966,15 @@
         "confidence": "low",
         "algo_items": [
           "Tyrfing",
-          "Odysseus' Bow",
           "Avenging Blade",
-          "The Executioner",
+          "Qin's Blade",
           "Eye of the Storm",
+          "Odysseus' Bow",
           "Deathbringer"
         ],
         "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": -0.0434,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0226,
         "holdout_size": 9,
         "identity_lock": false
       },
@@ -989,14 +989,14 @@
         "algo_items": [
           "Book of Thoth",
           "Spear of Desolation",
+          "Doom Orb",
           "The Cosmic Horror",
-          "Rod of Tahuti",
           "Gem of Isolation",
           "Totem of Death"
         ],
         "holdout_hit_rate": 0.5,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": -0.0566,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0536,
         "holdout_size": 13,
         "identity_lock": false
       },
@@ -1010,15 +1010,15 @@
         "confidence": "low",
         "algo_items": [
           "Tyrfing",
-          "Odysseus' Bow",
           "Devourer's Gauntlet",
-          "The Executioner",
+          "Qin's Blade",
           "Eye of the Storm",
+          "Odysseus' Bow",
           "Deathbringer"
         ],
         "holdout_hit_rate": 0.167,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": -0.0397,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0189,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -1076,15 +1076,15 @@
         "confidence": "low",
         "algo_items": [
           "Jotunn's Revenge",
-          "The Crusher",
+          "Pendulum Blade",
           "Hydra's Lament",
-          "Arondight",
+          "The Crusher",
           "Heartseeker",
           "The Reaper"
         ],
         "holdout_hit_rate": 0.5,
         "train_hit_rate": 0.833,
-        "path_win_affinity": 0.0175,
+        "path_win_affinity": -0.0129,
         "holdout_size": 7,
         "identity_lock": false
       },
@@ -1097,16 +1097,16 @@
         "ladder_weight": 0.04,
         "confidence": "low",
         "algo_items": [
-          "Spear Of The Magus",
+          "Gluttonous Grimoire",
           "Book of Thoth",
           "Chronos' Pendant",
           "Spear of Desolation",
-          "Gem of Isolation",
-          "Contagion"
+          "The Cosmic Horror",
+          "Soul Reaver"
         ],
         "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0451,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0196,
         "holdout_size": 4,
         "identity_lock": false
       },
@@ -1144,13 +1144,13 @@
           "Book of Thoth",
           "Chronos' Pendant",
           "Spear of Desolation",
-          "Rod of Tahuti",
           "The Cosmic Horror",
-          "Totem of Death"
+          "Soul Reaver",
+          "Wish-Granting Pearl"
         ],
         "holdout_hit_rate": 0.333,
-        "train_hit_rate": 1.0,
-        "path_win_affinity": -0.0208,
+        "train_hit_rate": 0.833,
+        "path_win_affinity": -0.0196,
         "holdout_size": 9,
         "identity_lock": false
       },
@@ -1187,14 +1187,14 @@
         "algo_items": [
           "Spear of Desolation",
           "Chronos' Pendant",
-          "Staff of Myrddin",
+          "Gem of Focus",
           "The Cosmic Horror",
           "Gem of Isolation",
           "Jade Scepter"
         ],
         "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.5,
-        "path_win_affinity": -0.0198,
+        "path_win_affinity": -0.056,
         "holdout_size": 10,
         "identity_lock": false
       },
@@ -1252,15 +1252,15 @@
         "confidence": "low",
         "algo_items": [
           "Tyrfing",
-          "Tekko-Kagi",
           "Devourer's Gauntlet",
-          "Bloodforge",
+          "Tekko-Kagi",
           "Riptalon",
-          "Odysseus' Bow"
+          "Odysseus' Bow",
+          "Deathbringer"
         ],
         "holdout_hit_rate": 0.167,
-        "train_hit_rate": 0.5,
-        "path_win_affinity": -0.0282,
+        "train_hit_rate": 0.667,
+        "path_win_affinity": -0.0408,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -1275,14 +1275,14 @@
         "algo_items": [
           "Tyrfing",
           "Devourer's Gauntlet",
-          "The Reaper",
+          "Qin's Blade",
           "The Executioner",
           "Odysseus' Bow",
           "Demon Blade"
         ],
-        "holdout_hit_rate": 0.333,
+        "holdout_hit_rate": 0.5,
         "train_hit_rate": 0.5,
-        "path_win_affinity": -0.055,
+        "path_win_affinity": -0.0427,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -1297,14 +1297,14 @@
         "algo_items": [
           "Ethereal Staff",
           "Prophetic Cloak",
-          "Gladiator's Shield",
           "Gauntlet of Thebes",
           "Contagion",
-          "Leviathan's Hide"
+          "Gluttonous Grimoire",
+          "Wyrmskin Hide"
         ],
-        "holdout_hit_rate": 0.167,
+        "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.167,
-        "path_win_affinity": 0.0041,
+        "path_win_affinity": 0.0112,
         "holdout_size": 4,
         "identity_lock": false
       },
@@ -1318,15 +1318,15 @@
         "confidence": "low",
         "algo_items": [
           "Gauntlet of Thebes",
-          "Prophetic Cloak",
           "Contagion",
           "Gem of Isolation",
           "Stone of Binding",
+          "Doublet of Binding",
           "Ethereal Staff"
         ],
         "holdout_hit_rate": 0.0,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0993,
+        "train_hit_rate": 0.167,
+        "path_win_affinity": -0.0694,
         "holdout_size": 7,
         "identity_lock": true
       },
@@ -1339,16 +1339,16 @@
         "ladder_weight": 0.05,
         "confidence": "low",
         "algo_items": [
+          "Spear Of The Magus",
           "Spear of Desolation",
           "Book of Thoth",
           "The Cosmic Horror",
-          "Gem of Isolation",
-          "Polynomicon",
+          "Soul Reaver",
           "Totem of Death"
         ],
         "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.167,
-        "path_win_affinity": -0.088,
+        "path_win_affinity": -0.0236,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -1362,11 +1362,11 @@
         "confidence": "low",
         "algo_items": [
           "Gauntlet of Thebes",
-          "Alchemist Coat",
           "Gem of Isolation",
           "Stone of Binding",
           "Regrowth Striders",
-          "Mantle Of Discord"
+          "Xibalban Effigy",
+          "Spectral Armor"
         ],
         "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.0,
@@ -1402,10 +1402,10 @@
     "fixtures_passed": 14,
     "fixtures_failed": 0,
     "unit_ok": true,
-    "holdout_mean_hit_rate": 0.255,
+    "holdout_mean_hit_rate": 0.262,
     "holdout_n": 49,
-    "mean_path_win_affinity": -0.033,
-    "corr_hit_vs_wr": -0.117,
-    "win_assoc_gap": 0.0075
+    "mean_path_win_affinity": -0.0281,
+    "corr_hit_vs_wr": -0.099,
+    "win_assoc_gap": 0.014
   }
 }

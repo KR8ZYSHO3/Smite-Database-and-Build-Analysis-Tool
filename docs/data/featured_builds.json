@@ -1,6 +1,6 @@
 {
   "title": "Featured Builds",
-  "blurb": "Fun kit paths with plain English — what the abilities do, why the items are there, and how to play them. Night Update picks are up top; older cheeses stay tagged below.",
+  "blurb": "Fun kit paths with plain English \u2014 what the abilities do, why the items are there, and how to play them. Night Update picks are up top; older cheeses stay tagged below.",
   "builds": [
     {
       "id": "nox-mid",
@@ -8,14 +8,14 @@
       "role": "Mid",
       "aspect": null,
       "patch": "OB47",
-      "patch_label": "OB47 · Night Update",
-      "headline": "Candle Mid — lock, silence, ult",
+      "patch_label": "OB47 \u00b7 Night Update",
+      "headline": "Candle Mid \u2014 lock, silence, ult",
       "tagline": "Stack candles for mage power, root someone with Shadow Lock, silence the escape, then land Night Terror.",
-      "hook_label": "New god · candle Intelligence",
-      "ability_plain": "Nox is the new Classic Mid. Every time you cast, Flame of the Night lights a candle (up to 4) and each candle adds Intelligence — free mage power for playing the game. Shadow Lock sends your shadow through walls, then holds the first god it hits with a root and a damage-over-time tick. Siphon Darkness drops a delayed void that explodes for magic damage and silence; even walking out early still hurts. Shadow Step is your dash (you can also ride an ally’s shadow). Night Terror is the long-range ult — big hit, more damage over time, silence, and a weaken. You’re a setup mage: light candles, lock a target, silence the escape, then ult.",
-      "playstyle": "Start Conduit, then Book of Thoth so those candles actually hurt. Chronos’ Pendant keeps Lock and Siphon ready for every rotate. Spear of Desolation and The Cosmic Horror help you punch through magical protections once you’re stacked. Soul Reaver finishes big health bars after your DoTs soften them. Grab Stygian late if the other team is healing a ton. Level ult, then 1, then 2, then 3. Try to fight after two or three candles — the passive is free damage.",
-      "starter_why": "Conduit Gem — Mid starter that feeds into your candle Intelligence stack.",
-      "relics_why": "Beads and Aegis — live through the Lock channel long enough to land Night Terror.",
+      "hook_label": "New god \u00b7 candle Intelligence",
+      "ability_plain": "Nox is the new Classic Mid. Every time you cast, Flame of the Night lights a candle (up to 4) and each candle adds Intelligence \u2014 free mage power for playing the game. Shadow Lock sends your shadow through walls, then holds the first god it hits with a root and a damage-over-time tick. Siphon Darkness drops a delayed void that explodes for magic damage and silence; even walking out early still hurts. Shadow Step is your dash (you can also ride an ally\u2019s shadow). Night Terror is the long-range ult \u2014 big hit, more damage over time, silence, and a weaken. You\u2019re a setup mage: light candles, lock a target, silence the escape, then ult.",
+      "playstyle": "Start Conduit, then Book of Thoth so those candles actually hurt. Chronos\u2019 Pendant keeps Lock and Siphon ready for every rotate. Spear of Desolation and The Cosmic Horror help you punch through magical protections once you\u2019re stacked. Soul Reaver finishes big health bars after your DoTs soften them. Grab Stygian late if the other team is healing a ton. Level ult, then 1, then 2, then 3. Try to fight after two or three candles \u2014 the passive is free damage.",
+      "starter_why": "Conduit Gem \u2014 Mid starter that feeds into your candle Intelligence stack.",
+      "relics_why": "Beads and Aegis \u2014 live through the Lock channel long enough to land Night Terror.",
       "item_why": [
         {
           "match": "thoth",
@@ -23,7 +23,7 @@
         },
         {
           "match": "chronos",
-          "why": "Shorter cooldowns so Lock and Siphon are ready for every skirmish — more candles, more locks."
+          "why": "Shorter cooldowns so Lock and Siphon are ready for every skirmish \u2014 more candles, more locks."
         },
         {
           "match": "desolation",
@@ -49,18 +49,18 @@
       "role": "Support",
       "aspect": null,
       "patch": "OB47",
-      "patch_label": "OB47 · Night Update",
+      "patch_label": "OB47 \u00b7 Night Update",
       "headline": "Lockdown Support",
-      "tagline": "Root with Shadow Lock, silence with Siphon, ride your Carry with Shadow Step — peel without going glass cannon.",
-      "hook_label": "New god · silence and root peel",
-      "ability_plain": "Same Nox kit, Support job. You’re not building Book of Thoth here — you buy a tanky shell so you can stand in duo, Lock the diver, silence the follow-up, and Shadow Step onto your Carry to travel with them. Candles still give Intelligence, but the real value is crowd control and Night Terror picks, not Mid burst. Genji and Alchemist keep you alive into magical poke; Isolation and Binding stick whoever you locked.",
+      "tagline": "Root with Shadow Lock, silence with Siphon, ride your Carry with Shadow Step \u2014 peel without going glass cannon.",
+      "hook_label": "New god \u00b7 silence and root peel",
+      "ability_plain": "Same Nox kit, Support job. You\u2019re not building Book of Thoth here \u2014 you buy a tanky shell so you can stand in duo, Lock the diver, silence the follow-up, and Shadow Step onto your Carry to travel with them. Candles still give Intelligence, but the real value is crowd control and Night Terror picks, not Mid burst. Genji and Alchemist keep you alive into magical poke; Isolation and Binding stick whoever you locked.",
       "playstyle": "Selflessness into Thebes like a normal Support. Second back Genji or Alchemist depending on whether Mid or Carry is cooking you. Phoenix Feather or Isolation for peel tempo. Shadow Step onto your ADC when they rotate so you arrive together. Lock the assassin, Siphon the clump, ult when someone is already rooted. Beads and Aegis as usual.",
-      "starter_why": "Selflessness — Support gold and shared sustain (and it got extra early protections this patch).",
-      "relics_why": "Beads and Aegis — classic Support tools while you channel Lock in their faces.",
+      "starter_why": "Selflessness \u2014 Support gold and shared sustain (and it got extra early protections this patch).",
+      "relics_why": "Beads and Aegis \u2014 classic Support tools while you channel Lock in their faces.",
       "item_why": [
         {
           "match": "thebes",
-          "why": "Health and protections from assists — you need a body to finish Lock channels."
+          "why": "Health and protections from assists \u2014 you need a body to finish Lock channels."
         },
         {
           "match": "genji",
@@ -76,11 +76,11 @@
         },
         {
           "match": "isolation",
-          "why": "Slow stick so rooted or silenced targets can’t walk out of Night Terror."
+          "why": "Slow stick so rooted or silenced targets can\u2019t walk out of Night Terror."
         },
         {
           "match": "binding",
-          "why": "Cuts protections on crowd-controlled targets — Lock into Binding feels nasty."
+          "why": "Cuts protections on crowd-controlled targets \u2014 Lock into Binding feels nasty."
         }
       ]
     },
@@ -90,14 +90,14 @@
       "role": "Carry",
       "aspect": "Aspect of the Sickle",
       "patch": "OB47",
-      "patch_label": "OB47 · Night Update",
+      "patch_label": "OB47 \u00b7 Night Update",
       "headline": "Wound-stack Carry",
-      "tagline": "Basics don’t pierce anymore — drop Sickle Storm, stack Wound, then autos pop them all.",
-      "hook_label": "New aspect · storm + Wound burst",
-      "ability_plain": "Aspect of the Sickle changes her 1. Basic attacks no longer pierce through the wave. Sickle Storm becomes an area cloud that roots gods near the center and stacks Wound. Your basics and other abilities burst those Wound stacks for bonus damage. Spectral Projection still cuts healing, Fade Away is your leap/stealth, and Dark Portal is the silence nuke. You play closer: drop Storm on the clump, then auto the wounded god to detonate — not a pierce-wave clear Carry anymore.",
-      "playstyle": "Gilded into Tyrfing for early basic-attack power. Executioner and Devourer’s keep shred and lifesteal while you stand in Storm range. Eye of the Storm or Odysseus for attack speed so Wound pops faster. Deathbringer once you’re bursting stacks every fight. Drop 1 on the wave or objective, auto the priority Wound target, 2 for anti-heal, ult when they’re rooted in the center.",
-      "starter_why": "Gilded Arrow — Carry opener into the Wound-burst auto plan.",
-      "relics_why": "Beads and Aegis — you fight closer without pierce, so peel tools matter more.",
+      "tagline": "Basics don\u2019t pierce anymore \u2014 drop Sickle Storm, stack Wound, then autos pop them all.",
+      "hook_label": "New aspect \u00b7 storm + Wound burst",
+      "ability_plain": "Aspect of the Sickle changes her 1. Basic attacks no longer pierce through the wave. Sickle Storm becomes an area cloud that roots gods near the center and stacks Wound. Your basics and other abilities burst those Wound stacks for bonus damage. Spectral Projection still cuts healing, Fade Away is your leap/stealth, and Dark Portal is the silence nuke. You play closer: drop Storm on the clump, then auto the wounded god to detonate \u2014 not a pierce-wave clear Carry anymore.",
+      "playstyle": "Gilded into Tyrfing for early basic-attack power. Executioner and Devourer\u2019s keep shred and lifesteal while you stand in Storm range. Eye of the Storm or Odysseus for attack speed so Wound pops faster. Deathbringer once you\u2019re bursting stacks every fight. Drop 1 on the wave or objective, auto the priority Wound target, 2 for anti-heal, ult when they\u2019re rooted in the center.",
+      "starter_why": "Gilded Arrow \u2014 Carry opener into the Wound-burst auto plan.",
+      "relics_why": "Beads and Aegis \u2014 you fight closer without pierce, so peel tools matter more.",
       "item_why": [
         {
           "match": "tyrfing",
@@ -105,7 +105,7 @@
         },
         {
           "match": "executioner",
-          "why": "Cuts protections on autos — Wound burst plus shred melts the tank you rooted in Storm."
+          "why": "Cuts protections on autos \u2014 Wound burst plus shred melts the tank you rooted in Storm."
         },
         {
           "match": "devourer",
@@ -113,7 +113,7 @@
         },
         {
           "match": "eye of the storm",
-          "why": "Attack speed — more autos means Wound stacks blow up sooner."
+          "why": "Attack speed \u2014 more autos means Wound stacks blow up sooner."
         },
         {
           "match": "odysseus",
@@ -121,7 +121,7 @@
         },
         {
           "match": "deathbringer",
-          "why": "Crit once you’re reliably popping Wound every fight."
+          "why": "Crit once you\u2019re reliably popping Wound every fight."
         }
       ]
     },
@@ -131,14 +131,14 @@
       "role": "Jungle",
       "aspect": null,
       "patch": "OB47",
-      "patch_label": "OB47 · Night Update",
+      "patch_label": "OB47 \u00b7 Night Update",
       "headline": "Rings and Wheels Jungle",
-      "tagline": "Ring Toss and Wind Fire Wheels both got stronger — sash in, bounce rings, ult deletes.",
-      "hook_label": "Patch buff · rings / ult",
-      "ability_plain": "Ne Zha Jungle got real help this patch. Universe Ring Toss bounces harder through camps and multi-person fights. Wind Fire Wheels (the ult) hits harder too. Armillary Sash is still your gap closer; Flaming Spear is the steroid. This path is classic burst assassin: Jotunn’s for cooldown and pen, Hydra’s for the ability-into-basic punch, then Reaper / Arondight / Crusher / Heartseeker to finish.",
-      "playstyle": "Bumba’s Golden Dagger into Jotunn’s. Keep rings bouncing through camps. Gank with Sash → rings → Wheels when you have ult. Hydra after the first ability for the basic-attack reset. Blink plus Sundering for invades and anti-heal. Keep fights short so the new bounce and ult numbers show up before they peel you off.",
-      "starter_why": "Bumba’s Golden Dagger — Jungle clear into the assassin spike.",
-      "relics_why": "Blink and Sundering — gap to the Carry, plus anti-heal on the ult dive.",
+      "tagline": "Ring Toss and Wind Fire Wheels both got stronger \u2014 sash in, bounce rings, ult deletes.",
+      "hook_label": "Patch buff \u00b7 rings / ult",
+      "ability_plain": "Ne Zha Jungle got real help this patch. Universe Ring Toss bounces harder through camps and multi-person fights. Wind Fire Wheels (the ult) hits harder too. Armillary Sash is still your gap closer; Flaming Spear is the steroid. This path is classic burst assassin: Jotunn\u2019s for cooldown and pen, Hydra\u2019s for the ability-into-basic punch, then Reaper / Arondight / Crusher / Heartseeker to finish.",
+      "playstyle": "Bumba\u2019s Golden Dagger into Jotunn\u2019s. Keep rings bouncing through camps. Gank with Sash \u2192 rings \u2192 Wheels when you have ult. Hydra after the first ability for the basic-attack reset. Blink plus Sundering for invades and anti-heal. Keep fights short so the new bounce and ult numbers show up before they peel you off.",
+      "starter_why": "Bumba\u2019s Golden Dagger \u2014 Jungle clear into the assassin spike.",
+      "relics_why": "Blink and Sundering \u2014 gap to the Carry, plus anti-heal on the ult dive.",
       "item_why": [
         {
           "match": "jotunn",
@@ -146,7 +146,7 @@
         },
         {
           "match": "hydra",
-          "why": "Ability into basic punch after Sash or rings — turns the buffed kit into burst."
+          "why": "Ability into basic punch after Sash or rings \u2014 turns the buffed kit into burst."
         },
         {
           "match": "reaper",
@@ -158,7 +158,7 @@
         },
         {
           "match": "crusher",
-          "why": "More pen and ability damage — rings and ult love it after the buffs."
+          "why": "More pen and ability damage \u2014 rings and ult love it after the buffs."
         },
         {
           "match": "heartseeker",
@@ -172,14 +172,14 @@
       "role": "Carry",
       "aspect": null,
       "patch": "OB47",
-      "patch_label": "OB47 · Night Update",
+      "patch_label": "OB47 \u00b7 Night Update",
       "headline": "Faster-ramping crit Carry",
-      "tagline": "Passive attack-speed stacks twice as fast early, and Eagle Eye hits harder — classic crit Carry with real lane pressure.",
-      "hook_label": "Patch buff · attack speed + Eagle Eye",
-      "ability_plain": "Master of Arms now gives 2% attack speed per stack early instead of 1% — you ramp about twice as fast in lane. Eagle Eye’s basic-attack scaling went up a notch too. Heavenly Banner and Iaijutsu are still your wave and fight tools; Mounted Archery is the ult. This is the normal crit Carry shell that actually got a real buff this patch.",
-      "playstyle": "Gilded into Tyrfing. Stack Master of Arms in lane — the faster attack speed makes every trade sharper. Devourer’s for lifesteal, Tekko for pen and attack speed, Executioner to shred, Odysseus for more attack speed, Deathbringer for crit. Use Eagle Eye freely now that it scales better. Ult to reposition or finish. Steady meta buff next to Izanami’s wilder aspect cheese.",
-      "starter_why": "Gilded Arrow — Carry opener into the faster attack-speed passive.",
-      "relics_why": "Beads and Aegis — standard duo peel while you stack up.",
+      "tagline": "Passive attack-speed stacks twice as fast early, and Eagle Eye hits harder \u2014 classic crit Carry with real lane pressure.",
+      "hook_label": "Patch buff \u00b7 attack speed + Eagle Eye",
+      "ability_plain": "Master of Arms now gives 2% attack speed per stack early instead of 1% \u2014 you ramp about twice as fast in lane. Eagle Eye\u2019s basic-attack scaling went up a notch too. Heavenly Banner and Iaijutsu are still your wave and fight tools; Mounted Archery is the ult. This is the normal crit Carry shell that actually got a real buff this patch.",
+      "playstyle": "Gilded into Tyrfing. Stack Master of Arms in lane \u2014 the faster attack speed makes every trade sharper. Devourer\u2019s for lifesteal, Tekko for pen and attack speed, Executioner to shred, Odysseus for more attack speed, Deathbringer for crit. Use Eagle Eye freely now that it scales better. Ult to reposition or finish. Steady meta buff next to Izanami\u2019s wilder aspect cheese.",
+      "starter_why": "Gilded Arrow \u2014 Carry opener into the faster attack-speed passive.",
+      "relics_why": "Beads and Aegis \u2014 standard duo peel while you stack up.",
       "item_why": [
         {
           "match": "tyrfing",
@@ -199,7 +199,7 @@
         },
         {
           "match": "odysseus",
-          "why": "Even more attack speed on top of Master of Arms — late game gets silly."
+          "why": "Even more attack speed on top of Master of Arms \u2014 late game gets silly."
         },
         {
           "match": "deathbringer",
@@ -215,18 +215,18 @@
       "headline": "Item-HP peel Support",
       "tagline": "Get fat so free So Beautifuls hit harder and Serenade shields your carry.",
       "hook_label": "Item HP + Max HP shields",
-      "ability_plain": "Aspect of Harmony changes Apollo’s kit. Audacity refunds free So Beautiful casts (no attack-speed steroid). So Beautiful damage scales with Health from Items — the more HP your items give you, the harder each free cast hits. Serenade shields nearby allies for a chunk of your Max Health and gives protections while the shield holds. Buffing an ally also stacks Audacity. You are not a crit ADC here; you are a fat duo laner who peels and pokes with HP-scaled spells.",
-      "playstyle": "Start Selflessness and stack Thebes while you roam between waves. Sit near your carry so Serenade and free So Beautifuls land on whoever dives them. Buy HP shells early (Thebes, Leviathan, Contagion, Ethereal) before luxury. Use Beads/Aegis like a normal Support. In fights, shield first, then dump free So Beautifuls into the front line — your “damage” is item HP, not Deathbringer.",
-      "starter_why": "Selflessness — Support gold + shared sustain so you can afford the HP shell without falling behind.",
-      "relics_why": "Beads and Aegis — standard Support peel. You are the one who lives through the dive so Serenade keeps ticking.",
+      "ability_plain": "Aspect of Harmony changes Apollo\u2019s kit. Audacity refunds free So Beautiful casts (no attack-speed steroid). So Beautiful damage scales with Health from Items \u2014 the more HP your items give you, the harder each free cast hits. Serenade shields nearby allies for a chunk of your Max Health and gives protections while the shield holds. Buffing an ally also stacks Audacity. You are not a crit ADC here; you are a fat duo laner who peels and pokes with HP-scaled spells.",
+      "playstyle": "Start Selflessness and stack Thebes while you roam between waves. Sit near your carry so Serenade and free So Beautifuls land on whoever dives them. Buy HP shells early (Thebes, Leviathan, Contagion, Ethereal) before luxury. Use Beads/Aegis like a normal Support. In fights, shield first, then dump free So Beautifuls into the front line \u2014 your \u201cdamage\u201d is item HP, not Deathbringer.",
+      "starter_why": "Selflessness \u2014 Support gold + shared sustain so you can afford the HP shell without falling behind.",
+      "relics_why": "Beads and Aegis \u2014 standard Support peel. You are the one who lives through the dive so Serenade keeps ticking.",
       "item_why": [
         {
           "match": "thebes",
-          "why": "Stacks Health and protections from assists. Feeds So Beautiful’s item-HP scaling and Serenade’s Max-HP shield."
+          "why": "Stacks Health and protections from assists. Feeds So Beautiful\u2019s item-HP scaling and Serenade\u2019s Max-HP shield."
         },
         {
           "match": "leviathan",
-          "why": "Big Health chunk that counts as item HP — raw fuel for every free So Beautiful."
+          "why": "Big Health chunk that counts as item HP \u2014 raw fuel for every free So Beautiful."
         },
         {
           "match": "contagion",
@@ -242,7 +242,7 @@
         },
         {
           "match": "ethereal",
-          "why": "Converts Max Health into magical power. The “cheese” item — your HP stack becomes real poke on So Beautiful."
+          "why": "Converts Max Health into magical power. The \u201ccheese\u201d item \u2014 your HP stack becomes real poke on So Beautiful."
         },
         {
           "match": "isolation",
@@ -250,7 +250,7 @@
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "nemesis-support",
@@ -261,13 +261,13 @@
       "tagline": "Turn their damage back on them with a fatter Retribution shield.",
       "hook_label": "Max HP shield + damage reflect",
       "ability_plain": "Retribution gives Nemesis a Health shield that scales with 7.5% of her Max Health. While that shield holds, she reflects 40% of the damage blocked (plus Strength scaling) and heals from damage blocked (plus Intelligence). Bigger Max HP = bigger shield = more reflect and heal. Scales of Fate steals power on hits; Divine Judgement deletes a chunk of current HP. She is a physical god, but this Support path builds tank HP so Retribution becomes a brick wall that bites back.",
-      "playstyle": "Body-block for your carry and pop Retribution when the dive lands — that is your “ult moment” every fight. Stack Thebes and Contagion so the shield is huge. Mystical and Nemean punish people who keep swinging at you. Isolation keeps them stuck in the reflect window. Do not build Tekko/Crusher glass; you win by absorbing and reflecting, then finishing with Judgement.",
-      "starter_why": "Selflessness — Support income so the HP shell comes online before mid game.",
-      "relics_why": "Beads and Aegis — live long enough for Retribution to eat the all-in.",
+      "playstyle": "Body-block for your carry and pop Retribution when the dive lands \u2014 that is your \u201cult moment\u201d every fight. Stack Thebes and Contagion so the shield is huge. Mystical and Nemean punish people who keep swinging at you. Isolation keeps them stuck in the reflect window. Do not build Tekko/Crusher glass; you win by absorbing and reflecting, then finishing with Judgement.",
+      "starter_why": "Selflessness \u2014 Support income so the HP shell comes online before mid game.",
+      "relics_why": "Beads and Aegis \u2014 live long enough for Retribution to eat the all-in.",
       "item_why": [
         {
           "match": "thebes",
-          "why": "Assist stacks of Health and protections — direct Max HP for a fatter Retribution shield."
+          "why": "Assist stacks of Health and protections \u2014 direct Max HP for a fatter Retribution shield."
         },
         {
           "match": "contagion",
@@ -287,11 +287,11 @@
         },
         {
           "match": "nemean",
-          "why": "Classic reflect partner — Hide of the Nemean Lion stacks with Retribution’s blocked-damage reflect."
+          "why": "Classic reflect partner \u2014 Hide of the Nemean Lion stacks with Retribution\u2019s blocked-damage reflect."
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "ymir-support",
@@ -299,16 +299,16 @@
       "role": "Support",
       "aspect": null,
       "headline": "Item-Prot stun stretch",
-      "tagline": "Stack protections so Frost Breath stuns longer — up to +0.4s.",
-      "hook_label": "Item Protections → longer stun",
-      "ability_plain": "Frost Breath stuns in a cone. The stun duration scales: +0.2 seconds per 100 Item Protections, stacking up to 2 times (+0.4s). That means Physical + Magical protections from items (Thebes, Breastplate, Genji, Contagion, Spectral…) literally make your breath stun longer. Shards of Ice also scales with Protections. Frostbite on your abilities cuts enemy damage and attack speed. This is not a Book of Thoth Mid path — raw protections are your “power.”",
+      "tagline": "Stack protections so Frost Breath stuns longer \u2014 up to +0.4s.",
+      "hook_label": "Item Protections \u2192 longer stun",
+      "ability_plain": "Frost Breath stuns in a cone. The stun duration scales: +0.2 seconds per 100 Item Protections, stacking up to 2 times (+0.4s). That means Physical + Magical protections from items (Thebes, Breastplate, Genji, Contagion, Spectral\u2026) literally make your breath stun longer. Shards of Ice also scales with Protections. Frostbite on your abilities cuts enemy damage and attack speed. This is not a Book of Thoth Mid path \u2014 raw protections are your \u201cpower.\u201d",
       "playstyle": "Wall off escapes, then breath when they are trapped for the stretched stun. Build dual protections early (Thebes + Breastplate + Genji) before luxury. Contagion and Spectral keep you alive while you sit in melee range. Isolation sticks people in the cone. You are a lockdown Support: set the wall, breathe, ult when the stun window is real.",
-      "starter_why": "Selflessness — Support gold to rush the protection stack that stretches the stun.",
-      "relics_why": "Beads and Aegis — you need to land the breath; dying mid-channel wastes the cheese.",
+      "starter_why": "Selflessness \u2014 Support gold to rush the protection stack that stretches the stun.",
+      "relics_why": "Beads and Aegis \u2014 you need to land the breath; dying mid-channel wastes the cheese.",
       "item_why": [
         {
           "match": "thebes",
-          "why": "Stacks both Physical and Magical Item Protections — the exact stat Frost Breath reads."
+          "why": "Stacks both Physical and Magical Item Protections \u2014 the exact stat Frost Breath reads."
         },
         {
           "match": "breastplate",
@@ -328,11 +328,11 @@
         },
         {
           "match": "spectral",
-          "why": "Physical protections and anti-crit — more Item Protections and an answer to ADC autos."
+          "why": "Physical protections and anti-crit \u2014 more Item Protections and an answer to ADC autos."
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "hades-support",
@@ -340,16 +340,16 @@
       "role": "Support",
       "aspect": null,
       "headline": "Item-Prot silence stretch",
-      "tagline": "Same protection cheese as Ymir — but your silence gets longer.",
-      "hook_label": "Item Protections → longer silence",
-      "ability_plain": "Shroud of Darkness silences in a cone. Silence duration scales +0.2 seconds per 100 Item Protections (max 2 stacks). Stack protections and the silence window grows — enemies cannot dash, ult, or beads through your setup as easily. Blight cuts their damage; Devour Souls heals you from protections; Pillar of Agony is a channelled vortex. You play him as a lockdown Support who silences the carry’s escape, then pulls with the ult.",
+      "tagline": "Same protection cheese as Ymir \u2014 but your silence gets longer.",
+      "hook_label": "Item Protections \u2192 longer silence",
+      "ability_plain": "Shroud of Darkness silences in a cone. Silence duration scales +0.2 seconds per 100 Item Protections (max 2 stacks). Stack protections and the silence window grows \u2014 enemies cannot dash, ult, or beads through your setup as easily. Blight cuts their damage; Devour Souls heals you from protections; Pillar of Agony is a channelled vortex. You play him as a lockdown Support who silences the carry\u2019s escape, then pulls with the ult.",
       "playstyle": "Leap in, shroud the priority target for the stretched silence, then Pillar when they cannot leave. Build Thebes + Breastplate + Genji like Ymir so Item Protections are high before you fight. Contagion and Binding keep them stuck and anti-healed. Spectral answers physical carries. You win fights by deleting their buttons for longer, not by Thoth burst.",
-      "starter_why": "Selflessness — Support path income for the protection shell.",
-      "relics_why": "Beads and Aegis — survive long enough to finish Pillar after the silence lands.",
+      "starter_why": "Selflessness \u2014 Support path income for the protection shell.",
+      "relics_why": "Beads and Aegis \u2014 survive long enough to finish Pillar after the silence lands.",
       "item_why": [
         {
           "match": "thebes",
-          "why": "Dual Item Protections from assists — directly lengthens Shroud silence."
+          "why": "Dual Item Protections from assists \u2014 directly lengthens Shroud silence."
         },
         {
           "match": "breastplate",
@@ -357,7 +357,7 @@
         },
         {
           "match": "genji",
-          "why": "Magical protections + CDR — fills the other half of the Item Protections pool."
+          "why": "Magical protections + CDR \u2014 fills the other half of the Item Protections pool."
         },
         {
           "match": "contagion",
@@ -373,7 +373,7 @@
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "kuzenbo-support",
@@ -383,14 +383,14 @@
       "headline": "Max-HP mitigation + shell reflect",
       "tagline": "Water Bowl stacks mitigation from Max HP taken; Shell Spikes reflects damage back.",
       "hook_label": "Max HP mitigation + damage reflect",
-      "ability_plain": "Water Bowl (passive) stacks damage mitigation based on Max HP damage you take — the tankier you are, the more you shrug off. Shell Spikes reflects a percent of damage taken (and NeNe Kappas also reflect while active). NeNe Kappa can move a portion of your Health and Protections onto the pet. Slam and walls give lockdown. This Support path stacks Max HP and reflect items so every hit into you (or your Kappa) hurts them back.",
-      "playstyle": "Soak poke on purpose to stack Water Bowl, then fight in their faces with Shell Spikes up. Thebes and Contagion grow Max HP; Mystical ticks while you sit mid-fight; Nemean and reflect passives amplify Shell Spikes; Isolation sticks people on the Kappa. Mid/Jungle variants lean Chronos + Ethereal for uptime — Support stays the aura HP shell. Do not buy Thoth/Cosmic glass.",
-      "starter_why": "Selflessness — Support gold to rush Thebes/Contagion before the reflect shell matters.",
-      "relics_why": "Beads and Aegis — classic Support; you need to live through the engage you started.",
+      "ability_plain": "Water Bowl (passive) stacks damage mitigation based on Max HP damage you take \u2014 the tankier you are, the more you shrug off. Shell Spikes reflects a percent of damage taken (and NeNe Kappas also reflect while active). NeNe Kappa can move a portion of your Health and Protections onto the pet. Slam and walls give lockdown. This Support path stacks Max HP and reflect items so every hit into you (or your Kappa) hurts them back.",
+      "playstyle": "Soak poke on purpose to stack Water Bowl, then fight in their faces with Shell Spikes up. Thebes and Contagion grow Max HP; Mystical ticks while you sit mid-fight; Nemean and reflect passives amplify Shell Spikes; Isolation sticks people on the Kappa. Mid/Jungle variants lean Chronos + Ethereal for uptime \u2014 Support stays the aura HP shell. Do not buy Thoth/Cosmic glass.",
+      "starter_why": "Selflessness \u2014 Support gold to rush Thebes/Contagion before the reflect shell matters.",
+      "relics_why": "Beads and Aegis \u2014 classic Support; you need to live through the engage you started.",
       "item_why": [
         {
           "match": "thebes",
-          "why": "Assist HP/prot stacks — more Max HP for Water Bowl mitigation and a fatter shell."
+          "why": "Assist HP/prot stacks \u2014 more Max HP for Water Bowl mitigation and a fatter shell."
         },
         {
           "match": "contagion",
@@ -402,7 +402,7 @@
         },
         {
           "match": "mystical",
-          "why": "Aura damage while you body-block — pairs with standing in the pit to reflect."
+          "why": "Aura damage while you body-block \u2014 pairs with standing in the pit to reflect."
         },
         {
           "match": "ethereal",
@@ -410,11 +410,11 @@
         },
         {
           "match": "nemean",
-          "why": "Hide of the Nemean Lion — extra reflect that stacks with Shell Spikes."
+          "why": "Hide of the Nemean Lion \u2014 extra reflect that stacks with Shell Spikes."
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "kuzenbo-spirits-solo",
@@ -422,16 +422,16 @@
       "role": "Solo",
       "aspect": "Aspect of Spirits",
       "headline": "Spirit lifesteal bruiser",
-      "tagline": "3% LS per orbiting Kappa + INT/prot-scaled spirit damage — stack item LS and sit in melee.",
+      "tagline": "3% LS per orbiting Kappa + INT/prot-scaled spirit damage \u2014 stack item LS and sit in melee.",
       "hook_label": "Aspect LS + INT + dual prots",
-      "ability_plain": "Aspect of Spirits rewrites the kit. Water Bowl no longer gives mitigation — it spawns orbiting Kappa Spirits. You gain 3% Lifesteal for each spirit summoned. Shell Spikes no longer reflects; it throws Spirit Kappas (50% Intelligence scaling). Orbit ticks scale with Intelligence plus Physical and Magical Protections. Lifesteal only pays when you deal damage, so this path stacks item LS with INT and dual prots and stays in their faces so spirits keep ticking.",
-      "playstyle": "Lane with Warrior's Axe (or Vampiric Shroud if you want earlier LS). Rush Gluttonous for INT + 7.5% LS + pen. Chronos keeps 2 up so you throw spirits often. Ethereal fattens you and steals HP. Prophetic gives both prot types for orbit damage. Cap with Bancroft's or Pearl. Skip Contagion/Nemean — reflect is gone on this aspect.",
-      "starter_why": "Warrior's Axe — Solo lane pressure; optional Vampiric Shroud if you want LS from the first back.",
-      "relics_why": "Beads and Aegis — live through the brawl so spirits and Gluttonous keep healing.",
+      "ability_plain": "Aspect of Spirits rewrites the kit. Water Bowl no longer gives mitigation \u2014 it spawns orbiting Kappa Spirits. You gain 3% Lifesteal for each spirit summoned. Shell Spikes no longer reflects; it throws Spirit Kappas (50% Intelligence scaling). Orbit ticks scale with Intelligence plus Physical and Magical Protections. Lifesteal only pays when you deal damage, so this path stacks item LS with INT and dual prots and stays in their faces so spirits keep ticking.",
+      "playstyle": "Lane with Warrior's Axe (or Vampiric Shroud if you want earlier LS). Rush Gluttonous for INT + 7.5% LS + pen. Chronos keeps 2 up so you throw spirits often. Ethereal fattens you and steals HP. Prophetic gives both prot types for orbit damage. Cap with Bancroft's or Pearl. Skip Contagion/Nemean \u2014 reflect is gone on this aspect.",
+      "starter_why": "Warrior's Axe \u2014 Solo lane pressure; optional Vampiric Shroud if you want LS from the first back.",
+      "relics_why": "Beads and Aegis \u2014 live through the brawl so spirits and Gluttonous keep healing.",
       "item_why": [
         {
           "match": "gluttonous",
-          "why": "INT + 7.5% LS + HP + 10% pen. Best aspect core — item LS stacks with spirit LS and stores heal as bonus AA damage."
+          "why": "INT + 7.5% LS + HP + 10% pen. Best aspect core \u2014 item LS stacks with spirit LS and stores heal as bonus AA damage."
         },
         {
           "match": "chronos",
@@ -439,19 +439,19 @@
         },
         {
           "match": "ethereal",
-          "why": "INT + Max HP and steals HP on ability hits — stay fat while spirits tick and LS pays out."
+          "why": "INT + Max HP and steals HP on ability hits \u2014 stay fat while spirits tick and LS pays out."
         },
         {
           "match": "prophetic",
-          "why": "Dual Physical and Magical Protections. Orbit damage scales 15% of each — this item feeds the spirit aura."
+          "why": "Dual Physical and Magical Protections. Orbit damage scales 15% of each \u2014 this item feeds the spirit aura."
         },
         {
           "match": "bancroft",
-          "why": "Another 7.5% LS + INT. Ramps harder as you drop HP in the pit — pairs with spirit LS."
+          "why": "Another 7.5% LS + INT. Ramps harder as you drop HP in the pit \u2014 pairs with spirit LS."
         },
         {
           "match": "pearl",
-          "why": "Wish-Granting Pearl — huge INT for Spirit throws plus a fat HP chunk."
+          "why": "Wish-Granting Pearl \u2014 huge INT for Spirit throws plus a fat HP chunk."
         },
         {
           "match": "soul gem",
@@ -459,7 +459,7 @@
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "kuzenbo-spirits-support",
@@ -470,13 +470,13 @@
       "tagline": "Umbral Link shares your spirit lifesteal with the duo while dual prots feed orbit damage.",
       "hook_label": "Aspect LS shared via Umbral",
       "ability_plain": "Same Aspect of Spirits rules: orbiting Kappas grant 3% Lifesteal each, throws scale with INT, orbit scales INT + both protections. On Support you keep Thebes for aura HP, then Umbral Link (10% LS that splits healing to nearby allies) so your spirit sustain feeds the carry. Prophetic dual prots amp orbit ticks. Gluttonous and Ethereal keep INT/LS/HP without going glass mage.",
-      "playstyle": "Selflessness into Thebes as usual. Second back prioritizes Umbral Link so spirit LS becomes team healing. Prophetic for dual-prot orbit damage. Gluttonous + Ethereal for selfish LS and HP. Chronos if you need more 2 uptime; Isolation if the lane needs slow stick. Do not buy Nemean/Contagion reflect packages — Shell Spikes does not reflect on this aspect.",
-      "starter_why": "Selflessness — Support gold and shared sustain while you stack Thebes.",
-      "relics_why": "Beads and Aegis — peel so you stay alive with spirits orbiting the pit.",
+      "playstyle": "Selflessness into Thebes as usual. Second back prioritizes Umbral Link so spirit LS becomes team healing. Prophetic for dual-prot orbit damage. Gluttonous + Ethereal for selfish LS and HP. Chronos if you need more 2 uptime; Isolation if the lane needs slow stick. Do not buy Nemean/Contagion reflect packages \u2014 Shell Spikes does not reflect on this aspect.",
+      "starter_why": "Selflessness \u2014 Support gold and shared sustain while you stack Thebes.",
+      "relics_why": "Beads and Aegis \u2014 peel so you stay alive with spirits orbiting the pit.",
       "item_why": [
         {
           "match": "thebes",
-          "why": "Assist stacks of HP/prots — you still need a Support shell so spirits can sit in fights."
+          "why": "Assist stacks of HP/prots \u2014 you still need a Support shell so spirits can sit in fights."
         },
         {
           "match": "umbral",
@@ -492,7 +492,7 @@
         },
         {
           "match": "ethereal",
-          "why": "INT + HP steal — bulk for frontline Support without abandoning spirit scaling."
+          "why": "INT + HP steal \u2014 bulk for frontline Support without abandoning spirit scaling."
         },
         {
           "match": "chronos",
@@ -500,7 +500,7 @@
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "kuzenbo-spirits-mid",
@@ -508,12 +508,12 @@
       "role": "Mid",
       "aspect": "Aspect of Spirits",
       "headline": "CDR spirit roam Mid",
-      "tagline": "Chronos + Gluttonous roam — throw spirits, stack LS, dual-prot orbit while you rotate.",
+      "tagline": "Chronos + Gluttonous roam \u2014 throw spirits, stack LS, dual-prot orbit while you rotate.",
       "hook_label": "Aspect LS Mid roam",
-      "ability_plain": "Aspect Mid keeps the spirit LS fantasy but prioritizes Chronos uptime and Gluttonous sustain so you can roam with NeNe and Spirit throws. Ethereal and Prophetic keep INT and dual prots for orbit damage. Bancroft's or Soul Gem caps the LS stack. No Thebes — too slow for Mid tempo.",
+      "ability_plain": "Aspect Mid keeps the spirit LS fantasy but prioritizes Chronos uptime and Gluttonous sustain so you can roam with NeNe and Spirit throws. Ethereal and Prophetic keep INT and dual prots for orbit damage. Bancroft's or Soul Gem caps the LS stack. No Thebes \u2014 too slow for Mid tempo.",
       "playstyle": "Conduit into Chronos or Gluttonous. Fight in river/side waves where spirits can tick on multiple targets. Throw 2 on cooldown. Build dual prots before full glass pen. Skip Contagion/Nemean.",
-      "starter_why": "Conduit Gem — Mid lane adaptive power into the LS/INT path.",
-      "relics_why": "Beads and Blink or Aegis — roam tools; live long enough for spirit LS to matter.",
+      "starter_why": "Conduit Gem \u2014 Mid lane adaptive power into the LS/INT path.",
+      "relics_why": "Beads and Blink or Aegis \u2014 roam tools; live long enough for spirit LS to matter.",
       "item_why": [
         {
           "match": "chronos",
@@ -521,7 +521,7 @@
         },
         {
           "match": "gluttonous",
-          "why": "Core INT LS pen item — stacks with aspect LS."
+          "why": "Core INT LS pen item \u2014 stacks with aspect LS."
         },
         {
           "match": "ethereal",
@@ -541,7 +541,7 @@
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     },
     {
       "id": "kuzenbo-spirits-jungle",
@@ -551,14 +551,14 @@
       "headline": "Gluttonous spirit gank Jungle",
       "tagline": "Clear on Gluttonous LS, gank with spirit throws, dual-prot orbit in the pit.",
       "hook_label": "Aspect LS Jungle clear/gank",
-      "ability_plain": "Jungle Spirits uses Gluttonous as clear and fight sustain, Chronos for throw uptime, Ethereal/Prophetic for INT + dual-prot orbit damage, then Soul Gem / Bancroft's / Typhon to stack more LS. Aspect LS makes camp clear and skirmishes sticky. Reflect items are wrong — Shell Spikes throws spirits now.",
+      "ability_plain": "Jungle Spirits uses Gluttonous as clear and fight sustain, Chronos for throw uptime, Ethereal/Prophetic for INT + dual-prot orbit damage, then Soul Gem / Bancroft's / Typhon to stack more LS. Aspect LS makes camp clear and skirmishes sticky. Reflect items are wrong \u2014 Shell Spikes throws spirits now.",
       "playstyle": "Bumba's into Gluttonous. Keep spirits up in camps and on ganks. Chronos second or third. Dive with slam + thrown spirits, sit in melee so orbit + LS pay out. No Thebes.",
-      "starter_why": "Bumba's Cudgel — Jungle clear starter into the LS path.",
-      "relics_why": "Beads and Blink — standard Jungle engage/escape while spirits work.",
+      "starter_why": "Bumba's Cudgel \u2014 Jungle clear starter into the LS path.",
+      "relics_why": "Beads and Blink \u2014 standard Jungle engage/escape while spirits work.",
       "item_why": [
         {
           "match": "gluttonous",
-          "why": "Clear + fight LS with INT and pen — the Jungle aspect opener."
+          "why": "Clear + fight LS with INT and pen \u2014 the Jungle aspect opener."
         },
         {
           "match": "chronos",
@@ -582,19 +582,19 @@
         },
         {
           "match": "typhon",
-          "why": "Stacking INT LS pet — snowballs off Jungle kills/assists."
+          "why": "Stacking INT LS pet \u2014 snowballs off Jungle kills/assists."
         }
       ],
       "patch": "OB46",
-      "patch_label": "OB46 · King Kappa"
+      "patch_label": "OB46 \u00b7 King Kappa"
     }
   ],
   "current_patch": "OB47",
   "current_patch_title": "The Night Update",
   "overview": {
-    "headline": "OB47 · The Night Update",
+    "headline": "OB47 \u00b7 The Night Update",
     "summary": "Nox joins the roster, Izanami gets a new Sickle aspect, and Support starters got a little tankier. Tap a chip for the short version of who got stronger, who got trimmed, and which items are worth a look.",
-    "disclaimer": "These are early reads from the patch notes and our build model — ranked samples are still thin. Featured paths are guided ideas, not a promise.",
+    "disclaimer": "These are early reads from the patch notes and our build model \u2014 ranked samples are still thin. Featured paths are guided ideas, not a promise.",
     "gods": [
       {
         "name": "Nox",
@@ -606,7 +606,7 @@
         "name": "Hachiman",
         "role": "Carry",
         "lean": "up",
-        "why": "His passive now stacks attack speed twice as fast early, and Eagle Eye hits a bit harder. Same crit Carry plan — you just come online sooner in lane."
+        "why": "His passive now stacks attack speed twice as fast early, and Eagle Eye hits a bit harder. Same crit Carry plan \u2014 you just come online sooner in lane."
       },
       {
         "name": "Ne Zha",
@@ -624,7 +624,7 @@
         "name": "Ah Puch",
         "role": "Mid",
         "lean": "up",
-        "why": "His ult scales better with Intelligence each tick. Same creepy pit mage — the big button just hurts more."
+        "why": "His ult scales better with Intelligence each tick. Same creepy pit mage \u2014 the big button just hurts more."
       },
       {
         "name": "Hel",
@@ -636,13 +636,13 @@
         "name": "Hou Yi",
         "role": "Carry",
         "lean": "down",
-        "why": "Ricochet is locked to a 10s cooldown and hits softer. On the aspect, basics only bounce off marked targets — you have to mark people more carefully."
+        "why": "Ricochet is locked to a 10s cooldown and hits softer. On the aspect, basics only bounce off marked targets \u2014 you have to mark people more carefully."
       },
       {
         "name": "Nike",
         "role": "Flex",
         "lean": "down",
-        "why": "Rend does less, and her aspect laurels no longer trigger item effects. Still a stubborn fighter — a few free tricks got taken away."
+        "why": "Rend does less, and her aspect laurels no longer trigger item effects. Still a stubborn fighter \u2014 a few free tricks got taken away."
       },
       {
         "name": "Nut",
@@ -660,7 +660,7 @@
       {
         "name": "Selflessness",
         "lean": "up",
-        "why": "Same idea — more early protections on the Support starter. If you already bought this, you just got a free little shell."
+        "why": "Same idea \u2014 more early protections on the Support starter. If you already bought this, you just got a free little shell."
       },
       {
         "name": "Ancient Signet",
@@ -670,7 +670,7 @@
       {
         "name": "Lotus Sickle / Eros' Bow / Soul Locket",
         "lean": "up",
-        "why": "Jormungandr’s haze and bellow can now trigger these heal/buff items. Niche, but serpent Supports suddenly have a real enchanter toy box."
+        "why": "Jormungandr\u2019s haze and bellow can now trigger these heal/buff items. Niche, but serpent Supports suddenly have a real enchanter toy box."
       },
       {
         "name": "Soul Locket",
@@ -680,7 +680,7 @@
       {
         "name": "Lifebinder",
         "lean": "fix",
-        "why": "Heal scaling works the way the item card always said. Heal Supports finally get the full mark → ally hit → heal bomb."
+        "why": "Heal scaling works the way the item card always said. Heal Supports finally get the full mark \u2192 ally hit \u2192 heal bomb."
       }
     ]
   }

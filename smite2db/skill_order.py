@@ -13,12 +13,55 @@ Rules (SMITE-style):
 
 from __future__ import annotations
 
+import json
 import re
 import sqlite3
+from pathlib import Path
 from typing import Any
 
 # Ult point levels (1-indexed player level)
 ULT_LEVELS = (5, 9, 13, 17, 20)
+
+
+def _skill_override_max_order(
+    god_name: str | None,
+    role: str | None,
+) -> list[int] | None:
+    """Optional ``skill_max_order`` / ``skill_max_order_by_role`` from kit_overrides.json."""
+    if not god_name:
+        return None
+    path = Path(__file__).resolve().parent.parent / "data" / "kit_overrides.json"
+    if not path.is_file():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    if not isinstance(data, dict):
+        return None
+    entry = data.get(god_name) or data.get((god_name or "").strip())
+    if not isinstance(entry, dict):
+        return None
+    by_role = entry.get("skill_max_order_by_role") or {}
+    raw = None
+    if role and isinstance(by_role, dict):
+        raw = by_role.get(role)
+    if raw is None:
+        raw = entry.get("skill_max_order")
+    if not isinstance(raw, (list, tuple)) or not raw:
+        return None
+    out: list[int] = []
+    for x in raw:
+        try:
+            n = int(x)
+        except (TypeError, ValueError):
+            continue
+        if n in (1, 2, 3) and n not in out:
+            out.append(n)
+    for n in (1, 2, 3):
+        if n not in out:
+            out.append(n)
+    return out or None
 
 
 def _slot_num(slot: str | None) -> int | None:
@@ -104,6 +147,22 @@ def _ability_priority_score(
         else:
             score -= 8
 
+    # Prot-conversion kits (e.g. Bellona Shield Bash): damage/reflect scale off protections.
+    # Prefer on frontline roles; Jungle assassin paths keep clear/steroid max via override or default.
+    if role in ("Solo", "Support", "Mid"):
+        try:
+            stats_extra = str(get("stats_text") or "")
+        except (KeyError, IndexError, TypeError):
+            stats_extra = ""
+        stats = f"{stats_extra} {desc}".lower()
+        if "reflect" in stats and "protection" in stats:
+            score += 35
+        if re.search(
+            r"(?:damage|reflect).{0,40}(?:physical and magical protection|% physical)",
+            stats,
+        ):
+            score += 25
+
     return score
 
 
@@ -112,7 +171,7 @@ def _load_levelable_abilities(
 ) -> dict[int, dict[str, Any]]:
     rows = conn.execute(
         """
-        SELECT a.slot, a.slot_order, a.name, a.description,
+        SELECT a.slot, a.slot_order, a.name, a.description, a.stats_text,
                m.damage_rank5, m.scaling_str_pct, m.scaling_int_pct,
                m.cooldown_rank5, m.power_score, m.burst_proxy, m.dps_proxy,
                m.utility_score, m.has_cc, m.has_heal, m.has_shield,
@@ -186,6 +245,7 @@ def compute_skill_order(
     *,
     role: str | None = None,
     tags: list[str] | set[str] | None = None,
+    god_name: str | None = None,
 ) -> dict[str, Any] | None:
     abs_map = _load_levelable_abilities(conn, god_id)
     if not all(n in abs_map for n in (1, 2, 3, 4)):
@@ -210,14 +270,24 @@ def compute_skill_order(
         if n in abs_map and n not in max_order:
             max_order.append(n)
 
+    override = _skill_override_max_order(god_name, role)
+    if override:
+        max_order = [n for n in override if n in abs_map]
+        for n in (1, 2, 3):
+            if n in abs_map and n not in max_order:
+                max_order.append(n)
+
     seq = build_level_sequence(max_order)
     # Compact display: 1/3/2/3/4/3/3/3/4/...
     order_str = "/".join(str(x) for x in seq)
     # Priority line always leads with ult
     priority = "4 > " + " > ".join(str(n) for n in max_order)
-    top = scored[0]
     names = {n: abs_map[n].get("name") for n in abs_map}
-    note = f"Max {top[1]} ({top[2]}) first; take ult at 5/9/13/17/20."
+    top_n = max_order[0] if max_order else scored[0][1]
+    top_name = names.get(top_n) or f"Ability {top_n}"
+    note = f"Max {top_n} ({top_name}) first; take ult at 5/9/13/17/20."
+    if override:
+        note += " (kit override)."
 
     return {
         "skill_priority": priority,
