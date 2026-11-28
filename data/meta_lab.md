@@ -2,16 +2,15 @@
 
 Kit + patch model — not live win rates. Staples/coverage reflect algorithm recommended paths; flex chips are situational swaps.
 
-_Generated: 2026-11-28T15:45:16.673487+00:00_
+_Generated: 2026-11-28T22:09:49.575874+00:00_
 
 ## Weekly themes
 
-- OB47 · The Night Update: Nox joins the roster, Izanami gets a new Sickle aspect, and Support starters got a little tankier. Tap a chip for the short version of who got stronger, who got trimmed, and which items are worth a look.
-- Looking stronger: Nox, Hachiman, Ne Zha, Izanami, Ah Puch.
-- Got trimmed: Hel, Hou Yi, Nike, Nut.
-- Items worth a look: War Flag, Selflessness, Ancient Signet, Lotus Sickle / Eros' Bow / Soul Locket, Lifebinder.
+- Secret kit → item cheeses: Fresh Featured slate. These paths lean on kit text most players skip — Shield Bash scaling off both prots, ferry Max HP, Retribution reflect, Frost Breath stun stretch. Tap a chip for the short version.
+- Looking stronger: Bellona, Bellona, Charon, Nemesis, Ymir.
+- Items worth a look: Gauntlet of Thebes, Contagion, Hide of the Nemean Lion, Ethereal Staff, Mystical Mail.
 - Support paths under-buy anti-crit (Spectral on ~8.0% of recs) — flex Spectral almost every game.
-- Support/Solo anti-heal is rare in defaults (~16.0% support) — Stygian/Brawler's is a live flex.
+- Support/Solo anti-heal is rare in defaults (~20.0% support) — Stygian/Brawler's is a live flex.
 - Gods rising (r5 patch): Hachiman, Ne Zha, Ah Puch, Chronos.
 - Items hot (r5 patch): Gluttonous Grimoire, Selflessness, War Flag, Eros' Bow.
 - Patch axes (avg r5): damage +0.14, survivability -0.03, cooldown -0.03.
@@ -26,12 +25,12 @@ _Generated: 2026-11-28T15:45:16.673487+00:00_
 | Odysseus' Bow | 17 | 70.8 |
 | Deathbringer | 14 | 58.3 |
 | Devourer's Gauntlet | 11 | 45.8 |
+| Qin's Blade | 10 | 41.7 |
 | The Executioner | 10 | 41.7 |
 | Eye of the Storm | 10 | 41.7 |
-| Qin's Blade | 10 | 41.7 |
+| The Cosmic Horror | 5 | 20.8 |
 | Book of Thoth | 5 | 20.8 |
 | Soul Reaver | 5 | 20.8 |
-| The Cosmic Horror | 5 | 20.8 |
 | Spear of Desolation | 5 | 20.8 |
 | Sands Of Time | 4 | 16.7 |
 | Tekko-Kagi | 4 | 16.7 |
@@ -49,8 +48,8 @@ _Generated: 2026-11-28T15:45:16.673487+00:00_
 | Soul Reaver | 9 | 33.3 |
 | Gem of Isolation | 8 | 29.6 |
 | Totem of Death | 8 | 29.6 |
-| Spear Of The Magus | 5 | 18.5 |
 | Gluttonous Grimoire | 5 | 18.5 |
+| Spear Of The Magus | 5 | 18.5 |
 | Divine Ruin | 5 | 18.5 |
 | Doom Orb | 4 | 14.8 |
 | Rod of Tahuti | 4 | 14.8 |
@@ -73,10 +72,10 @@ _Generated: 2026-11-28T15:45:16.673487+00:00_
 | Bloodforge | 5 | 21.7 |
 | Avatar's Parashu | 4 | 17.4 |
 | Damaru | 3 | 13.0 |
-| Book of Thoth | 1 | 4.3 |
-| Rod of Tahuti | 1 | 4.3 |
 | Spear Of The Magus | 1 | 4.3 |
-| The Cosmic Horror | 1 | 4.3 |
+| Rod of Tahuti | 1 | 4.3 |
+| Soul Gem | 1 | 4.3 |
+| Spear of Desolation | 1 | 4.3 |
 
 ### Solo (21 paths)
 
@@ -84,18 +83,18 @@ _Generated: 2026-11-28T15:45:16.673487+00:00_
 |------|------:|--:|
 | Shifter's Shield | 13 | 61.9 |
 | Gauntlet of Thebes | 10 | 47.6 |
-| Eye of the Storm | 10 | 47.6 |
 | Genji's Guard | 10 | 47.6 |
-| Prophetic Cloak | 9 | 42.9 |
+| Eye of the Storm | 10 | 47.6 |
+| Prophetic Cloak | 8 | 38.1 |
 | Contagion | 8 | 38.1 |
-| Breastplate of Valor | 6 | 28.6 |
 | Stone of Binding | 6 | 28.6 |
+| Breastplate of Valor | 5 | 23.8 |
 | Shield of the Phoenix | 5 | 23.8 |
 | Gladiator's Shield | 4 | 19.0 |
+| Leviathan's Hide | 4 | 19.0 |
 | Mystical Mail | 4 | 19.0 |
 | Ethereal Staff | 4 | 19.0 |
 | Wyrmskin Hide | 3 | 14.3 |
-| Leviathan's Hide | 3 | 14.3 |
 | Kinetic Cuirass | 3 | 14.3 |
 
 ### Support (25 paths)
@@ -104,19 +103,19 @@ _Generated: 2026-11-28T15:45:16.673487+00:00_
 |------|------:|--:|
 | Gauntlet of Thebes | 24 | 96.0 |
 | Gem of Isolation | 15 | 60.0 |
-| Contagion | 12 | 48.0 |
 | Stone of Binding | 11 | 44.0 |
-| Prophetic Cloak | 11 | 44.0 |
+| Contagion | 11 | 44.0 |
+| Prophetic Cloak | 10 | 40.0 |
 | Gladiator's Shield | 8 | 32.0 |
-| Ethereal Staff | 8 | 32.0 |
-| Leviathan's Hide | 6 | 24.0 |
+| Leviathan's Hide | 8 | 32.0 |
+| Ethereal Staff | 7 | 28.0 |
+| Stygian Anchor | 5 | 20.0 |
 | Midgardian Mail | 4 | 16.0 |
 | Rod Of Asclepius | 4 | 16.0 |
 | Lotus Sickle | 4 | 16.0 |
 | Genji's Guard | 4 | 16.0 |
 | Alchemist Coat | 4 | 16.0 |
-| Breastplate of Valor | 4 | 16.0 |
-| Stygian Anchor | 4 | 16.0 |
+| Doublet of Binding | 4 | 16.0 |
 
 ## Answer coverage
 
@@ -140,9 +139,9 @@ _Generated: 2026-11-28T15:45:16.673487+00:00_
 
 ### Support
 - **vs crit**: 2/25 (8.0%)
-- **vs attack speed**: 7/25 (28.0%)
-- **vs magic damage**: 4/25 (16.0%)
-- **vs heals / sustain**: 4/25 (16.0%)
+- **vs attack speed**: 8/25 (32.0%)
+- **vs magic damage**: 6/25 (24.0%)
+- **vs heals / sustain**: 5/25 (20.0%)
 
 ## Trajectories — gods rising
 

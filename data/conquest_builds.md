@@ -34,7 +34,7 @@ This is the Carry job description + common items — not a complete build. Open 
 
 ### God-specific kit builds (use these)
 
-#### Cupid — S-tier (role rank #1, model 80.8)
+#### Cupid — S-tier (role rank #1, model 81.4)
 
 *Physical · Strength scaling (STR 116.6% / INT 86.4%)*
 
@@ -50,7 +50,7 @@ Cupid · Carry · archetype «crit_adc» (STR / physical). Kit effects: big ult 
   6. Odysseus' Bow (power, 2450g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Princess Bari — S-tier (role rank #2, model 75.6)
+#### Princess Bari — S-tier (role rank #2, model 75.1)
 
 *Magical · Intelligence scaling (STR 82.0% / INT 112.3%)*
 
@@ -66,7 +66,7 @@ Princess Bari · Carry · archetype «ability_mage_adc» (INT / magical). Kit ef
   6. Soul Reaver (power, 2950g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Hachiman — S-tier (role rank #3, model 70.0)
+#### Hachiman — S-tier (role rank #3, model 70.8)
 
 *Physical · Strength scaling (STR 58.7% / INT 0%)*
 
@@ -82,7 +82,7 @@ Hachiman · Carry · archetype «crit_adc» (STR / physical). Kit effects: basic
   6. Deathbringer (power, 2900g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Hou Yi — A-tier (role rank #4, model 66.2)
+#### Hou Yi — A-tier (role rank #4, model 65.4)
 
 *Physical · Hybrid scaling (STR 48.3% / INT 53.5%)*
 
@@ -98,7 +98,7 @@ Hou Yi · Carry · archetype «power_adc» (STR / physical). Kit effects: big ul
   6. Deathbringer (power, 2900g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Sol — A-tier (role rank #5, model 64.0)
+#### Sol — A-tier (role rank #5, model 64.1)
 
 *Magical · Intelligence scaling (STR 21.8% / INT 50.7%)*
 
@@ -130,23 +130,7 @@ Chronos · Carry · archetype «ability_mage_adc» (INT / magical). Kit effects:
   6. Soul Reaver (power, 2950g)
 - **Relics:** Aegis of Acceleration (28.0), Purification Beads (27.7)
 
-#### Danzaburou — A-tier (role rank #7, model 60.5)
-
-*Physical · Hybrid scaling (STR 113.4% / INT 119.3%)*
-
-Danzaburou · Carry · archetype «crit_adc» (STR / physical). Kit effects: channel / cast time, big ult spike, basic-attack kit, hard crowd control, CC immunity in kit, lots of CC. Tags: aa, anti_cc, burst, channel, dot, hard_cc, heal, high_cc. Style burst 72%/dps 28%; patch new (net +0.0, r5 +0.0). Patch axes (r5): general +0.0, heal +0.0, attack_speed -0.0. Scale STR 113% / INT 119%. Path: Devourer's Gauntlet (lifesteal stacking); Odysseus' Bow (Carry path fit for kit profile); Riptalon (attack speed / crit carry core). Pen: Devourer's Gauntlet, Riptalon. Actives 0/2 · pen ≈ 10. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Gilded Arrow
-- **Buy order** (actives 0/2, pen ≈ 10.0):
-  1. Devourer's Gauntlet (power, 2500g)
-  2. Odysseus' Bow (power, 2450g)
-  3. Riptalon (pen, pen 10.0, 2700g)
-  4. Tyrfing (power, 2400g)
-  5. Eye of the Storm (power, 2600g)
-  6. Deathbringer (power, 2900g)
-- **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
-
-#### Anhur — B-tier (role rank #8, model 60.1)
+#### Anhur — A-tier (role rank #7, model 60.1)
 
 *Physical · Strength scaling (STR 121.5% / INT 0%)*
 
@@ -162,7 +146,23 @@ Anhur · Carry · archetype «crit_adc» (STR / physical). Kit effects: big ult 
   6. Deathbringer (power, 2900g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Ishtar — B-tier (role rank #9, model 54.1)
+#### Danzaburou — B-tier (role rank #8, model 59.7)
+
+*Physical · Hybrid scaling (STR 113.4% / INT 119.3%)*
+
+Danzaburou · Carry · archetype «crit_adc» (STR / physical). Kit effects: channel / cast time, big ult spike, basic-attack kit, hard crowd control, CC immunity in kit, lots of CC. Tags: aa, anti_cc, burst, channel, dot, hard_cc, heal, high_cc. Style burst 72%/dps 28%; patch new (net +0.0, r5 +0.0). Patch axes (r5): general +0.0, heal +0.0, attack_speed -0.0. Scale STR 113% / INT 119%. Path: Devourer's Gauntlet (lifesteal stacking); Odysseus' Bow (Carry path fit for kit profile); Riptalon (attack speed / crit carry core). Pen: Devourer's Gauntlet, Riptalon. Actives 0/2 · pen ≈ 10. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Gilded Arrow
+- **Buy order** (actives 0/2, pen ≈ 10.0):
+  1. Devourer's Gauntlet (power, 2500g)
+  2. Odysseus' Bow (power, 2450g)
+  3. Riptalon (pen, pen 10.0, 2700g)
+  4. Tyrfing (power, 2400g)
+  5. Eye of the Storm (power, 2600g)
+  6. Deathbringer (power, 2900g)
+- **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
+
+#### Ishtar — B-tier (role rank #9, model 54.5)
 
 *Physical · Strength scaling (STR 52.4% / INT 0%)*
 
@@ -338,7 +338,7 @@ Apollo · Carry · archetype «crit_adc» (STR / physical). Kit effects: basic-a
   6. Deathbringer (power, 2900g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Artemis — D-tier (role rank #20, model 37.3)
+#### Artemis — D-tier (role rank #20, model 37.7)
 
 *Physical · Strength scaling (STR 67.1% / INT 0%)*
 
@@ -354,7 +354,7 @@ Artemis · Carry · archetype «crit_adc» (STR / physical). Kit effects: basic-
   6. Deathbringer (power, 2900g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Izanami — D-tier (role rank #22, model 30.9)
+#### Izanami — D-tier (role rank #22, model 31.6)
 
 *Physical · Hybrid scaling (STR 92.9% / INT 84.5%)*
 
@@ -390,7 +390,7 @@ Geb · Carry · archetype «aa_mage» (INT / magical). ASPECT «Aspect of Calami
 
 *Physical · Strength scaling (STR 54.5% / INT 17.1%)*
 
-Kali · Carry · archetype «crit_adc» (STR / physical). ASPECT «Aspect of Unbound Destruction». Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage & heal her. Incense doesn't stun or proc Rupture but knocks back & applie Kit effects: protection shred, basic-attack kit, attack-speed steroid, self heal / drain, heavy healing, execute / threshold. Tags: aa, anti_cc, as_steroid, burst, execute, gap_close, hard_cc, heal. Style burst 40%/dps 85%; patch volatile (net -2.0, r5 +0.0). Patch axes (r5): damage -2.1, general +0.1, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Carry path fit for kit profile); Qin's Blade (Carry path fit for kit profile); The Reaper (penetration required for damage role). Pen: The Reaper. Actives 0/2 · pen ≈ 10. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
+Kali · Carry · archetype «crit_adc» (STR / physical). ASPECT «Aspect of Unbound Destruction». Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage & heal her. Incense doesn't stun or proc Rupture but knocks back & applie Kit effects: protection shred, basic-attack kit, attack-speed steroid, self heal / drain, heavy healing, execute / threshold. Tags: aa, anti_cc, as_steroid, burst, execute, gap_close, hard_cc, heal. Style burst 40%/dps 85%; patch volatile (net -2.2, r5 +0.0). Patch axes (r5): damage -2.1, general -0.0, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Carry path fit for kit profile); Qin's Blade (Carry path fit for kit profile); The Reaper (penetration required for damage role). Pen: The Reaper. Actives 0/2 · pen ≈ 10. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Gilded Arrow
 - **Buy order** (actives 0/2, pen ≈ 10.0):
@@ -450,7 +450,7 @@ This is the Mid job description + common items — not a complete build. Open a 
 
 ### God-specific kit builds (use these)
 
-#### Princess Bari — S-tier (role rank #1, model 75.6)
+#### Princess Bari — S-tier (role rank #1, model 75.1)
 
 *Magical · Intelligence scaling (STR 82.0% / INT 112.3%)*
 
@@ -466,7 +466,7 @@ Princess Bari · Mid · archetype «zone_mage» (INT / magical). Kit effects: bi
   6. Soul Reaver (power, 2950g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Baron Samedi — S-tier (role rank #2, model 70.6)
+#### Baron Samedi — S-tier (role rank #2, model 69.1)
 
 *Magical · Intelligence scaling (STR 0% / INT 69.6%)*
 
@@ -482,7 +482,7 @@ Baron Samedi · Mid · archetype «dot_mage» (INT / magical). Kit effects: dama
   6. Dreamer's Idol (pen, active, pen 10.0, 3500g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Scylla — S-tier (role rank #3, model 69.3)
+#### Scylla — S-tier (role rank #3, model 68.8)
 
 *Magical · Intelligence scaling (STR 0% / INT 94.2%)*
 
@@ -514,7 +514,7 @@ Hel · Mid · archetype «dot_mage» (INT / magical). Kit effects: damage over t
   6. Gem of Isolation (mitigate, 2450g)
 - **Relics:** Aegis of Acceleration (30.0), Purification Beads (24.7)
 
-#### Ah Puch — A-tier (role rank #5, model 65.8)
+#### Ah Puch — A-tier (role rank #5, model 65.7)
 
 *Magical · Intelligence scaling (STR 0% / INT 53.8%)*
 
@@ -546,7 +546,7 @@ Kukulkan · Mid · archetype «mana_mage» (INT / magical). Kit effects: big ult
   6. Gem of Isolation (mitigate, 2450g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Merlin — A-tier (role rank #7, model 64.5)
+#### Merlin — A-tier (role rank #7, model 64.4)
 
 *Magical · Intelligence scaling (STR 0% / INT 48.2%)*
 
@@ -562,7 +562,7 @@ Merlin · Mid · archetype «dot_mage» (INT / magical). Kit effects: damage ove
   6. Breastplate of Valor (defense, 2400g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Sol — A-tier (role rank #8, model 64.0)
+#### Sol — A-tier (role rank #8, model 64.1)
 
 *Magical · Intelligence scaling (STR 21.8% / INT 50.7%)*
 
@@ -594,7 +594,7 @@ Chronos · Mid · archetype «sustain_mage» (INT / magical). Kit effects: self 
   6. Totem of Death (power, 2800g)
 - **Relics:** Aegis of Acceleration (30.0), Purification Beads (24.7)
 
-#### Vulcan — B-tier (role rank #10, model 57.2)
+#### Vulcan — B-tier (role rank #10, model 56.6)
 
 *Magical · Intelligence scaling (STR 0% / INT 85.8%)*
 
@@ -610,23 +610,7 @@ Vulcan · Mid · archetype «burst_mage» (INT / magical). Kit effects: protecti
   6. Wish-Granting Pearl (power, 3550g)
 - **Relics:** Aegis of Acceleration (30.0), Purification Beads (24.7)
 
-#### Discordia — B-tier (role rank #11, model 57.1)
-
-*Magical · Intelligence scaling (STR 0% / INT 118.8%)*
-
-Discordia · Mid · archetype «sustain_mage» (INT / magical). Kit effects: self heal / drain, hard crowd control, dash / leap engage, ally buffs / auras, big ult spike, healing in kit. Tags: gap_close, hard_cc, heal, hybrid_bulk, long_cd, self_sustain, team_buff. Style burst 70%/dps 30%; patch stable (net -0.2, r5 +0.0). Patch axes (r5): utility -0.4, cooldown +0.3, damage -0.1. Scale STR 0% / INT 119%. Path: Spear Of The Magus (multi-hit / shred — stacks Magus passive); Spear of Desolation (flat pen + CDR for ability burst); The Cosmic Horror (penetration required for damage role). Pen: Spear Of The Magus, Spear of Desolation, The Cosmic Horror. Actives 0/2 · pen ≈ 30. Soft high-SR inspiration on 2 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Conduit Gem
-- **Buy order** (actives 0/2, pen ≈ 30.0):
-  1. Spear Of The Magus (pen, pen 10.0, 2700g)
-  2. Spear of Desolation (pen, pen 10.0, 2650g)
-  3. The Cosmic Horror (pen, pen 10.0, 2650g)
-  4. Soul Reaver (power, 2950g)
-  5. Gem of Isolation (mitigate, 2450g)
-  6. Contagion (defense, 2400g)
-- **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
-
-#### Eset — B-tier (role rank #12, model 56.1)
+#### Eset — B-tier (role rank #11, model 56.0)
 
 *Magical · Intelligence scaling (STR 0% / INT 52.7%)*
 
@@ -642,23 +626,23 @@ Eset · Mid · archetype «channel_mage» (INT / magical). Kit effects: channel 
   6. Totem of Death (power, 2800g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Poseidon — B-tier (role rank #13, model 52.6)
+#### Discordia — B-tier (role rank #12, model 53.5)
 
-*Magical · Intelligence scaling (STR 0% / INT 111.2%)*
+*Magical · Intelligence scaling (STR 0% / INT 118.8%)*
 
-Poseidon · Mid · archetype «zone_mage» (INT / magical). Kit effects: big ult spike, attack-speed steroid, pet / deployable, hard crowd control, burst combos, lots of CC. Tags: as_steroid, burst, dot, hard_cc, high_cc, long_cd, pet_zone, ult_nuke. Style burst 91%/dps 9%; patch stable (net +1.0, r5 +0.0). Patch axes (r5): general +0.5, damage +0.5, cooldown -0.0. Scale STR 0% / INT 111%. Path: Book of Thoth (mana stack → power scaling); Chronos' Pendant (CDR core for spam / channel kits); Spear of Desolation (flat pen + CDR for ability burst; damage buffed — power/pen). Pen: Book of Thoth, Spear of Desolation, The Cosmic Horror. Actives 0/2 · pen ≈ 20. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+Discordia · Mid · archetype «sustain_mage» (INT / magical). Kit effects: self heal / drain, hard crowd control, dash / leap engage, ally buffs / auras, big ult spike, healing in kit. Tags: gap_close, hard_cc, heal, hybrid_bulk, long_cd, self_sustain, team_buff. Style burst 70%/dps 30%; patch stable (net -0.2, r5 +0.0). Patch axes (r5): utility -0.4, cooldown +0.3, damage -0.1. Scale STR 0% / INT 119%. Path: Spear Of The Magus (multi-hit / shred — stacks Magus passive); Spear of Desolation (flat pen + CDR for ability burst); The Cosmic Horror (penetration required for damage role). Pen: Spear Of The Magus, Spear of Desolation, The Cosmic Horror. Actives 0/2 · pen ≈ 30. Soft high-SR inspiration on 2 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Conduit Gem
-- **Buy order** (actives 0/2, pen ≈ 20.0):
-  1. Book of Thoth (power, 2300g)
-  2. Chronos' Pendant (power, 2400g)
-  3. Spear of Desolation (pen, pen 10.0, 2650g)
-  4. The Cosmic Horror (pen, pen 10.0, 2650g)
-  5. Polynomicon (power, 2450g)
-  6. Wish-Granting Pearl (power, 3550g)
+- **Buy order** (actives 0/2, pen ≈ 30.0):
+  1. Spear Of The Magus (pen, pen 10.0, 2700g)
+  2. Spear of Desolation (pen, pen 10.0, 2650g)
+  3. The Cosmic Horror (pen, pen 10.0, 2650g)
+  4. Soul Reaver (power, 2950g)
+  5. Gem of Isolation (mitigate, 2450g)
+  6. Contagion (defense, 2400g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### The Morrigan — B-tier (role rank #14, model 52.3)
+#### The Morrigan — B-tier (role rank #13, model 53.3)
 
 *Magical · Intelligence scaling (STR 0% / INT 143.5%)*
 
@@ -673,6 +657,22 @@ The Morrigan · Mid · archetype «zone_mage» (INT / magical). Kit effects: big
   5. Divine Ruin (counter, 2500g)
   6. Rod of Tahuti (power, pen 5.0, 3000g)
 - **Relics:** Aegis of Acceleration (30.0), Purification Beads (24.7)
+
+#### Poseidon — B-tier (role rank #14, model 52.6)
+
+*Magical · Intelligence scaling (STR 0% / INT 111.2%)*
+
+Poseidon · Mid · archetype «zone_mage» (INT / magical). Kit effects: big ult spike, attack-speed steroid, pet / deployable, hard crowd control, burst combos, lots of CC. Tags: as_steroid, burst, dot, hard_cc, high_cc, long_cd, pet_zone, ult_nuke. Style burst 91%/dps 9%; patch stable (net +1.0, r5 +0.0). Patch axes (r5): general +0.5, damage +0.5, cooldown -0.0. Scale STR 0% / INT 111%. Path: Book of Thoth (mana stack → power scaling); Chronos' Pendant (CDR core for spam / channel kits); Spear of Desolation (flat pen + CDR for ability burst; damage buffed — power/pen). Pen: Book of Thoth, Spear of Desolation, The Cosmic Horror. Actives 0/2 · pen ≈ 20. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Conduit Gem
+- **Buy order** (actives 0/2, pen ≈ 20.0):
+  1. Book of Thoth (power, 2300g)
+  2. Chronos' Pendant (power, 2400g)
+  3. Spear of Desolation (pen, pen 10.0, 2650g)
+  4. The Cosmic Horror (pen, pen 10.0, 2650g)
+  5. Polynomicon (power, 2450g)
+  6. Wish-Granting Pearl (power, 3550g)
+- **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
 #### Neith — B-tier (role rank #15, model 51.8)
 
@@ -690,7 +690,7 @@ Neith · Mid · archetype «channel_mage» (STR / physical). Kit effects: channe
   6. Barbed Carver (power, 2500g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Nu Wa — B-tier (role rank #16, model 48.2)
+#### Nu Wa — B-tier (role rank #16, model 48.1)
 
 *Magical · Intelligence scaling (STR 0% / INT 78.2%)*
 
@@ -786,7 +786,7 @@ Ix Chel · Mid · archetype «channel_mage» (INT / magical). Kit effects: chann
   6. Totem of Death (power, 2800g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Zeus — C-tier (role rank #22, model 42.8)
+#### Zeus — C-tier (role rank #22, model 42.7)
 
 *Magical · Intelligence scaling (STR 0% / INT 62.1%)*
 
@@ -802,7 +802,7 @@ Zeus · Mid · archetype «burst_mage» (INT / magical). Kit effects: attack-spe
   6. Totem of Death (power, 2800g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Anubis — C-tier (role rank #23, model 42.0)
+#### Anubis — C-tier (role rank #23, model 41.9)
 
 *Magical · Intelligence scaling (STR 0% / INT 59.8%)*
 
@@ -818,39 +818,7 @@ Anubis · Mid · archetype «dot_mage» (INT / magical). Kit effects: damage ove
   6. Divine Ruin (power, 2500g)
 - **Relics:** Aegis of Acceleration (40.0), Blink Rune (33.3)
 
-#### Hecate — D-tier (role rank #24, model 41.8)
-
-*Magical · Intelligence scaling (STR 0% / INT 70.3%)*
-
-Hecate · Mid · archetype «channel_mage» (INT / magical). Kit effects: channel / cast time, hard crowd control, dash / leap engage, ally buffs / auras, burst combos, shields. Tags: burst, channel, gap_close, hard_cc, heal, long_cd, shield, team_buff. Style burst 57%/dps 43%; patch falling (net -1.8, r5 -1.2). Patch axes (r5): damage -1.2, general +0.0. Scale STR 0% / INT 70%. Path: Book of Thoth (mana stack → power scaling); Spear Of The Magus (multi-hit / shred — stacks Magus passive); Spear of Desolation (flat pen + CDR for ability burst). Pen: Book of Thoth, Spear Of The Magus, Spear of Desolation, The Cosmic Horror. Actives 0/2 · pen ≈ 30. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Conduit Gem
-- **Buy order** (actives 0/2, pen ≈ 30.0):
-  1. Book of Thoth (power, 2300g)
-  2. Spear Of The Magus (pen, pen 10.0, 2700g)
-  3. Spear of Desolation (pen, pen 10.0, 2650g)
-  4. Chronos' Pendant (power, 2400g)
-  5. The Cosmic Horror (pen, pen 10.0, 2650g)
-  6. Totem of Death (power, 2800g)
-- **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
-
-#### Agni — D-tier (role rank #25, model 41.5)
-
-*Magical · Intelligence scaling (STR 0% / INT 54.1%)*
-
-Agni · Mid · archetype «dot_mage» (INT / magical). Kit effects: damage over time, pet / deployable, hard crowd control, dash / leap engage, multi-hit / ticks, healing in kit. Tags: dot, gap_close, hard_cc, heal, heavy_dot, long_cd, pet_zone. Style burst 9%/dps 0%; patch falling (net -1.8, r5 -1.4). Patch axes (r5): cooldown -0.8, utility -0.6. Scale STR 0% / INT 54%. Path: Book of Thoth (mana stack → power scaling); Spear of Desolation (flat pen + CDR for ability burst); Doom Orb (mana stack → power scaling). Pen: Book of Thoth, Spear of Desolation, Doom Orb, The Cosmic Horror. Actives 0/2 · pen ≈ 30. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Conduit Gem
-- **Buy order** (actives 0/2, pen ≈ 30.0):
-  1. Book of Thoth (power, 2300g)
-  2. Spear of Desolation (pen, pen 10.0, 2650g)
-  3. Doom Orb (pen, pen 10.0, 2700g)
-  4. The Cosmic Horror (pen, pen 10.0, 2650g)
-  5. Gem of Isolation (mitigate, 2450g)
-  6. Totem of Death (power, 2800g)
-- **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
-
-#### Nox — D-tier (role rank #26, model 40.9)
+#### Nox — D-tier (role rank #24, model 41.8)
 
 *Magical · Intelligence scaling (STR 0% / INT 78.3%)*
 
@@ -866,7 +834,39 @@ Nox · Mid · archetype «dot_mage» (INT / magical). Kit effects: damage over t
   6. Divine Ruin (counter, 2500g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
 
-#### Aphrodite — D-tier (role rank #27, model 37.5)
+#### Hecate — D-tier (role rank #25, model 41.7)
+
+*Magical · Intelligence scaling (STR 0% / INT 70.3%)*
+
+Hecate · Mid · archetype «channel_mage» (INT / magical). Kit effects: channel / cast time, hard crowd control, dash / leap engage, ally buffs / auras, burst combos, shields. Tags: burst, channel, gap_close, hard_cc, heal, long_cd, shield, team_buff. Style burst 57%/dps 43%; patch falling (net -1.8, r5 -1.2). Patch axes (r5): damage -1.2, general +0.0. Scale STR 0% / INT 70%. Path: Book of Thoth (mana stack → power scaling); Spear Of The Magus (multi-hit / shred — stacks Magus passive); Spear of Desolation (flat pen + CDR for ability burst). Pen: Book of Thoth, Spear Of The Magus, Spear of Desolation, The Cosmic Horror. Actives 0/2 · pen ≈ 30. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Conduit Gem
+- **Buy order** (actives 0/2, pen ≈ 30.0):
+  1. Book of Thoth (power, 2300g)
+  2. Spear Of The Magus (pen, pen 10.0, 2700g)
+  3. Spear of Desolation (pen, pen 10.0, 2650g)
+  4. Chronos' Pendant (power, 2400g)
+  5. The Cosmic Horror (pen, pen 10.0, 2650g)
+  6. Totem of Death (power, 2800g)
+- **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
+
+#### Agni — D-tier (role rank #26, model 41.4)
+
+*Magical · Intelligence scaling (STR 0% / INT 54.1%)*
+
+Agni · Mid · archetype «dot_mage» (INT / magical). Kit effects: damage over time, pet / deployable, hard crowd control, dash / leap engage, multi-hit / ticks, healing in kit. Tags: dot, gap_close, hard_cc, heal, heavy_dot, long_cd, pet_zone. Style burst 9%/dps 0%; patch falling (net -1.8, r5 -1.4). Patch axes (r5): cooldown -0.8, utility -0.6. Scale STR 0% / INT 54%. Path: Book of Thoth (mana stack → power scaling); Spear of Desolation (flat pen + CDR for ability burst); Doom Orb (mana stack → power scaling). Pen: Book of Thoth, Spear of Desolation, Doom Orb, The Cosmic Horror. Actives 0/2 · pen ≈ 30. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Conduit Gem
+- **Buy order** (actives 0/2, pen ≈ 30.0):
+  1. Book of Thoth (power, 2300g)
+  2. Spear of Desolation (pen, pen 10.0, 2650g)
+  3. Doom Orb (pen, pen 10.0, 2700g)
+  4. The Cosmic Horror (pen, pen 10.0, 2650g)
+  5. Gem of Isolation (mitigate, 2450g)
+  6. Totem of Death (power, 2800g)
+- **Relics:** Purification Beads (32.7), Aegis of Acceleration (30.0)
+
+#### Aphrodite — D-tier (role rank #27, model 37.4)
 
 *Magical · Intelligence scaling (STR 0% / INT 57.9%)*
 
@@ -929,7 +929,7 @@ Ne Zha · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: 
   6. Heartseeker (pen, pen 10.0, 3000g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Tsukuyomi — S-tier (role rank #2, model 61.5)
+#### Tsukuyomi — S-tier (role rank #2, model 61.4)
 
 *Physical · Strength scaling (STR 157.1% / INT 112.5%)*
 
@@ -961,7 +961,7 @@ Mordred · Jungle · archetype «burst_assassin» (STR / physical). Kit effects:
   6. Avatar's Parashu (pen, active, pen 10.0, 3700g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Awilix — A-tier (role rank #4, model 59.7)
+#### Awilix — A-tier (role rank #4, model 59.6)
 
 *Physical · Strength scaling (STR 64.0% / INT 0%)*
 
@@ -977,7 +977,7 @@ Awilix · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: 
   6. The Crusher (pen, pen 10.0, 2750g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Ratatoskr — A-tier (role rank #5, model 58.9)
+#### Ratatoskr — A-tier (role rank #5, model 58.8)
 
 *Physical · Strength scaling (STR 89.0% / INT 0%)*
 
@@ -1009,7 +1009,7 @@ Fenrir · Jungle · archetype «aa_assassin» (STR / physical). Kit effects: cha
   6. Heartseeker (pen, pen 10.0, 3000g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Odin — A-tier (role rank #7, model 58.2)
+#### Odin — A-tier (role rank #7, model 58.1)
 
 *Physical · Strength scaling (STR 53.9% / INT 21.0%)*
 
@@ -1041,7 +1041,7 @@ Loki · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: ch
   6. Avatar's Parashu (pen, active, pen 10.0, 3700g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Achilles — B-tier (role rank #9, model 56.6)
+#### Achilles — B-tier (role rank #9, model 56.5)
 
 *Physical · Strength scaling (STR 82.9% / INT 0%)*
 
@@ -1057,7 +1057,7 @@ Achilles · Jungle · archetype «sustain_assassin» (STR / physical). Kit effec
   6. Arondight (pen, pen 10.0, 2550g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Mercury — B-tier (role rank #10, model 55.3)
+#### Mercury — B-tier (role rank #10, model 55.2)
 
 *Physical · Strength scaling (STR 64.8% / INT 0%)*
 
@@ -1089,7 +1089,7 @@ Gilgamesh · Jungle · archetype «sustain_assassin» (STR / physical). Kit effe
   6. Heartseeker (pen, pen 10.0, 3000g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Aladdin — B-tier (role rank #12, model 52.6)
+#### Aladdin — B-tier (role rank #12, model 52.0)
 
 *Magical · Hybrid scaling (STR 113.8% / INT 109.8%)*
 
@@ -1185,7 +1185,7 @@ Nemesis · Jungle · archetype «sustain_assassin» (STR / physical). Kit effect
   6. Mystical Mail (defense, 2550g)
 - **Relics:** Blink Rune (37.3), Sundering Arc (32.4)
 
-#### Pele — C-tier (role rank #18, model 42.2)
+#### Pele — C-tier (role rank #18, model 42.1)
 
 *Physical · Strength scaling (STR 91.7% / INT 0%)*
 
@@ -1201,7 +1201,7 @@ Pele · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: 
   6. Heartseeker (pen, pen 10.0, 3000g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Thor — C-tier (role rank #19, model 39.7)
+#### Thor — C-tier (role rank #19, model 40.4)
 
 *Physical · Strength scaling (STR 76.1% / INT 0%)*
 
@@ -1233,11 +1233,11 @@ Bastet · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: 
   6. Bloodforge (pen, active, pen 10.0, 2550g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Kali — D-tier (role rank #21, model 34.0)
+#### Kali — D-tier (role rank #21, model 33.7)
 
 *Physical · Strength scaling (STR 54.5% / INT 17.1%)*
 
-Kali · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: protection shred, self heal / drain, heavy healing, execute / threshold, hard crowd control, dash / leap engage. Tags: anti_cc, execute, gap_close, hard_cc, heal, heavy_heal, hybrid_bulk, long_cd. Style burst 0%/dps 100%; patch volatile (net -2.0, r5 +0.0). Patch axes (r5): damage -2.1, general +0.1, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Jungle path fit for kit profile); Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role). Pen: Jotunn's Revenge, Pendulum Blade, The Crusher. Actives 1/3 · pen ≈ 25. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
+Kali · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: protection shred, self heal / drain, heavy healing, execute / threshold, hard crowd control, dash / leap engage. Tags: anti_cc, execute, gap_close, hard_cc, heal, heavy_heal, hybrid_bulk, long_cd. Style burst 0%/dps 100%; patch volatile (net -2.2, r5 +0.0). Patch axes (r5): damage -2.1, general -0.0, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Jungle path fit for kit profile); Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role). Pen: Jotunn's Revenge, Pendulum Blade, The Crusher. Actives 1/3 · pen ≈ 25. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Bumba's Cudgel
 - **Buy order** (actives 1/3, pen ≈ 25.0):
@@ -1249,7 +1249,7 @@ Kali · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: 
   6. The Crusher (pen, pen 10.0, 2750g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Susano — D-tier (role rank #22, model 32.6)
+#### Susano — D-tier (role rank #22, model 32.5)
 
 *Physical · Strength scaling (STR 104.2% / INT 0%)*
 
@@ -1332,7 +1332,7 @@ Sun Wukong · Solo · archetype «sustain_solo» (STR / physical). Kit effects: 
   6. Wyrmskin Hide (mitigate, 2600g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Chaac — S-tier (role rank #2, model 73.9)
+#### Chaac — S-tier (role rank #2, model 75.9)
 
 *Physical · Strength scaling (STR 97.1% / INT 44.1%)*
 
@@ -1380,7 +1380,7 @@ Osiris · Solo · archetype «tank_solo» (STR / physical). Kit effects: attack-
   6. Doublet of Binding (mitigate, active, 2700g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Amaterasu — A-tier (role rank #5, model 62.9)
+#### Amaterasu — A-tier (role rank #5, model 60.8)
 
 *Physical · Hybrid scaling (STR 47.0% / INT 51.3%)*
 
@@ -1412,7 +1412,7 @@ Mordred · Solo · archetype «sustain_solo» (STR / physical). Kit effects: dam
   6. Kinetic Cuirass (mitigate, 2400g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Odin — A-tier (role rank #7, model 58.2)
+#### Odin — A-tier (role rank #7, model 58.1)
 
 *Physical · Strength scaling (STR 53.9% / INT 21.0%)*
 
@@ -1476,7 +1476,7 @@ Hercules · Solo · archetype «sustain_solo» (STR / physical). Kit effects: bi
   6. Eye of the Storm (power, 2600g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Achilles — B-tier (role rank #11, model 56.6)
+#### Achilles — B-tier (role rank #11, model 56.5)
 
 *Physical · Strength scaling (STR 82.9% / INT 0%)*
 
@@ -1524,7 +1524,7 @@ Bellona · Solo · archetype «sustain_solo» (STR / physical). Kit effects: sel
   6. Hide of the Nemean Lion (defense, active, 2550g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Guan Yu — C-tier (role rank #14, model 49.1)
+#### Guan Yu — C-tier (role rank #14, model 49.6)
 
 *Physical · Strength scaling (STR 42.4% / INT 13.3%)*
 
@@ -1540,39 +1540,23 @@ Guan Yu · Solo · archetype «sustain_solo» (STR / physical). Kit effects: dam
   6. Kinetic Cuirass (mitigate, 2400g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Cabrakan — C-tier (role rank #15, model 44.4)
+#### Cabrakan — C-tier (role rank #15, model 45.4)
 
 *Magical · Hybrid scaling (STR 75.1% / INT 51.1%)*
 
-Cabrakan · Solo · archetype «tank_solo» (INT / magical). Kit effects: channel / cast time, low cooldowns, self heal / drain, hard crowd control, ally buffs / auras, CC immunity in kit. Tags: anti_cc, channel, hard_cc, heal, high_cc, hybrid_bulk, self_sustain, shield. Style burst 35%/dps 45%; patch falling (net -2.0, r5 +0.0). Patch axes (r5): damage -0.9, general -0.5, survivability -0.4. Scale STR 75% / INT 51%. Path: Prophetic Cloak (tenacity / anti-CC bulk); Breastplate of Valor (physical CDR defense; patch falling — extra bulk/CDR); Ethereal Staff (Solo path fit for kit profile). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
+Cabrakan · Solo · archetype «tank_solo» (INT / magical). Kit effects: channel / cast time, low cooldowns, self heal / drain, hard crowd control, ally buffs / auras, CC immunity in kit. Tags: anti_cc, channel, hard_cc, heal, high_cc, hybrid_bulk, self_sustain, shield. Style burst 35%/dps 45%; patch falling (net -2.0, r5 +0.0). Patch axes (r5): damage -0.9, general -0.5, survivability -0.4. Scale STR 75% / INT 51%. Path: Prophetic Cloak (tenacity / anti-CC bulk); Ethereal Staff (Solo path fit for kit profile); Gladiator's Shield (Solo path fit for kit profile). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Warrior's Axe
 - **Buy order** (actives 0/2, pen ≈ 0.0):
   1. Prophetic Cloak (defense, 2400g)
-  2. Breastplate of Valor (defense, 2400g)
-  3. Ethereal Staff (mitigate, 2550g)
-  4. Gladiator's Shield (defense, 2450g)
-  5. Gauntlet of Thebes (defense, 2200g)
-  6. Contagion (defense, 2400g)
-- **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
-
-#### Nike — C-tier (role rank #16, model 42.6)
-
-*Physical · Strength scaling (STR 57.2% / INT 0%)*
-
-Nike · Solo · archetype «sustain_solo» (STR / physical). Kit effects: channel / cast time, self heal / drain, shields, hard crowd control, dash / leap engage, ally buffs / auras. Tags: anti_cc, channel, gap_close, hard_cc, heal, heavy_shield, high_cc, hybrid_bulk. Style burst 68%/dps 32%; patch new (net -0.8, r5 -0.8). Patch axes (r5): damage -1.6, general +0.8, attack_speed +0.0. Scale STR 57% / INT 0%. Path: Prophetic Cloak (tenacity / anti-CC bulk); Shifter's Shield (offline hybrid tank; patch falling — extra bulk/CDR); Gladiator's Shield (Solo path fit for kit profile). Actives 0/3 · pen ≈ 0. Soft high-SR inspiration on 1 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Warrior's Axe
-- **Buy order** (actives 0/3, pen ≈ 0.0):
-  1. Prophetic Cloak (defense, 2400g)
-  2. Shifter's Shield (defense, 2750g)
+  2. Ethereal Staff (mitigate, 2550g)
   3. Gladiator's Shield (defense, 2450g)
   4. Gauntlet of Thebes (defense, 2200g)
   5. Leviathan's Hide (mitigate, 2400g)
   6. Contagion (defense, 2400g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Artio — C-tier (role rank #17, model 42.2)
+#### Artio — C-tier (role rank #16, model 44.2)
 
 *Magical · Hybrid scaling (STR 60.4% / INT 50.1%)*
 
@@ -1588,23 +1572,23 @@ Artio · Solo · archetype «sustain_solo» (INT / magical). Kit effects: protec
   6. Stone of Binding (mitigate, 2550g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Horus — C-tier (role rank #18, model 40.4)
+#### Nike — C-tier (role rank #17, model 42.6)
 
-*Physical · Strength scaling (STR 74.4% / INT 0%)*
+*Physical · Strength scaling (STR 57.2% / INT 0%)*
 
-Horus · Solo · archetype «shield_solo» (STR / physical). Kit effects: protection shred, channel / cast time, low cooldowns, self heal / drain, hard crowd control, dash / leap engage. Tags: anti_cc, channel, dot, gap_close, hard_cc, high_cc, hybrid_bulk, mobile. Style burst 15%/dps 70%; patch falling (net -4.1, r5 -3.8). Patch axes (r5): survivability -2.1, heal -0.8, cooldown -0.7. Scale STR 74% / INT 0%. Path: Prophetic Cloak (tenacity / anti-CC bulk); Ethereal Staff (Solo path fit for kit profile); Gauntlet of Thebes (team aura / support core). Actives 0/3 · pen ≈ 0. Soft high-SR inspiration on 1 item(s) (tracker.gg — not a meta copy).
+Nike · Solo · archetype «sustain_solo» (STR / physical). Kit effects: channel / cast time, self heal / drain, shields, hard crowd control, dash / leap engage, ally buffs / auras. Tags: anti_cc, channel, gap_close, hard_cc, heal, heavy_shield, high_cc, hybrid_bulk. Style burst 68%/dps 32%; patch new (net -0.8, r5 -0.8). Patch axes (r5): damage -1.6, general +0.8, attack_speed +0.0. Scale STR 57% / INT 0%. Path: Prophetic Cloak (tenacity / anti-CC bulk); Shifter's Shield (offline hybrid tank; patch falling — extra bulk/CDR); Gladiator's Shield (Solo path fit for kit profile). Actives 0/3 · pen ≈ 0. Soft high-SR inspiration on 1 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Warrior's Axe
 - **Buy order** (actives 0/3, pen ≈ 0.0):
   1. Prophetic Cloak (defense, 2400g)
-  2. Ethereal Staff (mitigate, 2550g)
-  3. Gauntlet of Thebes (defense, 2200g)
-  4. Contagion (defense, 2400g)
-  5. Gem of Isolation (mitigate, 2450g)
-  6. Stone of Binding (mitigate, 2550g)
+  2. Shifter's Shield (defense, 2750g)
+  3. Gladiator's Shield (defense, 2450g)
+  4. Gauntlet of Thebes (defense, 2200g)
+  5. Leviathan's Hide (mitigate, 2400g)
+  6. Contagion (defense, 2400g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Thor — D-tier (role rank #19, model 39.7)
+#### Thor — C-tier (role rank #18, model 40.4)
 
 *Physical · Strength scaling (STR 76.1% / INT 0%)*
 
@@ -1618,6 +1602,22 @@ Thor · Solo · archetype «tank_solo» (STR / physical). Kit effects: channel /
   4. Midgardian Mail (mitigate, 2400g)
   5. Eye of the Storm (power, 2600g)
   6. Xibalban Effigy (defense, 2750g)
+- **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
+
+#### Horus — D-tier (role rank #19, model 39.8)
+
+*Physical · Strength scaling (STR 74.4% / INT 0%)*
+
+Horus · Solo · archetype «shield_solo» (STR / physical). Kit effects: protection shred, channel / cast time, low cooldowns, self heal / drain, hard crowd control, dash / leap engage. Tags: anti_cc, channel, dot, gap_close, hard_cc, high_cc, hybrid_bulk, mobile. Style burst 15%/dps 70%; patch falling (net -4.1, r5 -3.8). Patch axes (r5): survivability -2.1, heal -0.8, cooldown -0.7. Scale STR 74% / INT 0%. Path: Ethereal Staff (Solo path fit for kit profile); Gauntlet of Thebes (team aura / support core); Contagion (team anti-heal aura). Actives 0/3 · pen ≈ 0. Soft high-SR inspiration on 1 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Warrior's Axe
+- **Buy order** (actives 0/3, pen ≈ 0.0):
+  1. Ethereal Staff (mitigate, 2550g)
+  2. Gauntlet of Thebes (defense, 2200g)
+  3. Contagion (defense, 2400g)
+  4. Gem of Isolation (mitigate, 2450g)
+  5. Stone of Binding (mitigate, 2550g)
+  6. Void Shield (defense, 2550g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
 #### Hades — D-tier (role rank #20, model 33.9)
@@ -1688,7 +1688,7 @@ This is the Support job description + common items — not a complete build. Ope
 
 ### God-specific kit builds (use these)
 
-#### Baron Samedi — S-tier (role rank #1, model 70.6)
+#### Baron Samedi — S-tier (role rank #1, model 69.1)
 
 *Magical · Intelligence scaling (STR 0% / INT 69.6%)*
 
@@ -1720,7 +1720,7 @@ Hel · Support · archetype «heal_support» (INT / magical). Kit effects: damag
   6. Rod Of Asclepius (power, 2350g)
 - **Relics:** Purification Beads (32.7), Aegis of Acceleration (32.0)
 
-#### Ganesha — S-tier (role rank #3, model 66.1)
+#### Ganesha — S-tier (role rank #3, model 66.6)
 
 *Magical · Intelligence scaling (STR 0% / INT 75.0%)*
 
@@ -1736,7 +1736,7 @@ Ganesha · Support · archetype «lockdown_support» (INT / magical). Kit effect
   6. Midgardian Mail (mitigate, 2400g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Kumbhakarna — A-tier (role rank #4, model 62.2)
+#### Kumbhakarna — A-tier (role rank #4, model 62.1)
 
 *Magical · Intelligence scaling (STR 0% / INT 80.4%)*
 
@@ -1784,23 +1784,39 @@ Jormungandr · Support · archetype «lockdown_support» (INT / magical). Kit ef
   6. Hide of the Nemean Lion (defense, active, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Athena — A-tier (role rank #7, model 52.4)
+#### Athena — A-tier (role rank #7, model 53.8)
 
 *Magical · Intelligence scaling (STR 12.0% / INT 66.9%)*
 
-Athena · Support · archetype «lockdown_support» (INT / magical). Kit effects: channel / cast time, low cooldowns, self heal / drain, hard crowd control, dash / leap engage, ally buffs / auras. Tags: anti_cc, channel, gap_close, hard_cc, high_cc, hybrid_bulk, self_sustain, shield. Style burst 52%/dps 28%; patch stable (net -0.4, r5 +0.0). Patch axes (r5): general -0.4, damage +0.1, utility -0.0. Scale STR 12% / INT 67%. Path: Gauntlet of Thebes (team aura / support core); Prophetic Cloak (tenacity / anti-CC bulk); Contagion (team anti-heal aura). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+Athena · Support · archetype «lockdown_support» (INT / magical). Kit effects: channel / cast time, low cooldowns, self heal / drain, hard crowd control, dash / leap engage, ally buffs / auras. Tags: anti_cc, channel, gap_close, hard_cc, high_cc, hybrid_bulk, self_sustain, shield. Style burst 52%/dps 28%; patch stable (net -0.4, r5 +0.0). Patch axes (r5): general -0.4, damage +0.1, utility -0.0. Scale STR 12% / INT 67%. Path: Gauntlet of Thebes (team aura / support core); Prophetic Cloak (tenacity / anti-CC bulk); Leviathan's Hide (Support path fit for kit profile). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Selflessness
 - **Buy order** (actives 0/2, pen ≈ 0.0):
   1. Gauntlet of Thebes (defense, 2200g)
   2. Prophetic Cloak (defense, 2400g)
-  3. Contagion (defense, 2400g)
-  4. Gladiator's Shield (defense, 2450g)
-  5. Mystical Mail (defense, 2550g)
-  6. Breastplate of Valor (defense, 2400g)
+  3. Leviathan's Hide (mitigate, 2400g)
+  4. Contagion (defense, 2400g)
+  5. Gladiator's Shield (defense, 2450g)
+  6. Ethereal Staff (mitigate, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Charon — A-tier (role rank #8, model 50.9)
+#### Ares — A-tier (role rank #8, model 51.2)
+
+*Magical · Intelligence scaling (STR 33.6% / INT 29.6%)*
+
+Ares · Support · archetype «shield_support» (INT / magical). Kit effects: damage over time, channel / cast time, big ult spike, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, burst, channel, dot, hard_cc, heal, heavy_dot, long_cd. Style burst 84%/dps 16%; patch volatile (net -0.2, r5 -0.4). Patch axes (r5): general -0.6, survivability +0.3, damage -0.2. Scale STR 34% / INT 30%. Path: Gauntlet of Thebes (team aura / support core); Shifter's Shield (offline hybrid tank); Alchemist Coat (tenacity / anti-CC bulk). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Selflessness
+- **Buy order** (actives 0/2, pen ≈ 0.0):
+  1. Gauntlet of Thebes (defense, 2200g)
+  2. Shifter's Shield (defense, 2750g)
+  3. Alchemist Coat (mitigate, 2350g)
+  4. Kinetic Cuirass (mitigate, 2400g)
+  5. Gem of Isolation (mitigate, 2450g)
+  6. Stygian Anchor (counter, 2550g)
+- **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
+
+#### Charon — B-tier (role rank #9, model 50.9)
 
 *Magical · Intelligence scaling (STR 0% / INT 45.0%)*
 
@@ -1816,7 +1832,7 @@ Charon · Support · archetype «shield_support» (INT / magical). Kit effects: 
   6. Stone of Binding (mitigate, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Bacchus — B-tier (role rank #9, model 49.8)
+#### Bacchus — B-tier (role rank #10, model 49.7)
 
 *Magical · Intelligence scaling (STR 30.6% / INT 24.7%)*
 
@@ -1832,23 +1848,7 @@ Bacchus · Support · archetype «lockdown_support» (INT / magical). Kit effect
   6. Midgardian Mail (mitigate, 2400g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Ares — B-tier (role rank #10, model 49.5)
-
-*Magical · Intelligence scaling (STR 33.6% / INT 29.6%)*
-
-Ares · Support · archetype «shield_support» (INT / magical). Kit effects: damage over time, channel / cast time, big ult spike, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, burst, channel, dot, hard_cc, heal, heavy_dot, long_cd. Style burst 84%/dps 16%; patch volatile (net -0.3, r5 -0.4). Patch axes (r5): general -0.6, survivability +0.3, damage -0.2. Scale STR 34% / INT 30%. Path: Gauntlet of Thebes (team aura / support core); Shifter's Shield (offline hybrid tank); Alchemist Coat (tenacity / anti-CC bulk). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Selflessness
-- **Buy order** (actives 0/2, pen ≈ 0.0):
-  1. Gauntlet of Thebes (defense, 2200g)
-  2. Shifter's Shield (defense, 2750g)
-  3. Alchemist Coat (mitigate, 2350g)
-  4. Kinetic Cuirass (mitigate, 2400g)
-  5. Gem of Isolation (mitigate, 2450g)
-  6. Stygian Anchor (counter, 2550g)
-- **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
-
-#### Guan Yu — B-tier (role rank #11, model 49.1)
+#### Guan Yu — B-tier (role rank #11, model 49.6)
 
 *Physical · Strength scaling (STR 42.4% / INT 13.3%)*
 
@@ -1864,7 +1864,7 @@ Guan Yu · Support · archetype «heal_support» (STR / physical). Kit effects: 
   6. Xibalban Effigy (defense, 2750g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Yemoja — B-tier (role rank #12, model 48.3)
+#### Yemoja — B-tier (role rank #12, model 48.2)
 
 *Magical · Intelligence scaling (STR 0% / INT 56.5%)*
 
@@ -1877,7 +1877,7 @@ Yemoja · Support · archetype «heal_support» (INT / magical). Kit effects: at
   3. Leviathan's Hide (mitigate, 2400g)
   4. Contagion (defense, 2400g)
   5. Gladiator's Shield (defense, 2450g)
-  6. Ethereal Staff (mitigate, 2550g)
+  6. Spectral Armor (mitigate, 2300g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
 #### Khepri — B-tier (role rank #13, model 47.6)
@@ -1893,7 +1893,7 @@ Khepri · Support · archetype «shield_support» (INT / magical). Kit effects: 
   3. Leviathan's Hide (mitigate, 2400g)
   4. Contagion (defense, 2400g)
   5. Gladiator's Shield (defense, 2450g)
-  6. Spectral Armor (mitigate, 2300g)
+  6. Midgardian Mail (mitigate, 2400g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
 #### Sobek — B-tier (role rank #14, model 46.7)
@@ -1912,55 +1912,39 @@ Sobek · Support · archetype «lockdown_support» (INT / magical). Kit effects:
   6. Ethereal Staff (mitigate, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Atlas — B-tier (role rank #15, model 45.7)
+#### Atlas — B-tier (role rank #15, model 45.6)
 
 *Magical · Intelligence scaling (STR 0% / INT 51.4%)*
 
-Atlas · Support · archetype «lockdown_support» (INT / magical). Kit effects: protection shred, low cooldowns, pet / deployable, hard crowd control, dash / leap engage, lots of CC. Tags: dot, gap_close, hard_cc, high_cc, hybrid_bulk, pet_zone, prot_shred, spam. Style burst 59%/dps 21%; patch new (net -1.0, r5 -0.7). Patch axes (r5): mana -0.7. Scale STR 0% / INT 51%. Path: Gauntlet of Thebes (team aura / support core); Prophetic Cloak (tenacity / anti-CC bulk); Contagion (team anti-heal aura). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+Atlas · Support · archetype «lockdown_support» (INT / magical). Kit effects: protection shred, low cooldowns, pet / deployable, hard crowd control, dash / leap engage, lots of CC. Tags: dot, gap_close, hard_cc, high_cc, hybrid_bulk, pet_zone, prot_shred, spam. Style burst 59%/dps 21%; patch new (net -1.0, r5 -0.7). Patch axes (r5): mana -0.7. Scale STR 0% / INT 51%. Path: Gauntlet of Thebes (team aura / support core); Contagion (team anti-heal aura); Gem of Isolation (zones & CC — Isolation slow/shred value). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 2 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Selflessness
 - **Buy order** (actives 0/2, pen ≈ 0.0):
   1. Gauntlet of Thebes (defense, 2200g)
-  2. Prophetic Cloak (defense, 2400g)
-  3. Contagion (defense, 2400g)
-  4. Gem of Isolation (mitigate, 2450g)
-  5. Stone of Binding (mitigate, 2550g)
+  2. Contagion (defense, 2400g)
+  3. Gem of Isolation (mitigate, 2450g)
+  4. Stone of Binding (mitigate, 2550g)
+  5. Void Stone (defense, 2550g)
   6. Ethereal Staff (mitigate, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Cabrakan — C-tier (role rank #16, model 44.4)
+#### Cabrakan — C-tier (role rank #16, model 45.4)
 
 *Magical · Hybrid scaling (STR 75.1% / INT 51.1%)*
 
-Cabrakan · Support · archetype «lockdown_support» (INT / magical). Kit effects: channel / cast time, low cooldowns, self heal / drain, hard crowd control, ally buffs / auras, CC immunity in kit. Tags: anti_cc, channel, hard_cc, heal, high_cc, hybrid_bulk, self_sustain, shield. Style burst 35%/dps 45%; patch falling (net -2.0, r5 +0.0). Patch axes (r5): damage -0.9, general -0.5, survivability -0.4. Scale STR 75% / INT 51%. Path: Gauntlet of Thebes (team aura / support core); Prophetic Cloak (tenacity / anti-CC bulk); Breastplate of Valor (physical CDR defense; patch falling — extra bulk/CDR). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
+Cabrakan · Support · archetype «lockdown_support» (INT / magical). Kit effects: channel / cast time, low cooldowns, self heal / drain, hard crowd control, ally buffs / auras, CC immunity in kit. Tags: anti_cc, channel, hard_cc, heal, high_cc, hybrid_bulk, self_sustain, shield. Style burst 35%/dps 45%; patch falling (net -2.0, r5 +0.0). Patch axes (r5): damage -0.9, general -0.5, survivability -0.4. Scale STR 75% / INT 51%. Path: Gauntlet of Thebes (team aura / support core); Prophetic Cloak (tenacity / anti-CC bulk); Leviathan's Hide (Support path fit for kit profile). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Selflessness
 - **Buy order** (actives 0/2, pen ≈ 0.0):
   1. Gauntlet of Thebes (defense, 2200g)
   2. Prophetic Cloak (defense, 2400g)
-  3. Breastplate of Valor (defense, 2400g)
+  3. Leviathan's Hide (mitigate, 2400g)
   4. Contagion (defense, 2400g)
   5. Gladiator's Shield (defense, 2450g)
-  6. Ethereal Staff (mitigate, 2550g)
+  6. Doublet of Binding (mitigate, 2700g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Ix Chel — C-tier (role rank #17, model 44.2)
-
-*Magical · Intelligence scaling (STR 0% / INT 64.4%)*
-
-Ix Chel · Support · archetype «heal_support» (INT / magical). Kit effects: channel / cast time, self heal / drain, heavy healing, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, channel, dot, echo, hard_cc, heal, heavy_heal, high_cc. Style burst 49%/dps 51%; patch falling (net -5.2, r5 -5.3). Patch axes (r5): damage -3.0, utility -1.7, attack_speed -0.6. Scale STR 0% / INT 64%. Path: Lotus Sickle (heal amp / team sustain); Gauntlet of Thebes (team aura / support core); Genji's Guard (magic prot + CDR for mages; patch falling — extra bulk/CDR). Actives 1/1 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Selflessness
-- **Buy order** (actives 1/1, pen ≈ 0.0):
-  1. Lotus Sickle (power, 2150g)
-  2. Gauntlet of Thebes (defense, 2200g)
-  3. Genji's Guard (defense, 2350g)
-  4. Gem of Isolation (mitigate, 2450g)
-  5. Heartwood Charm (defense, active, 2650g)
-  6. Rod Of Asclepius (power, 2350g)
-- **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
-
-#### Artio — C-tier (role rank #18, model 42.2)
+#### Artio — C-tier (role rank #17, model 44.2)
 
 *Magical · Hybrid scaling (STR 60.4% / INT 50.1%)*
 
@@ -1976,7 +1960,23 @@ Artio · Support · archetype «heal_support» (INT / magical). Kit effects: pro
   6. Rod Of Asclepius (power, 2350g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Nox — C-tier (role rank #19, model 40.9)
+#### Ix Chel — C-tier (role rank #18, model 44.2)
+
+*Magical · Intelligence scaling (STR 0% / INT 64.4%)*
+
+Ix Chel · Support · archetype «heal_support» (INT / magical). Kit effects: channel / cast time, self heal / drain, heavy healing, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, channel, dot, echo, hard_cc, heal, heavy_heal, high_cc. Style burst 49%/dps 51%; patch falling (net -5.2, r5 -5.3). Patch axes (r5): damage -3.0, utility -1.7, attack_speed -0.6. Scale STR 0% / INT 64%. Path: Lotus Sickle (heal amp / team sustain); Gauntlet of Thebes (team aura / support core); Genji's Guard (magic prot + CDR for mages; patch falling — extra bulk/CDR). Actives 1/1 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Selflessness
+- **Buy order** (actives 1/1, pen ≈ 0.0):
+  1. Lotus Sickle (power, 2150g)
+  2. Gauntlet of Thebes (defense, 2200g)
+  3. Genji's Guard (defense, 2350g)
+  4. Gem of Isolation (mitigate, 2450g)
+  5. Heartwood Charm (defense, active, 2650g)
+  6. Rod Of Asclepius (power, 2350g)
+- **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
+
+#### Nox — C-tier (role rank #19, model 41.8)
 
 *Magical · Intelligence scaling (STR 0% / INT 78.3%)*
 
@@ -1992,18 +1992,18 @@ Nox · Support · archetype «lockdown_support» (INT / magical). Kit effects: d
   6. Regrowth Striders (defense, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Horus — C-tier (role rank #20, model 40.4)
+#### Horus — C-tier (role rank #20, model 39.8)
 
 *Physical · Strength scaling (STR 74.4% / INT 0%)*
 
-Horus · Support · archetype «shield_support» (STR / physical). Kit effects: protection shred, channel / cast time, low cooldowns, self heal / drain, hard crowd control, dash / leap engage. Tags: anti_cc, channel, dot, gap_close, hard_cc, high_cc, hybrid_bulk, mobile. Style burst 15%/dps 70%; patch falling (net -4.1, r5 -3.8). Patch axes (r5): survivability -2.1, heal -0.8, cooldown -0.7. Scale STR 74% / INT 0%. Path: Gauntlet of Thebes (team aura / support core); Contagion (team anti-heal aura); Gem of Isolation (zones & CC — Isolation slow/shred value). Actives 1/1 · pen ≈ 0. Soft high-SR inspiration on 2 item(s) (tracker.gg — not a meta copy).
+Horus · Support · archetype «shield_support» (STR / physical). Kit effects: protection shred, channel / cast time, low cooldowns, self heal / drain, hard crowd control, dash / leap engage. Tags: anti_cc, channel, dot, gap_close, hard_cc, high_cc, hybrid_bulk, mobile. Style burst 15%/dps 70%; patch falling (net -4.1, r5 -3.8). Patch axes (r5): survivability -2.1, heal -0.8, cooldown -0.7. Scale STR 74% / INT 0%. Path: Gauntlet of Thebes (team aura / support core); Gem of Isolation (zones & CC — Isolation slow/shred value); Stone of Binding (Stone of Binding — CC setup shred). Actives 1/1 · pen ≈ 0. Soft high-SR inspiration on 2 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Selflessness
 - **Buy order** (actives 1/1, pen ≈ 0.0):
   1. Gauntlet of Thebes (defense, 2200g)
-  2. Contagion (defense, 2400g)
-  3. Gem of Isolation (mitigate, 2450g)
-  4. Stone of Binding (mitigate, 2550g)
+  2. Gem of Isolation (mitigate, 2450g)
+  3. Stone of Binding (mitigate, 2550g)
+  4. Void Stone (defense, 2550g)
   5. Doublet of Binding (mitigate, active, 2700g)
   6. Ethereal Staff (mitigate, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
@@ -2024,7 +2024,7 @@ Sylvanus · Support · archetype «lockdown_support» (INT / magical). Kit effec
   6. Ethereal Staff (mitigate, 2550g)
 - **Relics:** Aegis of Acceleration (42.0), Purification Beads (40.7)
 
-#### Aphrodite — D-tier (role rank #22, model 37.5)
+#### Aphrodite — D-tier (role rank #22, model 37.4)
 
 *Magical · Intelligence scaling (STR 0% / INT 57.9%)*
 
@@ -2053,7 +2053,7 @@ Geb · Support · archetype «shield_support» (INT / magical). Kit effects: sel
   3. Leviathan's Hide (mitigate, 2400g)
   4. Contagion (defense, 2400g)
   5. Gladiator's Shield (defense, 2450g)
-  6. Midgardian Mail (mitigate, 2400g)
+  6. Stygian Anchor (mitigate, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
 #### Kuzenbo — D-tier (role rank #24, model 31.1)

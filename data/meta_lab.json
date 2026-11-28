@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:45:16.673487+00:00",
+  "generated_at": "2026-11-28T22:09:49.575874+00:00",
   "game": "SMITE 2",
   "disclaimer": "Kit + patch model \u2014 not live win rates. Staples/coverage reflect algorithm recommended paths; flex chips are situational swaps.",
   "flex_catalog": {
@@ -3651,6 +3651,11 @@
           "pct": 45.8
         },
         {
+          "name": "Qin's Blade",
+          "paths": 10,
+          "pct": 41.7
+        },
+        {
           "name": "The Executioner",
           "paths": 10,
           "pct": 41.7
@@ -3661,9 +3666,9 @@
           "pct": 41.7
         },
         {
-          "name": "Qin's Blade",
-          "paths": 10,
-          "pct": 41.7
+          "name": "The Cosmic Horror",
+          "paths": 5,
+          "pct": 20.8
         },
         {
           "name": "Book of Thoth",
@@ -3672,11 +3677,6 @@
         },
         {
           "name": "Soul Reaver",
-          "paths": 5,
-          "pct": 20.8
-        },
-        {
-          "name": "The Cosmic Horror",
           "paths": 5,
           "pct": 20.8
         },
@@ -3746,12 +3746,12 @@
           "pct": 29.6
         },
         {
-          "name": "Spear Of The Magus",
+          "name": "Gluttonous Grimoire",
           "paths": 5,
           "pct": 18.5
         },
         {
-          "name": "Gluttonous Grimoire",
+          "name": "Spear Of The Magus",
           "paths": 5,
           "pct": 18.5
         },
@@ -3846,7 +3846,7 @@
           "pct": 13.0
         },
         {
-          "name": "Book of Thoth",
+          "name": "Spear Of The Magus",
           "paths": 1,
           "pct": 4.3
         },
@@ -3856,12 +3856,12 @@
           "pct": 4.3
         },
         {
-          "name": "Spear Of The Magus",
+          "name": "Soul Gem",
           "paths": 1,
           "pct": 4.3
         },
         {
-          "name": "The Cosmic Horror",
+          "name": "Spear of Desolation",
           "paths": 1,
           "pct": 4.3
         }
@@ -3881,19 +3881,19 @@
           "pct": 47.6
         },
         {
-          "name": "Eye of the Storm",
-          "paths": 10,
-          "pct": 47.6
-        },
-        {
           "name": "Genji's Guard",
           "paths": 10,
           "pct": 47.6
         },
         {
+          "name": "Eye of the Storm",
+          "paths": 10,
+          "pct": 47.6
+        },
+        {
           "name": "Prophetic Cloak",
-          "paths": 9,
-          "pct": 42.9
+          "paths": 8,
+          "pct": 38.1
         },
         {
           "name": "Contagion",
@@ -3901,14 +3901,14 @@
           "pct": 38.1
         },
         {
-          "name": "Breastplate of Valor",
+          "name": "Stone of Binding",
           "paths": 6,
           "pct": 28.6
         },
         {
-          "name": "Stone of Binding",
-          "paths": 6,
-          "pct": 28.6
+          "name": "Breastplate of Valor",
+          "paths": 5,
+          "pct": 23.8
         },
         {
           "name": "Shield of the Phoenix",
@@ -3917,6 +3917,11 @@
         },
         {
           "name": "Gladiator's Shield",
+          "paths": 4,
+          "pct": 19.0
+        },
+        {
+          "name": "Leviathan's Hide",
           "paths": 4,
           "pct": 19.0
         },
@@ -3932,11 +3937,6 @@
         },
         {
           "name": "Wyrmskin Hide",
-          "paths": 3,
-          "pct": 14.3
-        },
-        {
-          "name": "Leviathan's Hide",
           "paths": 3,
           "pct": 14.3
         },
@@ -3961,19 +3961,19 @@
           "pct": 60.0
         },
         {
-          "name": "Contagion",
-          "paths": 12,
-          "pct": 48.0
-        },
-        {
           "name": "Stone of Binding",
           "paths": 11,
           "pct": 44.0
         },
         {
-          "name": "Prophetic Cloak",
+          "name": "Contagion",
           "paths": 11,
           "pct": 44.0
+        },
+        {
+          "name": "Prophetic Cloak",
+          "paths": 10,
+          "pct": 40.0
         },
         {
           "name": "Gladiator's Shield",
@@ -3981,14 +3981,19 @@
           "pct": 32.0
         },
         {
-          "name": "Ethereal Staff",
+          "name": "Leviathan's Hide",
           "paths": 8,
           "pct": 32.0
         },
         {
-          "name": "Leviathan's Hide",
-          "paths": 6,
-          "pct": 24.0
+          "name": "Ethereal Staff",
+          "paths": 7,
+          "pct": 28.0
+        },
+        {
+          "name": "Stygian Anchor",
+          "paths": 5,
+          "pct": 20.0
         },
         {
           "name": "Midgardian Mail",
@@ -4016,12 +4021,7 @@
           "pct": 16.0
         },
         {
-          "name": "Breastplate of Valor",
-          "paths": 4,
-          "pct": 16.0
-        },
-        {
-          "name": "Stygian Anchor",
+          "name": "Doublet of Binding",
           "paths": 4,
           "pct": 16.0
         }
@@ -4047,8 +4047,8 @@
             "Hou Yi",
             "Sol",
             "Chronos",
-            "Danzaburou",
             "Anhur",
+            "Danzaburou",
             "Ishtar",
             "Ullr",
             "Xbalanque",
@@ -4160,8 +4160,8 @@
             "Sol",
             "Chronos",
             "Vulcan",
-            "Discordia",
             "Eset",
+            "Discordia",
             "Poseidon",
             "Neith"
           ]
@@ -4179,8 +4179,8 @@
             "Merlin",
             "Sol",
             "Eset",
-            "Poseidon",
             "The Morrigan",
+            "Poseidon",
             "Neith",
             "Janus",
             "Morgan Le Fay"
@@ -4488,8 +4488,8 @@
             "Hercules",
             "Achilles",
             "Guan Yu",
+            "Cabrakan",
             "Nike",
-            "Horus",
             "Cerberus"
           ]
         },
@@ -4507,8 +4507,8 @@
             "Gilgamesh",
             "Bellona",
             "Cabrakan",
-            "Nike",
             "Artio",
+            "Nike",
             "Horus"
           ]
         },
@@ -4648,6 +4648,7 @@
           "god": "Cabrakan",
           "missing": [
             "heal",
+            "physical",
             "magic",
             "cc_dive"
           ]
@@ -4675,19 +4676,19 @@
             "Kumbhakarna",
             "Jormungandr",
             "Athena",
+            "Ares",
             "Charon",
             "Bacchus",
-            "Ares",
             "Guan Yu",
-            "Yemoja",
+            "Khepri",
             "Sobek"
           ]
         },
         "attack_speed": {
           "label": "vs attack speed",
-          "covered": 7,
+          "covered": 8,
           "total": 25,
-          "pct": 28.0,
+          "pct": 32.0,
           "missing_sample": [
             "Hel",
             "Kumbhakarna",
@@ -4696,38 +4697,38 @@
             "Athena",
             "Charon",
             "Yemoja",
-            "Khepri",
             "Sobek",
             "Atlas",
             "Cabrakan",
+            "Artio",
             "Ix Chel"
           ]
         },
         "magic": {
           "label": "vs magic damage",
-          "covered": 4,
+          "covered": 6,
           "total": 25,
-          "pct": 16.0,
+          "pct": 24.0,
           "missing_sample": [
             "Baron Samedi",
             "Hel",
             "Jormungandr",
             "Athena",
+            "Ares",
             "Charon",
             "Bacchus",
-            "Ares",
             "Guan Yu",
             "Yemoja",
             "Khepri",
             "Sobek",
-            "Atlas"
+            "Cabrakan"
           ]
         },
         "heal": {
           "label": "vs heals / sustain",
-          "covered": 4,
+          "covered": 5,
           "total": 25,
-          "pct": 16.0,
+          "pct": 20.0,
           "missing_sample": [
             "Baron Samedi",
             "Hel",
@@ -4803,6 +4804,13 @@
           ]
         },
         {
+          "god": "Ares",
+          "missing": [
+            "crit",
+            "magic"
+          ]
+        },
+        {
           "god": "Charon",
           "missing": [
             "crit",
@@ -4819,13 +4827,6 @@
           ]
         },
         {
-          "god": "Ares",
-          "missing": [
-            "crit",
-            "magic"
-          ]
-        },
-        {
           "god": "Guan Yu",
           "missing": [
             "crit",
@@ -4835,7 +4836,6 @@
         {
           "god": "Yemoja",
           "missing": [
-            "crit",
             "attack_speed",
             "magic",
             "heal"
@@ -4844,7 +4844,7 @@
         {
           "god": "Khepri",
           "missing": [
-            "attack_speed",
+            "crit",
             "magic",
             "heal"
           ]
@@ -4863,7 +4863,6 @@
           "missing": [
             "crit",
             "attack_speed",
-            "magic",
             "heal"
           ]
         }
@@ -5745,6 +5744,18 @@
           "complete": false
         },
         {
+          "god": "Athena",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": false,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
           "god": "Baron Samedi",
           "score": 1,
           "max": 4,
@@ -5753,18 +5764,6 @@
             "pct_hp": false,
             "pen": false,
             "shred": true
-          },
-          "complete": false
-        },
-        {
-          "god": "Cabrakan",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": false,
-            "shred": false
           },
           "complete": false
         }
@@ -5795,6 +5794,18 @@
           "complete": false
         },
         {
+          "god": "Athena",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": false,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
           "god": "Baron Samedi",
           "score": 1,
           "max": 4,
@@ -5807,18 +5818,6 @@
           "complete": false
         },
         {
-          "god": "Cabrakan",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": false,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
           "god": "Charon",
           "score": 1,
           "max": 4,
@@ -5827,6 +5826,18 @@
             "pct_hp": false,
             "pen": false,
             "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Geb",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": true,
+            "pct_hp": false,
+            "pen": false,
+            "shred": false
           },
           "complete": false
         },
@@ -5868,18 +5879,6 @@
         },
         {
           "god": "Sobek",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": false,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Sylvanus",
           "score": 1,
           "max": 4,
           "parts": {
@@ -6217,12 +6216,12 @@
           "trajectory": "volatile",
           "recent_5_score": 0.0,
           "recent_10_score": -1.2430441898369227,
-          "net_weighted_score": -2.027305640099094,
-          "buff_events": 5,
+          "net_weighted_score": -2.1676133961377655,
+          "buff_events": 4,
           "nerf_events": 16,
           "last_patch": "SMITE 2 Open Beta 48",
           "last_direction": "neutral",
-          "patches_touched": 16
+          "patches_touched": 15
         },
         {
           "entity_name": "Ra",
@@ -6289,12 +6288,12 @@
           "trajectory": "volatile",
           "recent_5_score": -0.3711289179581638,
           "recent_10_score": -0.3711289179581638,
-          "net_weighted_score": -0.3267360803999261,
-          "buff_events": 7,
+          "net_weighted_score": -0.1864283243612545,
+          "buff_events": 8,
           "nerf_events": 6,
           "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "neutral",
-          "patches_touched": 17
+          "patches_touched": 18
         }
       ],
       "new_or_fresh": [
@@ -6921,29 +6920,29 @@
         {
           "name": "Cupid",
           "rank": 1,
-          "score": 80.8
+          "score": 81.4
         },
         {
           "name": "Princess Bari",
           "rank": 2,
-          "score": 75.6
+          "score": 75.1
         },
         {
           "name": "Hachiman",
           "rank": 3,
-          "score": 70.0
+          "score": 70.8
         }
       ],
       "a_tier": [
         {
           "name": "Hou Yi",
           "rank": 4,
-          "score": 66.2
+          "score": 65.4
         },
         {
           "name": "Sol",
           "rank": 5,
-          "score": 64.0
+          "score": 64.1
         },
         {
           "name": "Chronos",
@@ -6951,9 +6950,9 @@
           "score": 61.0
         },
         {
-          "name": "Danzaburou",
+          "name": "Anhur",
           "rank": 7,
-          "score": 60.5
+          "score": 60.1
         }
       ],
       "tier_counts": {
@@ -6970,17 +6969,17 @@
         {
           "name": "Princess Bari",
           "rank": 1,
-          "score": 75.6
+          "score": 75.1
         },
         {
           "name": "Baron Samedi",
           "rank": 2,
-          "score": 70.6
+          "score": 69.1
         },
         {
           "name": "Scylla",
           "rank": 3,
-          "score": 69.3
+          "score": 68.8
         },
         {
           "name": "Hel",
@@ -6992,7 +6991,7 @@
         {
           "name": "Ah Puch",
           "rank": 5,
-          "score": 65.8
+          "score": 65.7
         },
         {
           "name": "Kukulkan",
@@ -7002,12 +7001,12 @@
         {
           "name": "Merlin",
           "rank": 7,
-          "score": 64.5
+          "score": 64.4
         },
         {
           "name": "Sol",
           "rank": 8,
-          "score": 64.0
+          "score": 64.1
         },
         {
           "name": "Chronos",
@@ -7034,7 +7033,7 @@
         {
           "name": "Tsukuyomi",
           "rank": 2,
-          "score": 61.5
+          "score": 61.4
         },
         {
           "name": "Mordred",
@@ -7046,12 +7045,12 @@
         {
           "name": "Awilix",
           "rank": 4,
-          "score": 59.7
+          "score": 59.6
         },
         {
           "name": "Ratatoskr",
           "rank": 5,
-          "score": 58.9
+          "score": 58.8
         },
         {
           "name": "Fenrir",
@@ -7061,7 +7060,7 @@
         {
           "name": "Odin",
           "rank": 7,
-          "score": 58.2
+          "score": 58.1
         },
         {
           "name": "Loki",
@@ -7088,7 +7087,7 @@
         {
           "name": "Chaac",
           "rank": 2,
-          "score": 73.9
+          "score": 75.9
         },
         {
           "name": "Cu Chulainn",
@@ -7105,7 +7104,7 @@
         {
           "name": "Amaterasu",
           "rank": 5,
-          "score": 62.9
+          "score": 60.8
         },
         {
           "name": "Mordred",
@@ -7115,7 +7114,7 @@
         {
           "name": "Odin",
           "rank": 7,
-          "score": 58.2
+          "score": 58.1
         }
       ],
       "tier_counts": {
@@ -7132,7 +7131,7 @@
         {
           "name": "Baron Samedi",
           "rank": 1,
-          "score": 70.6
+          "score": 69.1
         },
         {
           "name": "Hel",
@@ -7142,14 +7141,14 @@
         {
           "name": "Ganesha",
           "rank": 3,
-          "score": 66.1
+          "score": 66.6
         }
       ],
       "a_tier": [
         {
           "name": "Kumbhakarna",
           "rank": 4,
-          "score": 62.2
+          "score": 62.1
         },
         {
           "name": "Ymir",
@@ -7164,12 +7163,12 @@
         {
           "name": "Athena",
           "rank": 7,
-          "score": 52.4
+          "score": 53.8
         },
         {
-          "name": "Charon",
+          "name": "Ares",
           "rank": 8,
-          "score": 50.9
+          "score": 51.2
         }
       ],
       "tier_counts": {
@@ -7182,12 +7181,11 @@
     }
   },
   "weekly_themes": [
-    "OB47 \u00b7 The Night Update: Nox joins the roster, Izanami gets a new Sickle aspect, and Support starters got a little tankier. Tap a chip for the short version of who got stronger, who got trimmed, and which items are worth a look.",
-    "Looking stronger: Nox, Hachiman, Ne Zha, Izanami, Ah Puch.",
-    "Got trimmed: Hel, Hou Yi, Nike, Nut.",
-    "Items worth a look: War Flag, Selflessness, Ancient Signet, Lotus Sickle / Eros' Bow / Soul Locket, Lifebinder.",
+    "Secret kit \u2192 item cheeses: Fresh Featured slate. These paths lean on kit text most players skip \u2014 Shield Bash scaling off both prots, ferry Max HP, Retribution reflect, Frost Breath stun stretch. Tap a chip for the short version.",
+    "Looking stronger: Bellona, Bellona, Charon, Nemesis, Ymir.",
+    "Items worth a look: Gauntlet of Thebes, Contagion, Hide of the Nemean Lion, Ethereal Staff, Mystical Mail.",
     "Support paths under-buy anti-crit (Spectral on ~8.0% of recs) \u2014 flex Spectral almost every game.",
-    "Support/Solo anti-heal is rare in defaults (~16.0% support) \u2014 Stygian/Brawler's is a live flex.",
+    "Support/Solo anti-heal is rare in defaults (~20.0% support) \u2014 Stygian/Brawler's is a live flex.",
     "Gods rising (r5 patch): Hachiman, Ne Zha, Ah Puch, Chronos.",
     "Items hot (r5 patch): Gluttonous Grimoire, Selflessness, War Flag, Eros' Bow.",
     "Patch axes (avg r5): damage +0.14, survivability -0.03, cooldown -0.03."
@@ -7195,95 +7193,66 @@
   "patch_overview": {
     "current_patch": "OB47",
     "current_patch_title": "The Night Update",
-    "headline": "OB47 \u00b7 The Night Update",
-    "summary": "Nox joins the roster, Izanami gets a new Sickle aspect, and Support starters got a little tankier. Tap a chip for the short version of who got stronger, who got trimmed, and which items are worth a look.",
-    "disclaimer": "These are early reads from the patch notes and our build model \u2014 ranked samples are still thin. Featured paths are guided ideas, not a promise.",
+    "headline": "Secret kit \u2192 item cheeses",
+    "summary": "Fresh Featured slate. These paths lean on kit text most players skip \u2014 Shield Bash scaling off both prots, ferry Max HP, Retribution reflect, Frost Breath stun stretch. Tap a chip for the short version.",
+    "disclaimer": "Guided cheese ideas from kit text and our build model \u2014 not a ranked copy-paste list. Try them, then keep what feels real.",
     "gods": [
       {
-        "name": "Nox",
-        "role": "Mid / Support",
+        "name": "Bellona",
+        "role": "Solo",
         "lean": "up",
-        "why": "Brand new. She roots people with her shadow, silences with a void, can dash onto an ally, and throws a long-range ult. Expect to see her a lot while everyone tries her out."
+        "why": "Shield Bash damage and block reflect both scale with Physical and Magical Protection. Stack Thebes / Contagion / Nemean and max Bash \u2014 not Bludgeon."
       },
       {
-        "name": "Hachiman",
-        "role": "Carry",
+        "name": "Bellona",
+        "role": "Support (Vindication)",
         "lean": "up",
-        "why": "His passive now stacks attack speed twice as fast early, and Eagle Eye hits a bit harder. Same crit Carry plan \u2014 you just come online sooner in lane."
+        "why": "Aspect of Vindication shares block stacks and Scourge heals with nearby allies. Same prot-scaled Bash, duo peel job."
       },
       {
-        "name": "Ne Zha",
-        "role": "Jungle",
+        "name": "Charon",
+        "role": "Solo",
         "lean": "up",
-        "why": "Ring Toss bounces harder through camps and fights, and Wind Fire Wheels hits harder. Clear is smoother and the ult delete is meaner."
+        "why": "Ferry stacks cash into permanent Max Health when you back. Ethereal and Leviathan turn that bank into a real Solo shell."
       },
       {
-        "name": "Izanami",
-        "role": "Carry (Sickle)",
+        "name": "Nemesis",
+        "role": "Solo",
         "lean": "up",
-        "why": "New Aspect of the Sickle: basics no longer pierce. Instead you drop an area storm that roots and stacks Wound, then autos pop those stacks. Feels like a different god in duo."
+        "why": "Retribution shield scales with Max HP and reflects while it holds. Contagion + Nemean make the Solo brick wall bite back."
       },
       {
-        "name": "Ah Puch",
-        "role": "Mid",
+        "name": "Ymir",
+        "role": "Solo",
         "lean": "up",
-        "why": "His ult scales better with Intelligence each tick. Same creepy pit mage \u2014 the big button just hurts more."
-      },
-      {
-        "name": "Hel",
-        "role": "Mid / Support",
-        "lean": "down",
-        "why": "Decay and her ally heal both scale less with Intelligence. Still fine, but the free heal-and-nuke package is softer than before."
-      },
-      {
-        "name": "Hou Yi",
-        "role": "Carry",
-        "lean": "down",
-        "why": "Ricochet is locked to a 10s cooldown and hits softer. On the aspect, basics only bounce off marked targets \u2014 you have to mark people more carefully."
-      },
-      {
-        "name": "Nike",
-        "role": "Flex",
-        "lean": "down",
-        "why": "Rend does less, and her aspect laurels no longer trigger item effects. Still a stubborn fighter \u2014 a few free tricks got taken away."
-      },
-      {
-        "name": "Nut",
-        "role": "Carry / Mid",
-        "lean": "down",
-        "why": "Convergence does less on the edges, and Warp fires fewer bonus shots with a longer wait. Less free multi-hit poke than last patch."
+        "why": "Frost Breath stun gains duration from Item Protections. Valor / Genji / Thebes are your damage budget."
       }
     ],
     "items": [
       {
-        "name": "War Flag",
+        "name": "Gauntlet of Thebes",
         "lean": "up",
-        "why": "Starter protections went up, and landing CC can double the kill/assist gold for you and nearby allies. Great on Supports who actually land crowd control."
+        "why": "Assist stacks of Health and both prot types \u2014 fuels Bellona Bash, Ymir stun stretch, and Nemesis Max-HP shields."
       },
       {
-        "name": "Selflessness",
+        "name": "Contagion",
         "lean": "up",
-        "why": "Same idea \u2014 more early protections on the Support starter. If you already bought this, you just got a free little shell."
+        "why": "Huge Max HP plus anti-heal. Shows up on almost every cheese path that wants to sit in melee and punish."
       },
       {
-        "name": "Ancient Signet",
+        "name": "Hide of the Nemean Lion",
         "lean": "up",
-        "why": "Picked up mana regen. Mana-hungry mages can rotate without going dry as often."
+        "why": "Reflect partner for Bellona block and Nemesis Retribution \u2014 stack thorns on thorns."
       },
       {
-        "name": "Lotus Sickle / Eros' Bow / Soul Locket",
+        "name": "Ethereal Staff",
         "lean": "up",
-        "why": "Jormungandr\u2019s haze and bellow can now trigger these heal/buff items. Niche, but serpent Supports suddenly have a real enchanter toy box."
+        "why": "Turns Max HP into magical power and steals health. Charon's ferry bank and Nemesis shield both love it."
       },
       {
-        "name": "Soul Locket",
-        "lean": "mixed",
-        "why": "Fewer stacks to fill, but each stack gives more damage reduction. You reach full tankiness sooner; the climb just has bigger steps."
-      },
-      {
-        "name": "Lifebinder",
-        "lean": "fix",
-        "why": "Heal scaling works the way the item card always said. Heal Supports finally get the full mark \u2192 ally hit \u2192 heal bomb."
+        "name": "Mystical Mail",
+        "lean": "up",
+        "why": "Aura damage while you body-block \u2014 pairs with every reflect / bash / breath melee plan."
       }
     ]
   }
