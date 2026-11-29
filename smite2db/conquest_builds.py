@@ -7841,9 +7841,21 @@ def quality_gate_builds(report: dict[str, Any]) -> dict[str, Any]:
                         )
                     )
                 )
-                jg_n = sum(1 for n in low if any(k in n for k in ("jotunn", "crusher", "pendulum")))
-                soft_ok = shred_n >= 2 or jg_n >= 2 or any(
-                    k in n for n in low for k in ("desolat", "magus", "cosmic", "pendulum", "crusher")
+                jg_n = sum(
+                    1
+                    for n in low
+                    if any(k in n for k in ("jotunn", "crusher", "pendulum", "reaper", "titan"))
+                )
+                # Qin+Jotunn / shred+pen packages count even when flat pen_stat < MIN
+                soft_ok = (
+                    shred_n >= 2
+                    or jg_n >= 2
+                    or (shred_n >= 1 and jg_n >= 1)
+                    or any(
+                        k in n
+                        for n in low
+                        for k in ("desolat", "magus", "cosmic", "pendulum", "crusher", "titan")
+                    )
                 )
                 if not soft_ok:
                     pen_fail.append(gb.get("god"))

@@ -1973,7 +1973,7 @@ function matchItemWhy(itemName, whyList) {
 
 function featuredCurrentPatch() {
   const data = state.featured_builds || {};
-  return String(data.current_patch || "OB47").toUpperCase();
+  return String(data.current_patch || "OB48").toUpperCase();
 }
 
 function featuredEntryPatch(entry) {
@@ -1995,6 +1995,7 @@ function leanClass(lean) {
   if (l === "up" || l === "buff") return "lean-up";
   if (l === "down" || l === "nerf") return "lean-down";
   if (l === "fix") return "lean-fix";
+  if (l === "watch") return "lean-mixed";
   return "lean-mixed";
 }
 
@@ -2003,6 +2004,7 @@ function leanLabel(lean) {
   if (l === "up" || l === "buff") return "Stronger";
   if (l === "down" || l === "nerf") return "Weaker";
   if (l === "fix") return "Fixed";
+  if (l === "watch") return "Watch";
   return "Note";
 }
 
@@ -4186,7 +4188,7 @@ function setupMetaLab() {
       .join("");
   }
 
-  // Items explained — simple English guide (featured OB43–OB47 block + full list)
+  // Items explained — simple English guide (featured OB48 block + full list)
   const guideRoot = lab.flex_item_guide || {};
   const guideItems = guideRoot.items || [];
   const featuredItems = guideRoot.featured || guideItems.filter((g) => g.featured);

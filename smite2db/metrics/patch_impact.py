@@ -99,8 +99,12 @@ def classify_direction(text: str, section: str = "") -> str:
     ft = extract_from_to(t)
     if ft:
         a, b = ft
-        # if cooldown/cost: up = nerf, down = buff
-        if re.search(r"cooldown|cost|mana", t, re.I):
+        # Lower is better: cooldown, cost, delay, windup
+        if re.search(
+            r"cooldown|cost|mana|delay|windup|cast time|startup|channel time",
+            t,
+            re.I,
+        ):
             if b < a:
                 return "buff"
             if b > a:
@@ -111,6 +115,13 @@ def classify_direction(text: str, section: str = "") -> str:
                 return "buff"
             if b < a:
                 return "nerf"
+
+    # Keyword-only lines without clean from→to (e.g. "Activation Delay decreased")
+    if re.search(r"\b(activation delay|cast time|windup|startup)\b", t, re.I):
+        if re.search(r"\b(decreased|reduced|lower(?:ed)?|faster|shorter)\b", t, re.I):
+            return "buff"
+        if re.search(r"\b(increased|raised|higher|longer|slower)\b", t, re.I):
+            return "nerf"
 
     if has_buff and not has_nerf:
         return "buff"
@@ -332,13 +343,40 @@ def parse_patch_wikitext_entities(
                     )
                 continue
 
-        # Bold-only name line
-        bold = re.match(r"^'{2,3}([^']+)'{2,3}\s*(?:[-–—]\s*REWORK)?\s*$", line)
+        # Bold name line — allow trailing aspect/rework notes:
+        # '''Sol''' (Aspect of Conflagration) - Rework
+        bold = re.match(
+            r"^'{2,3}([^']+)'{2,3}\s*(?:\([^)]*\))?\s*(?:[-–—:]\s*.*)?$",
+            line,
+        )
         if bold:
             resolved = _resolve_name(bold.group(1), god_index, item_index)
             if resolved:
                 entity_type, entity_name = resolved
-                entity_is_rework = bool(REWORK_HEADER_RE.search(line))
+                entity_is_rework = bool(
+                    REWORK_HEADER_RE.search(line) or re.search(r"\bRework\b", line, re.I)
+                )
+                if entity_is_rework:
+                    events.append(
+                        {
+                            "section": section,
+                            "entity_type": entity_type,
+                            "entity_name": entity_name,
+                            "direction": "buff",
+                            "magnitude": 2.4,
+                            "change_text": f"REWORK — {_clean_entity(line)[:200]}",
+                            "axes": classify_stat_axes(line) or {"general": 0.5, "damage": 0.5},
+                        }
+                    )
+                continue
+
+        # Bare god/item header (wiki sometimes drops bold): Izanami / Qin’s Blade
+        bare = re.match(r"^([A-Za-z][A-Za-z0-9'’ .\-]{1,40})$", line)
+        if bare and not line.startswith("*") and not line.startswith("="):
+            resolved = _resolve_name(bare.group(1), god_index, item_index)
+            if resolved:
+                entity_type, entity_name = resolved
+                entity_is_rework = False
                 continue
 
         # Global system lines (Echo pass) — credit major Echo payoff items as buffs

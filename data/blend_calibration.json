@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-29T19:17:51.882731+00:00",
+  "generated_at": "2026-11-29T22:07:22.783410+00:00",
   "algorithm_version": "1.6.0",
   "ladder_n0": 100,
   "holdout_n": 49,
-  "holdout_mean_hit_rate": 0.262,
+  "holdout_mean_hit_rate": 0.252,
   "holdout_mean_train_hit_rate": 0.422,
-  "mean_path_win_affinity": -0.0281,
-  "corr_hit_vs_wr": -0.099,
+  "mean_path_win_affinity": -0.0249,
+  "corr_hit_vs_wr": -0.072,
   "win_association": {
     "n": 48,
     "median_wr": 0.5,
     "high_wr_n": 29,
     "low_wr_n": 19,
-    "high_wr_mean_affinity": -0.0232,
-    "low_wr_mean_affinity": -0.0361,
-    "gap": 0.0129
+    "high_wr_mean_affinity": -0.0219,
+    "low_wr_mean_affinity": -0.0297,
+    "gap": 0.0078
   },
   "locked_mean_holdout_hit_rate": 0.1,
-  "unlocked_mean_holdout_hit_rate": 0.28,
+  "unlocked_mean_holdout_hit_rate": 0.269,
   "note": "inspire_sample_scale mutes slightly when holdout_mean_hit_rate < 0.20; win-aff boosts items over-represented in higher-WR inspiration bags."
 }

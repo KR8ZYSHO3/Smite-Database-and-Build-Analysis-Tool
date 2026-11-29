@@ -525,7 +525,7 @@ def generate_meta_lab(
 
 
 def _load_patch_overview() -> dict[str, Any]:
-    """Editorial Night Update / patch highlights from featured_builds.json."""
+    """Editorial patch highlights from featured_builds.json (current OB overview)."""
     try:
         from pathlib import Path
 
@@ -577,7 +577,8 @@ def _featured_theme_lines() -> list[str]:
     hot_items = [
         it.get("name")
         for it in (ov.get("items") or [])
-        if str(it.get("lean") or "").lower() in ("up", "buff", "fix") and it.get("name")
+        if str(it.get("lean") or "").lower() in ("up", "buff", "fix", "watch")
+        and it.get("name")
     ]
     if hot_items:
         lines.append(f"Items worth a look: {', '.join(hot_items[:5])}.")

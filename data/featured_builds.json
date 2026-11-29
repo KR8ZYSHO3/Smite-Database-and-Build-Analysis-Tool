@@ -273,18 +273,18 @@
     "items": [
       {
         "name": "Soul Reaver",
-        "lean": "up",
-        "why": "Bonus damage from target item health now scales up with your item Intelligence. Mage finishers like it more."
+        "lean": "watch",
+        "why": "OB48 added INT scaling on the item-health bonus, then a hotfix softened the %. Still a mage shred finisher — less free than launch notes."
       },
       {
         "name": "Qin’s Blade",
-        "lean": "up",
-        "why": "Bonus damage from target item health scales with your item Attack Damage and Strength. Auto carries lean in."
+        "lean": "watch",
+        "why": "OB48 added AD/STR scaling on the item-health bonus, then a hotfix raised the AD/STR needed. Still shred into fat tanks — greedier than day-one."
       },
       {
         "name": "Contagion",
         "lean": "down",
-        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine — less oppressive."
+        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine into AA freefire — worse as a greed core."
       },
       {
         "name": "Kinetic Cuirass",

@@ -347,10 +347,26 @@ def split_patch_changes(wikitext: str) -> list[dict[str, Any]]:
         if not inline:
             inline = re.search(r"'{2,3}\s*\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]\s*'{2,3}", line)
         if not inline:
-            bold = re.match(r"^'{2,3}([^']+)'{2,3}\s*(?:[-–—]\s*REWORK)?\s*$", line)
+            # '''Sol''' (Aspect of Conflagration) - Rework
+            bold = re.match(
+                r"^'{2,3}([^']+)'{2,3}\s*(?:\([^)]*\))?\s*(?:[-–—:]\s*.*)?$",
+                line,
+            )
             if bold:
                 _set_entity_from_title(bold.group(1))
                 continue
+        if not inline:
+            # Bare god/item header when wiki drops bold: Izanami
+            bare = re.match(r"^([A-Za-z][A-Za-z0-9'’ .\-]{1,40})$", line.strip())
+            if bare and not line.strip().startswith("*") and not line.strip().startswith("="):
+                title = _strip_title(bare.group(1))
+                if title and len(title) >= 2 and not re.search(
+                    r"^(buffs?|nerfs?|general|echo item pass|gameplay|ui|bug|contents)\b",
+                    title,
+                    re.I,
+                ):
+                    _set_entity_from_title(title)
+                    continue
         if inline:
             _set_entity_from_title(inline.group(1))
             # Line may be header-only (no bullet); don't also treat as change

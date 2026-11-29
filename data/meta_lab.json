@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:21:22.495535+00:00",
+  "generated_at": "2026-11-29T22:08:04.327578+00:00",
   "game": "SMITE 2",
   "disclaimer": "Kit + patch model \u2014 not live win rates. Staples/coverage reflect algorithm recommended paths; flex chips are situational swaps.",
   "flex_catalog": {
@@ -378,561 +378,153 @@
   "flex_item_guide": {
     "title": "Items explained \u2014 simple English",
     "disclaimer": "Plain-language guides for new and situational items. Not live win rates. Primary builds come from this site\u2019s kit + patch model \u2014 not copied from other build sites.",
-    "featured_title": "Night Update & remade items (OB43\u2013OB47)",
+    "featured_title": "Sleeping Giant items (OB48)",
     "featured": [
       {
-        "name": "Ancient Signet",
+        "name": "Contagion",
         "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Support",
+          "Solo"
+        ],
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
+        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
+        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      {
+        "name": "Kinetic Cuirass",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Solo",
+          "Support",
+          "Jungle"
+        ],
+        "simple": "After enough basic hits on you, you deal bonus damage back. OB48: needs 4 hits instead of 3.",
+        "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
+        "when": "Frontline into crit/AS carries who stay on you.",
+        "when_not": "Ability-burst lobbies that never auto you.",
+        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      {
+        "name": "Qin's Blade",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Solo"
+        ],
+        "simple": "Basics deal bonus damage from the target\u2019s item health. OB48: that bonus scales with your item Attack Damage and Strength (hotfix raised the AD/STR needed).",
+        "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
+        "when": "ADC/bruiser into stacked HP tanks.",
+        "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
+        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      {
+        "name": "Soul Reaver",
+        "tags": [
+          "shred",
           "concept"
         ],
         "roles": [
           "Mid",
-          "Support",
-          "Jungle"
+          "Solo"
         ],
-        "simple": "INT mage core that now also grants 5 Mana Regen (OB47) \u2014 mana-hungry kits stop going dry between rotates.",
-        "how": "Buy when your clear/ult package is INT-scaled and you were already eyeing Signet; the regen is the Night Update reason to prefer it over thirstier banks.",
-        "when": "Mana-hungry mages who rotate often (Nox, classic INT Mid).",
-        "when_not": "You already solved mana with Thoth/Yogi and want pure pen/burst instead.",
-        "buy_as": "Mid INT flex/core. OB47 mana regen add.",
+        "simple": "Ability hits deal extra damage from the target\u2019s health. OB48: that bonus now scales with your item Intelligence (later hotfix softened the %).",
+        "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
+        "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
+        "when_not": "All glass lobby and you need pure burst/CDR sooner.",
+        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
         "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Barbed Carver",
-        "tags": [
-          "concept",
-          "sustain"
-        ],
-        "roles": [
-          "Jungle",
-          "Solo",
-          "Carry"
-        ],
-        "simple": "Ability hits apply Jagged Wounds (max 3). Basics and abilities deal bonus physical damage per stack (scales with your lifesteal).",
-        "how": "Cast to stack wounds, then auto/ability for bonus damage. Replaced Serrated Edge (old name still ghosts on trackers/wiki).",
-        "when": "Physical ability junglers/bruisers who also basic-attack in the combo.",
-        "when_not": "Pure mage INT kits; you never land abilities.",
-        "buy_as": "Jungle 1st\u20133rd on ability-physical kits. Live shop name \u2014 not Serrated Edge.",
-        "featured": true,
-        "patch": "OB15+"
-      },
-      {
-        "name": "Chandra's Grace",
-        "tags": [
-          "aura",
-          "sustain"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "+15% heal/shield strength (OB43 hotfix). Every 15s, lowest-HP nearby ally gets regen and tiny cooldown shred.",
-        "how": "Aura amp for healers plus a periodic \u201chelp the dying ally\u201d buff. Hotfix cut amp 20\u219215% \u2014 still fine on true healers, not a generic Solo shell.",
-        "when": "Support heal/amp paths after Thebes / Sickle / Asclepius.",
-        "when_not": "You\u2019re full damage with no heals; non-healer Solo looking for free aura.",
-        "buy_as": "Support heal flex after core enchanter items. Remade OB43; hotfix 9/9.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "Daybreak Gavel",
-        "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Carry",
-          "Solo",
-          "Support",
-          "Mid"
-        ],
-        "simple": "Heal yourself with a healing ability to build stacks; your next non-heal ability spends them for a big STR or INT buff.",
-        "how": "Self-heal \u2192 stacks \u2192 cast 2/3/ult to cash power. Adaptive STR/INT from your other items.",
-        "when": "Self-heal kits (Wild Artemis traps, some bruisers) that also cast non-heals.",
-        "when_not": "No self-heal; pure ally-heal support with no dump spell.",
-        "buy_as": "Pair with Vital Amplifier on self-heal AA paths. Remade OB43.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "Eros' Bow",
-        "tags": [
-          "concept",
-          "active",
-          "aura"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "Mark an ally as Beloved. Basic-attack to stack Devotion, then buff/heal/shield them to dump Passion (bonus STR and INT on that ally).",
-        "how": "Same trigger family as Sickle/Locket. Fiddly \u2014 mark, auto, then heal. Strong pocket amp if you commit. OB47: Jormungandr Venomous Haze / Consuming Bellow can proc this family.",
-        "when": "Enchanter supports who can AA safely next to the carry; niche Jorm pocket after OB47.",
-        "when_not": "You hate actives / never basic-attack; prefer Sickle+Locket only.",
-        "buy_as": "Optional 4th after Sickle/Locket \u2014 skip if too many actives. Remade OB43; OB47 Jorm proc note.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Gem of Isolation",
-        "tags": [
-          "concept",
-          "anti_cc"
-        ],
-        "roles": [
-          "Support",
-          "Solo",
-          "Mid"
-        ],
-        "simple": "INT + HP brick that slows on ability hit. OB44 added 15 Tenacity and cut cost.",
-        "how": "Land abilities to keep enemies slowed while you stay harder to CC.",
-        "when": "Mage supports/bruisers who poke and hate getting locked down.",
-        "when_not": "You never land abilities; you already have Tenacity elsewhere and need shred.",
-        "buy_as": "Support/Solo flex for poke + anti-CC. OB44 Tenacity package.",
-        "featured": true,
-        "patch": "OB44"
-      },
-      {
-        "name": "Heartwood Charm",
-        "tags": [
-          "concept",
-          "active",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "Heal/shield bank dump active. OB45 restored real CDR (20%) and INT (45) after the OB43 hotfix cut.",
-        "how": "Spam heals to fill the bank \u2192 press active for a team heal bomb. Still costs an active slot \u2014 prefer Asclepius + Sickle first; Heartwood is the flex active when you want the dump.",
-        "when": "Healer supports who specifically want the bank dump and have an active slot free.",
-        "when_not": "No heal abilities; you already have Soul Locket; prefer button-light paths.",
-        "buy_as": "Healer flex after Sickle/Asclepius \u2014 not default dual-active. OB45 buffed stats.",
-        "featured": true,
-        "patch": "OB45"
-      },
-      {
-        "name": "Lifebinder",
-        "tags": [
-          "concept",
-          "active",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "Active marks an enemy; the first ally to damage them gets a big heal and shield (amped by your heal/shield strength).",
-        "how": "Mark \u2192 ally hits \u2192 heal bomb. Stronger if you already built heal amp. OB47 fixed heal/shield scaling so the card\u2019s amp actually applies.",
-        "when": "Healers who group fight and can mark the dive target.",
-        "when_not": "No heal identity; active slots full.",
-        "buy_as": "Healer flex active. Remade OB43; OB47 heal-scaling bugfix.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Lotus Sickle",
-        "tags": [
-          "concept",
-          "aura",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "Buff, heal, or shield an ally \u2192 gain Lotus stacks. When an ally basic-attacks an enemy, a stack pops for bonus magical damage.",
-        "how": "You\u2019re charging free damage onto your ADC\u2019s autos. Needs an ally who actually basics (Carry). Same trigger as Soul Locket \u2014 they stack together. Passive \u2014 no button. Do not buy/sell to stack stats (exploit; suspensions). OB47: Jormungandr Venomous Haze / Consuming Bellow can proc this family.",
-        "when": "Healer/buff supports (Aphrodite, Yemoja, Guan, Sylvanus, Ix Chel) pocketing a crit/AS carry; niche Jorm DoT/heal itemization after OB47.",
-        "when_not": "No ally buffs/heals/shields in kit; team never basic-attacks.",
-        "buy_as": "Support 2nd after Thebes (cheap CDR + Int). OB45 AD scaling on bonus dmg; OB47 Jorm proc note.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Rod Of Asclepius",
-        "tags": [
-          "concept",
-          "sustain"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "+10% heal/shield strength. When you heal an ally, you heal even more the lower their HP is.",
-        "how": "Missing-HP heal amp. Stacks with Soul Locket / Heartwood / Chandra amp.",
-        "when": "True healers (Aphrodite, Yemoja, Guan Yu).",
-        "when_not": "No heal abilities \u2014 dead item.",
-        "buy_as": "Support heal core 3rd\u20135th. Remade OB43.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "Selflessness",
-        "tags": [
-          "aura",
-          "sustain"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "Support starter with shared sustain and Physical/Magical prots. OB47 raised starter prots 10\u219215 \u2014 free early shell on every path that already bought it.",
-        "how": "Safer lane opener than greedier flags when you want raw bulk and team sustain over contest tools.",
-        "when": "Support paths that already default Selflessness; any lobby where early prots matter.",
-        "when_not": "You\u2019re not actually supporting.",
-        "buy_as": "Support starter. OB47 Night Update prot buff.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Soul Locket",
-        "tags": [
-          "concept",
-          "active",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "+10% stronger heals/shields. Buff/heal/shield allies to charge Soul stacks. Active: ghost form \u2014 move speed, walk through walls/players, and damage reduction from your stacks. OB47: max stacks 70\u219235 but DR per stack 1%\u21922% (same 70% DR cap, fewer stacks to full).",
-        "how": "Same trigger as Lotus Sickle. Build stacks while healing, then press the active when you\u2019re dove or need to escape. Long cooldown \u2014 treat it like a save button, not spam. Hits full DR sooner after the Night Update curve change.",
-        "when": "Enchanter supports who stay in fights and get focused.",
-        "when_not": "You never heal/buff allies; you already have 3 better actives.",
-        "buy_as": "Support 2nd\u20133rd with Sickle. Pop when dove or escaping. OB47 stack curve remade.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Stone of Binding",
-        "tags": [
-          "shred"
-        ],
-        "roles": [
-          "Support",
-          "Solo",
-          "Jungle",
-          "Mid"
-        ],
-        "simple": "Your hard CC shreds their physical and magical protections (stacks). OB44 raised shred from 7 to 10.",
-        "how": "Only works if you land hard CC (stun/root/knockup/etc.).",
-        "when": "You have reliable hard CC (Ymir, Atlas, Hades, etc.).",
-        "when_not": "Soft CC only / no CC in kit.",
-        "buy_as": "CC gods \u2014 synergy item, not random bulk. Stronger after OB44.",
-        "featured": true,
-        "patch": "OB44"
-      },
-      {
-        "name": "Vital Amplifier",
-        "tags": [
-          "concept",
-          "sustain"
-        ],
-        "roles": [
-          "Carry",
-          "Solo",
-          "Support",
-          "Jungle"
-        ],
-        "simple": "Heal yourself with an ability \u2192 stacking attack speed and basic-attack damage (up to 3 stacks).",
-        "how": "Self-heal ticks (e.g. Artemis Aspect of the Wild traps) can stack this fast. Adaptive STR or INT from your other items.",
-        "when": "Self-heal kits that also basic-attack (Wild Artemis, some bruisers).",
-        "when_not": "No self-heal in kit; pure ability mage who never autos.",
-        "buy_as": "After a STR/INT core so adaptive lands correctly. Remade OB43.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "War Flag",
-        "tags": [
-          "aura",
-          "answer"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "Support starter aura: shared gold/XP on assists plus Physical/Magical prots. OB47 bumped starter prots 10\u219215 and doubles War Flag kill/assist benefits for you and nearby allies every 8s when you apply CC.",
-        "how": "Default Contested/War Flag lane opener. Land any CC to proc the double-benefit window \u2014 peel and roam both pay.",
-        "when": "Almost every Contested Support game that wants early shell + shared farm.",
-        "when_not": "You\u2019re running a full damage Mid with no Support starter.",
-        "buy_as": "Support starter. OB47 Night Update shell buff.",
-        "featured": true,
-        "patch": "OB47"
+        "patch": "OB48"
       }
     ],
     "items": [
       {
-        "name": "Ancient Signet",
+        "name": "Contagion",
         "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Support",
+          "Solo"
+        ],
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
+        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
+        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      {
+        "name": "Kinetic Cuirass",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Solo",
+          "Support",
+          "Jungle"
+        ],
+        "simple": "After enough basic hits on you, you deal bonus damage back. OB48: needs 4 hits instead of 3.",
+        "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
+        "when": "Frontline into crit/AS carries who stay on you.",
+        "when_not": "Ability-burst lobbies that never auto you.",
+        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      {
+        "name": "Qin's Blade",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Solo"
+        ],
+        "simple": "Basics deal bonus damage from the target\u2019s item health. OB48: that bonus scales with your item Attack Damage and Strength (hotfix raised the AD/STR needed).",
+        "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
+        "when": "ADC/bruiser into stacked HP tanks.",
+        "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
+        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      {
+        "name": "Soul Reaver",
+        "tags": [
+          "shred",
           "concept"
         ],
         "roles": [
           "Mid",
-          "Support",
-          "Jungle"
+          "Solo"
         ],
-        "simple": "INT mage core that now also grants 5 Mana Regen (OB47) \u2014 mana-hungry kits stop going dry between rotates.",
-        "how": "Buy when your clear/ult package is INT-scaled and you were already eyeing Signet; the regen is the Night Update reason to prefer it over thirstier banks.",
-        "when": "Mana-hungry mages who rotate often (Nox, classic INT Mid).",
-        "when_not": "You already solved mana with Thoth/Yogi and want pure pen/burst instead.",
-        "buy_as": "Mid INT flex/core. OB47 mana regen add.",
+        "simple": "Ability hits deal extra damage from the target\u2019s health. OB48: that bonus now scales with your item Intelligence (later hotfix softened the %).",
+        "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
+        "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
+        "when_not": "All glass lobby and you need pure burst/CDR sooner.",
+        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
         "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Barbed Carver",
-        "tags": [
-          "concept",
-          "sustain"
-        ],
-        "roles": [
-          "Jungle",
-          "Solo",
-          "Carry"
-        ],
-        "simple": "Ability hits apply Jagged Wounds (max 3). Basics and abilities deal bonus physical damage per stack (scales with your lifesteal).",
-        "how": "Cast to stack wounds, then auto/ability for bonus damage. Replaced Serrated Edge (old name still ghosts on trackers/wiki).",
-        "when": "Physical ability junglers/bruisers who also basic-attack in the combo.",
-        "when_not": "Pure mage INT kits; you never land abilities.",
-        "buy_as": "Jungle 1st\u20133rd on ability-physical kits. Live shop name \u2014 not Serrated Edge.",
-        "featured": true,
-        "patch": "OB15+"
-      },
-      {
-        "name": "Chandra's Grace",
-        "tags": [
-          "aura",
-          "sustain"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "+15% heal/shield strength (OB43 hotfix). Every 15s, lowest-HP nearby ally gets regen and tiny cooldown shred.",
-        "how": "Aura amp for healers plus a periodic \u201chelp the dying ally\u201d buff. Hotfix cut amp 20\u219215% \u2014 still fine on true healers, not a generic Solo shell.",
-        "when": "Support heal/amp paths after Thebes / Sickle / Asclepius.",
-        "when_not": "You\u2019re full damage with no heals; non-healer Solo looking for free aura.",
-        "buy_as": "Support heal flex after core enchanter items. Remade OB43; hotfix 9/9.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "Daybreak Gavel",
-        "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Carry",
-          "Solo",
-          "Support",
-          "Mid"
-        ],
-        "simple": "Heal yourself with a healing ability to build stacks; your next non-heal ability spends them for a big STR or INT buff.",
-        "how": "Self-heal \u2192 stacks \u2192 cast 2/3/ult to cash power. Adaptive STR/INT from your other items.",
-        "when": "Self-heal kits (Wild Artemis traps, some bruisers) that also cast non-heals.",
-        "when_not": "No self-heal; pure ally-heal support with no dump spell.",
-        "buy_as": "Pair with Vital Amplifier on self-heal AA paths. Remade OB43.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "Eros' Bow",
-        "tags": [
-          "concept",
-          "active",
-          "aura"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "Mark an ally as Beloved. Basic-attack to stack Devotion, then buff/heal/shield them to dump Passion (bonus STR and INT on that ally).",
-        "how": "Same trigger family as Sickle/Locket. Fiddly \u2014 mark, auto, then heal. Strong pocket amp if you commit. OB47: Jormungandr Venomous Haze / Consuming Bellow can proc this family.",
-        "when": "Enchanter supports who can AA safely next to the carry; niche Jorm pocket after OB47.",
-        "when_not": "You hate actives / never basic-attack; prefer Sickle+Locket only.",
-        "buy_as": "Optional 4th after Sickle/Locket \u2014 skip if too many actives. Remade OB43; OB47 Jorm proc note.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Gem of Isolation",
-        "tags": [
-          "concept",
-          "anti_cc"
-        ],
-        "roles": [
-          "Support",
-          "Solo",
-          "Mid"
-        ],
-        "simple": "INT + HP brick that slows on ability hit. OB44 added 15 Tenacity and cut cost.",
-        "how": "Land abilities to keep enemies slowed while you stay harder to CC.",
-        "when": "Mage supports/bruisers who poke and hate getting locked down.",
-        "when_not": "You never land abilities; you already have Tenacity elsewhere and need shred.",
-        "buy_as": "Support/Solo flex for poke + anti-CC. OB44 Tenacity package.",
-        "featured": true,
-        "patch": "OB44"
-      },
-      {
-        "name": "Heartwood Charm",
-        "tags": [
-          "concept",
-          "active",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "Heal/shield bank dump active. OB45 restored real CDR (20%) and INT (45) after the OB43 hotfix cut.",
-        "how": "Spam heals to fill the bank \u2192 press active for a team heal bomb. Still costs an active slot \u2014 prefer Asclepius + Sickle first; Heartwood is the flex active when you want the dump.",
-        "when": "Healer supports who specifically want the bank dump and have an active slot free.",
-        "when_not": "No heal abilities; you already have Soul Locket; prefer button-light paths.",
-        "buy_as": "Healer flex after Sickle/Asclepius \u2014 not default dual-active. OB45 buffed stats.",
-        "featured": true,
-        "patch": "OB45"
-      },
-      {
-        "name": "Lifebinder",
-        "tags": [
-          "concept",
-          "active",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "Active marks an enemy; the first ally to damage them gets a big heal and shield (amped by your heal/shield strength).",
-        "how": "Mark \u2192 ally hits \u2192 heal bomb. Stronger if you already built heal amp. OB47 fixed heal/shield scaling so the card\u2019s amp actually applies.",
-        "when": "Healers who group fight and can mark the dive target.",
-        "when_not": "No heal identity; active slots full.",
-        "buy_as": "Healer flex active. Remade OB43; OB47 heal-scaling bugfix.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Lotus Sickle",
-        "tags": [
-          "concept",
-          "aura",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "Buff, heal, or shield an ally \u2192 gain Lotus stacks. When an ally basic-attacks an enemy, a stack pops for bonus magical damage.",
-        "how": "You\u2019re charging free damage onto your ADC\u2019s autos. Needs an ally who actually basics (Carry). Same trigger as Soul Locket \u2014 they stack together. Passive \u2014 no button. Do not buy/sell to stack stats (exploit; suspensions). OB47: Jormungandr Venomous Haze / Consuming Bellow can proc this family.",
-        "when": "Healer/buff supports (Aphrodite, Yemoja, Guan, Sylvanus, Ix Chel) pocketing a crit/AS carry; niche Jorm DoT/heal itemization after OB47.",
-        "when_not": "No ally buffs/heals/shields in kit; team never basic-attacks.",
-        "buy_as": "Support 2nd after Thebes (cheap CDR + Int). OB45 AD scaling on bonus dmg; OB47 Jorm proc note.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Rod Of Asclepius",
-        "tags": [
-          "concept",
-          "sustain"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "+10% heal/shield strength. When you heal an ally, you heal even more the lower their HP is.",
-        "how": "Missing-HP heal amp. Stacks with Soul Locket / Heartwood / Chandra amp.",
-        "when": "True healers (Aphrodite, Yemoja, Guan Yu).",
-        "when_not": "No heal abilities \u2014 dead item.",
-        "buy_as": "Support heal core 3rd\u20135th. Remade OB43.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "Selflessness",
-        "tags": [
-          "aura",
-          "sustain"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "Support starter with shared sustain and Physical/Magical prots. OB47 raised starter prots 10\u219215 \u2014 free early shell on every path that already bought it.",
-        "how": "Safer lane opener than greedier flags when you want raw bulk and team sustain over contest tools.",
-        "when": "Support paths that already default Selflessness; any lobby where early prots matter.",
-        "when_not": "You\u2019re not actually supporting.",
-        "buy_as": "Support starter. OB47 Night Update prot buff.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Soul Locket",
-        "tags": [
-          "concept",
-          "active",
-          "sustain"
-        ],
-        "roles": [
-          "Support",
-          "Mid"
-        ],
-        "simple": "+10% stronger heals/shields. Buff/heal/shield allies to charge Soul stacks. Active: ghost form \u2014 move speed, walk through walls/players, and damage reduction from your stacks. OB47: max stacks 70\u219235 but DR per stack 1%\u21922% (same 70% DR cap, fewer stacks to full).",
-        "how": "Same trigger as Lotus Sickle. Build stacks while healing, then press the active when you\u2019re dove or need to escape. Long cooldown \u2014 treat it like a save button, not spam. Hits full DR sooner after the Night Update curve change.",
-        "when": "Enchanter supports who stay in fights and get focused.",
-        "when_not": "You never heal/buff allies; you already have 3 better actives.",
-        "buy_as": "Support 2nd\u20133rd with Sickle. Pop when dove or escaping. OB47 stack curve remade.",
-        "featured": true,
-        "patch": "OB47"
-      },
-      {
-        "name": "Stone of Binding",
-        "tags": [
-          "shred"
-        ],
-        "roles": [
-          "Support",
-          "Solo",
-          "Jungle",
-          "Mid"
-        ],
-        "simple": "Your hard CC shreds their physical and magical protections (stacks). OB44 raised shred from 7 to 10.",
-        "how": "Only works if you land hard CC (stun/root/knockup/etc.).",
-        "when": "You have reliable hard CC (Ymir, Atlas, Hades, etc.).",
-        "when_not": "Soft CC only / no CC in kit.",
-        "buy_as": "CC gods \u2014 synergy item, not random bulk. Stronger after OB44.",
-        "featured": true,
-        "patch": "OB44"
-      },
-      {
-        "name": "Vital Amplifier",
-        "tags": [
-          "concept",
-          "sustain"
-        ],
-        "roles": [
-          "Carry",
-          "Solo",
-          "Support",
-          "Jungle"
-        ],
-        "simple": "Heal yourself with an ability \u2192 stacking attack speed and basic-attack damage (up to 3 stacks).",
-        "how": "Self-heal ticks (e.g. Artemis Aspect of the Wild traps) can stack this fast. Adaptive STR or INT from your other items.",
-        "when": "Self-heal kits that also basic-attack (Wild Artemis, some bruisers).",
-        "when_not": "No self-heal in kit; pure ability mage who never autos.",
-        "buy_as": "After a STR/INT core so adaptive lands correctly. Remade OB43.",
-        "featured": true,
-        "patch": "OB43"
-      },
-      {
-        "name": "War Flag",
-        "tags": [
-          "aura",
-          "answer"
-        ],
-        "roles": [
-          "Support"
-        ],
-        "simple": "Support starter aura: shared gold/XP on assists plus Physical/Magical prots. OB47 bumped starter prots 10\u219215 and doubles War Flag kill/assist benefits for you and nearby allies every 8s when you apply CC.",
-        "how": "Default Contested/War Flag lane opener. Land any CC to proc the double-benefit window \u2014 peel and roam both pay.",
-        "when": "Almost every Contested Support game that wants early shell + shared farm.",
-        "when_not": "You\u2019re running a full damage Mid with no Support starter.",
-        "buy_as": "Support starter. OB47 Night Update shell buff.",
-        "featured": true,
-        "patch": "OB47"
+        "patch": "OB48"
       },
       {
         "name": "Alchemist Coat",
@@ -973,6 +565,24 @@
         "patch": ""
       },
       {
+        "name": "Ancient Signet",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Mid",
+          "Support",
+          "Jungle"
+        ],
+        "simple": "INT mage core that also grants 5 Mana Regen (OB47) \u2014 mana-hungry kits stop going dry between rotates.",
+        "how": "Buy when your clear/ult package is INT-scaled and you were already eyeing Signet; the regen is why it beats thirstier banks.",
+        "when": "Mana-hungry mages who rotate often (Nox, classic INT Mid).",
+        "when_not": "You already solved mana with Thoth/Yogi and want pure pen/burst instead.",
+        "buy_as": "Mid INT flex/core. OB47 mana regen add.",
+        "featured": false,
+        "patch": "OB47"
+      },
+      {
         "name": "Bancroft's Talon",
         "tags": [
           "sustain",
@@ -988,6 +598,25 @@
         "buy_as": "With Grimoire / LS mage paths.",
         "featured": false,
         "patch": ""
+      },
+      {
+        "name": "Barbed Carver",
+        "tags": [
+          "concept",
+          "sustain"
+        ],
+        "roles": [
+          "Jungle",
+          "Solo",
+          "Carry"
+        ],
+        "simple": "Ability hits apply Jagged Wounds (max 3). Basics and abilities deal bonus physical damage per stack (scales with your lifesteal).",
+        "how": "Cast to stack wounds, then auto/ability for bonus damage. Replaced Serrated Edge (old name still ghosts on trackers/wiki).",
+        "when": "Physical ability junglers/bruisers who also basic-attack in the combo.",
+        "when_not": "Pure mage INT kits; you never land abilities.",
+        "buy_as": "Jungle 1st\u20133rd on ability-physical kits. Live shop name \u2014 not Serrated Edge.",
+        "featured": false,
+        "patch": "OB15+"
       },
       {
         "name": "Bloodforge",
@@ -1029,6 +658,23 @@
         "patch": ""
       },
       {
+        "name": "Chandra's Grace",
+        "tags": [
+          "aura",
+          "sustain"
+        ],
+        "roles": [
+          "Support"
+        ],
+        "simple": "+15% heal/shield strength (OB43 hotfix). Every 15s, lowest-HP nearby ally gets regen and tiny cooldown shred.",
+        "how": "Aura amp for healers plus a periodic \u201chelp the dying ally\u201d buff. Hotfix cut amp 20\u219215% \u2014 still fine on true healers, not a generic Solo shell.",
+        "when": "Support heal/amp paths after Thebes / Sickle / Asclepius.",
+        "when_not": "You\u2019re full damage with no heals; non-healer Solo looking for free aura.",
+        "buy_as": "Support heal flex after core enchanter items. Remade OB43; hotfix 9/9.",
+        "featured": false,
+        "patch": "OB43"
+      },
+      {
         "name": "Circe's Hexstone",
         "tags": [
           "concept",
@@ -1048,21 +694,23 @@
         "patch": ""
       },
       {
-        "name": "Contagion",
+        "name": "Daybreak Gavel",
         "tags": [
           "concept"
         ],
         "roles": [
+          "Carry",
+          "Solo",
           "Support",
-          "Solo"
+          "Mid"
         ],
-        "simple": "Enemies who hit you or lifesteal off you get stacks. You AA or hard CC them to explode stacks for % of YOUR max HP damage.",
-        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate with AA or hard CC.",
-        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
-        "when_not": "You need antiheal (buy Stygian/Brawler\u2019s/Divine or Sundering 40%); you\u2019re mid glass.",
-        "buy_as": "Tank flex; never your only anti-heal into Aphro.",
+        "simple": "Heal yourself with a healing ability to build stacks; your next non-heal ability spends them for a big STR or INT buff.",
+        "how": "Self-heal \u2192 stacks \u2192 cast 2/3/ult to cash power. Adaptive STR/INT from your other items.",
+        "when": "Self-heal kits (Wild Artemis traps, some bruisers) that also cast non-heals.",
+        "when_not": "No self-heal; pure ally-heal support with no dump spell.",
+        "buy_as": "Pair with Vital Amplifier on self-heal AA paths. Remade OB43.",
         "featured": false,
-        "patch": ""
+        "patch": "OB43"
       },
       {
         "name": "Divine Ruin",
@@ -1097,6 +745,24 @@
         "buy_as": "Support peel path.",
         "featured": false,
         "patch": ""
+      },
+      {
+        "name": "Eros' Bow",
+        "tags": [
+          "concept",
+          "active",
+          "aura"
+        ],
+        "roles": [
+          "Support"
+        ],
+        "simple": "Mark an ally as Beloved. Basic-attack to stack Devotion, then buff/heal/shield them to dump Passion (bonus STR and INT on that ally).",
+        "how": "Same trigger family as Sickle/Locket. Fiddly \u2014 mark, auto, then heal. Strong pocket amp if you commit. OB47: Jormungandr Venomous Haze / Consuming Bellow can proc this family.",
+        "when": "Enchanter supports who can AA safely next to the carry; niche Jorm pocket after OB47.",
+        "when_not": "You hate actives / never basic-attack; prefer Sickle+Locket only.",
+        "buy_as": "Optional 4th after Sickle/Locket \u2014 skip if too many actives. Remade OB43; OB47 Jorm proc note.",
+        "featured": false,
+        "patch": "OB47"
       },
       {
         "name": "Erosion",
@@ -1188,6 +854,25 @@
         "patch": ""
       },
       {
+        "name": "Gem of Isolation",
+        "tags": [
+          "concept",
+          "anti_cc"
+        ],
+        "roles": [
+          "Support",
+          "Solo",
+          "Mid"
+        ],
+        "simple": "INT + HP brick that slows on ability hit. OB44 added 15 Tenacity and cut cost.",
+        "how": "Land abilities to keep enemies slowed while you stay harder to CC.",
+        "when": "Mage supports/bruisers who poke and hate getting locked down.",
+        "when_not": "You never land abilities; you already have Tenacity elsewhere and need shred.",
+        "buy_as": "Support/Solo flex for poke + anti-CC. OB44 Tenacity package.",
+        "featured": false,
+        "patch": "OB44"
+      },
+      {
         "name": "Genji's Guard",
         "tags": [
           "answer"
@@ -1222,6 +907,63 @@
         "buy_as": "With Bancroft/Blood-Bound + pen.",
         "featured": false,
         "patch": ""
+      },
+      {
+        "name": "Heartwood Charm",
+        "tags": [
+          "concept",
+          "active",
+          "sustain"
+        ],
+        "roles": [
+          "Support",
+          "Mid"
+        ],
+        "simple": "Heal/shield bank dump active. OB45 restored real CDR (20%) and INT (45) after the OB43 hotfix cut.",
+        "how": "Spam heals to fill the bank \u2192 press active for a team heal bomb. Still costs an active slot \u2014 prefer Asclepius + Sickle first; Heartwood is the flex active when you want the dump.",
+        "when": "Healer supports who specifically want the bank dump and have an active slot free.",
+        "when_not": "No heal abilities; you already have Soul Locket; prefer button-light paths.",
+        "buy_as": "Healer flex after Sickle/Asclepius \u2014 not default dual-active. OB45 buffed stats.",
+        "featured": false,
+        "patch": "OB45"
+      },
+      {
+        "name": "Lifebinder",
+        "tags": [
+          "concept",
+          "active",
+          "sustain"
+        ],
+        "roles": [
+          "Support",
+          "Mid"
+        ],
+        "simple": "Active marks an enemy; the first ally to damage them gets a big heal and shield (amped by your heal/shield strength).",
+        "how": "Mark \u2192 ally hits \u2192 heal bomb. Stronger if you already built heal amp. OB47 fixed heal/shield scaling so the card\u2019s amp actually applies.",
+        "when": "Healers who group fight and can mark the dive target.",
+        "when_not": "No heal identity; active slots full.",
+        "buy_as": "Healer flex active. Remade OB43; OB47 heal-scaling bugfix.",
+        "featured": false,
+        "patch": "OB47"
+      },
+      {
+        "name": "Lotus Sickle",
+        "tags": [
+          "concept",
+          "aura",
+          "sustain"
+        ],
+        "roles": [
+          "Support",
+          "Mid"
+        ],
+        "simple": "Buff, heal, or shield an ally \u2192 gain Lotus stacks. When an ally basic-attacks an enemy, a stack pops for bonus magical damage.",
+        "how": "You\u2019re charging free damage onto your ADC\u2019s autos. Needs an ally who actually basics (Carry). Same trigger as Soul Locket \u2014 they stack together. Passive \u2014 no button. Do not buy/sell to stack stats (exploit; suspensions). OB47: Jormungandr Venomous Haze / Consuming Bellow can proc this family.",
+        "when": "Healer/buff supports (Aphrodite, Yemoja, Guan, Sylvanus, Ix Chel) pocketing a crit/AS carry; niche Jorm DoT/heal itemization after OB47.",
+        "when_not": "No ally buffs/heals/shields in kit; team never basic-attacks.",
+        "buy_as": "Support 2nd after Thebes (cheap CDR + Int). OB45 AD scaling on bonus dmg; OB47 Jorm proc note.",
+        "featured": false,
+        "patch": "OB47"
       },
       {
         "name": "Magi's Cloak",
@@ -1369,6 +1111,23 @@
         "patch": ""
       },
       {
+        "name": "Rod Of Asclepius",
+        "tags": [
+          "concept",
+          "sustain"
+        ],
+        "roles": [
+          "Support"
+        ],
+        "simple": "+10% heal/shield strength. When you heal an ally, you heal even more the lower their HP is.",
+        "how": "Missing-HP heal amp. Stacks with Soul Locket / Heartwood / Chandra amp.",
+        "when": "True healers (Aphrodite, Yemoja, Guan Yu).",
+        "when_not": "No heal abilities \u2014 dead item.",
+        "buy_as": "Support heal core 3rd\u20135th. Remade OB43.",
+        "featured": false,
+        "patch": "OB43"
+      },
+      {
         "name": "Sanguine Lash",
         "tags": [
           "concept",
@@ -1385,6 +1144,23 @@
         "buy_as": "Fenrir/Kali-style after LS core.",
         "featured": false,
         "patch": ""
+      },
+      {
+        "name": "Selflessness",
+        "tags": [
+          "aura",
+          "sustain"
+        ],
+        "roles": [
+          "Support"
+        ],
+        "simple": "Support starter with shared sustain and Physical/Magical prots. OB47 raised starter prots 10\u219215 \u2014 free early shell on every path that already bought it.",
+        "how": "Safer lane opener than greedier flags when you want raw bulk and team sustain over contest tools.",
+        "when": "Support paths that already default Selflessness; any lobby where early prots matter.",
+        "when_not": "You\u2019re not actually supporting.",
+        "buy_as": "Support starter. OB47 prot buff still live.",
+        "featured": false,
+        "patch": "OB47"
       },
       {
         "name": "Shifter's Shield",
@@ -1405,22 +1181,23 @@
         "patch": ""
       },
       {
-        "name": "Soul Reaver",
+        "name": "Soul Locket",
         "tags": [
-          "shred",
-          "concept"
+          "concept",
+          "active",
+          "sustain"
         ],
         "roles": [
-          "Mid",
-          "Solo"
+          "Support",
+          "Mid"
         ],
-        "simple": "Ability hits deal extra damage based on the target\u2019s health (base + item HP).",
-        "how": "Tank shred for mages. Still goes through prots \u2014 buy pen too.",
-        "when": "Fat tanks, Thebes stacks, Yogi\u2019s bricks.",
-        "when_not": "All glass enemies and you need pure burst/CDR sooner.",
-        "buy_as": "Mid/offline mage with Obsidian/Deso.",
+        "simple": "+10% stronger heals/shields. Buff/heal/shield allies to charge Soul stacks. Active: ghost form \u2014 move speed, walk through walls/players, and damage reduction from your stacks. OB47: max stacks 70\u219235 but DR per stack 1%\u21922% (same 70% DR cap, fewer stacks to full).",
+        "how": "Same trigger as Lotus Sickle. Build stacks while healing, then press the active when you\u2019re dove or need to escape. Long cooldown \u2014 treat it like a save button, not spam. Hits full DR sooner after the stack-curve change.",
+        "when": "Enchanter supports who stay in fights and get focused.",
+        "when_not": "You never heal/buff allies; you already have 3 better actives.",
+        "buy_as": "Support 2nd\u20133rd with Sickle. Pop when dove or escaping. OB47 stack curve remade.",
         "featured": false,
-        "patch": ""
+        "patch": "OB47"
       },
       {
         "name": "Spectral Armor",
@@ -1491,6 +1268,25 @@
         "buy_as": "Support 3rd\u20135th often.",
         "featured": false,
         "patch": ""
+      },
+      {
+        "name": "Stone of Binding",
+        "tags": [
+          "shred"
+        ],
+        "roles": [
+          "Support",
+          "Solo",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Your hard CC shreds their physical and magical protections (stacks). OB44 raised shred from 7 to 10.",
+        "how": "Only works if you land hard CC (stun/root/knockup/etc.).",
+        "when": "You have reliable hard CC (Ymir, Atlas, Hades, etc.).",
+        "when_not": "Soft CC only / no CC in kit.",
+        "buy_as": "CC gods \u2014 synergy item, not random bulk. Stronger after OB44.",
+        "featured": false,
+        "patch": "OB44"
       },
       {
         "name": "Stygian Anchor",
@@ -1566,6 +1362,26 @@
         "patch": ""
       },
       {
+        "name": "Vital Amplifier",
+        "tags": [
+          "concept",
+          "sustain"
+        ],
+        "roles": [
+          "Carry",
+          "Solo",
+          "Support",
+          "Jungle"
+        ],
+        "simple": "Heal yourself with an ability \u2192 stacking attack speed and basic-attack damage (up to 3 stacks).",
+        "how": "Self-heal ticks (e.g. Artemis Aspect of the Wild traps) can stack this fast. Adaptive STR or INT from your other items.",
+        "when": "Self-heal kits that also basic-attack (Wild Artemis, some bruisers).",
+        "when_not": "No self-heal in kit; pure ability mage who never autos.",
+        "buy_as": "After a STR/INT core so adaptive lands correctly. Remade OB43.",
+        "featured": false,
+        "patch": "OB43"
+      },
+      {
         "name": "Void Shield",
         "tags": [
           "shred",
@@ -1602,6 +1418,23 @@
         "buy_as": "Frontline aura slot.",
         "featured": false,
         "patch": ""
+      },
+      {
+        "name": "War Flag",
+        "tags": [
+          "aura",
+          "answer"
+        ],
+        "roles": [
+          "Support"
+        ],
+        "simple": "Support starter aura: shared gold/XP on assists plus Physical/Magical prots. OB47 bumped starter prots 10\u219215 and doubles War Flag kill/assist benefits for you and nearby allies every 8s when you apply CC.",
+        "how": "Default Contested/War Flag lane opener. Land any CC to proc the double-benefit window \u2014 peel and roam both pay.",
+        "when": "Almost every Contested Support game that wants early shell + shared farm.",
+        "when_not": "You\u2019re running a full damage Mid with no Support starter.",
+        "buy_as": "Support starter. OB47 shell buff still live.",
+        "featured": false,
+        "patch": "OB47"
       },
       {
         "name": "Xibalban Effigy",
@@ -2116,6 +1949,150 @@
         "featured": false,
         "patch": ""
       },
+      "Soul Reaver": {
+        "name": "Soul Reaver",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Mid",
+          "Solo"
+        ],
+        "simple": "Ability hits deal extra damage from the target\u2019s health. OB48: that bonus now scales with your item Intelligence (later hotfix softened the %).",
+        "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
+        "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
+        "when_not": "All glass lobby and you need pure burst/CDR sooner.",
+        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      "soul reaver": {
+        "name": "Soul Reaver",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Mid",
+          "Solo"
+        ],
+        "simple": "Ability hits deal extra damage from the target\u2019s health. OB48: that bonus now scales with your item Intelligence (later hotfix softened the %).",
+        "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
+        "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
+        "when_not": "All glass lobby and you need pure burst/CDR sooner.",
+        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      "Qin's Blade": {
+        "name": "Qin's Blade",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Solo"
+        ],
+        "simple": "Basics deal bonus damage from the target\u2019s item health. OB48: that bonus scales with your item Attack Damage and Strength (hotfix raised the AD/STR needed).",
+        "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
+        "when": "ADC/bruiser into stacked HP tanks.",
+        "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
+        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      "qin's blade": {
+        "name": "Qin's Blade",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Solo"
+        ],
+        "simple": "Basics deal bonus damage from the target\u2019s item health. OB48: that bonus scales with your item Attack Damage and Strength (hotfix raised the AD/STR needed).",
+        "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
+        "when": "ADC/bruiser into stacked HP tanks.",
+        "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
+        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      "Contagion": {
+        "name": "Contagion",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Support",
+          "Solo"
+        ],
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
+        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
+        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      "contagion": {
+        "name": "Contagion",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Support",
+          "Solo"
+        ],
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
+        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
+        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      "Kinetic Cuirass": {
+        "name": "Kinetic Cuirass",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Solo",
+          "Support",
+          "Jungle"
+        ],
+        "simple": "After enough basic hits on you, you deal bonus damage back. OB48: needs 4 hits instead of 3.",
+        "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
+        "when": "Frontline into crit/AS carries who stay on you.",
+        "when_not": "Ability-burst lobbies that never auto you.",
+        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
+      "kinetic cuirass": {
+        "name": "Kinetic Cuirass",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Solo",
+          "Support",
+          "Jungle"
+        ],
+        "simple": "After enough basic hits on you, you deal bonus damage back. OB48: needs 4 hits instead of 3.",
+        "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
+        "when": "Frontline into crit/AS carries who stay on you.",
+        "when_not": "Ability-burst lobbies that never auto you.",
+        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
+        "featured": true,
+        "patch": "OB48"
+      },
       "War Flag": {
         "name": "War Flag",
         "tags": [
@@ -2129,8 +2106,8 @@
         "how": "Default Contested/War Flag lane opener. Land any CC to proc the double-benefit window \u2014 peel and roam both pay.",
         "when": "Almost every Contested Support game that wants early shell + shared farm.",
         "when_not": "You\u2019re running a full damage Mid with no Support starter.",
-        "buy_as": "Support starter. OB47 Night Update shell buff.",
-        "featured": true,
+        "buy_as": "Support starter. OB47 shell buff still live.",
+        "featured": false,
         "patch": "OB47"
       },
       "war flag": {
@@ -2146,8 +2123,8 @@
         "how": "Default Contested/War Flag lane opener. Land any CC to proc the double-benefit window \u2014 peel and roam both pay.",
         "when": "Almost every Contested Support game that wants early shell + shared farm.",
         "when_not": "You\u2019re running a full damage Mid with no Support starter.",
-        "buy_as": "Support starter. OB47 Night Update shell buff.",
-        "featured": true,
+        "buy_as": "Support starter. OB47 shell buff still live.",
+        "featured": false,
         "patch": "OB47"
       },
       "Selflessness": {
@@ -2163,8 +2140,8 @@
         "how": "Safer lane opener than greedier flags when you want raw bulk and team sustain over contest tools.",
         "when": "Support paths that already default Selflessness; any lobby where early prots matter.",
         "when_not": "You\u2019re not actually supporting.",
-        "buy_as": "Support starter. OB47 Night Update prot buff.",
-        "featured": true,
+        "buy_as": "Support starter. OB47 prot buff still live.",
+        "featured": false,
         "patch": "OB47"
       },
       "selflessness": {
@@ -2180,8 +2157,8 @@
         "how": "Safer lane opener than greedier flags when you want raw bulk and team sustain over contest tools.",
         "when": "Support paths that already default Selflessness; any lobby where early prots matter.",
         "when_not": "You\u2019re not actually supporting.",
-        "buy_as": "Support starter. OB47 Night Update prot buff.",
-        "featured": true,
+        "buy_as": "Support starter. OB47 prot buff still live.",
+        "featured": false,
         "patch": "OB47"
       },
       "Ancient Signet": {
@@ -2194,12 +2171,12 @@
           "Support",
           "Jungle"
         ],
-        "simple": "INT mage core that now also grants 5 Mana Regen (OB47) \u2014 mana-hungry kits stop going dry between rotates.",
-        "how": "Buy when your clear/ult package is INT-scaled and you were already eyeing Signet; the regen is the Night Update reason to prefer it over thirstier banks.",
+        "simple": "INT mage core that also grants 5 Mana Regen (OB47) \u2014 mana-hungry kits stop going dry between rotates.",
+        "how": "Buy when your clear/ult package is INT-scaled and you were already eyeing Signet; the regen is why it beats thirstier banks.",
         "when": "Mana-hungry mages who rotate often (Nox, classic INT Mid).",
         "when_not": "You already solved mana with Thoth/Yogi and want pure pen/burst instead.",
         "buy_as": "Mid INT flex/core. OB47 mana regen add.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "ancient signet": {
@@ -2212,12 +2189,12 @@
           "Support",
           "Jungle"
         ],
-        "simple": "INT mage core that now also grants 5 Mana Regen (OB47) \u2014 mana-hungry kits stop going dry between rotates.",
-        "how": "Buy when your clear/ult package is INT-scaled and you were already eyeing Signet; the regen is the Night Update reason to prefer it over thirstier banks.",
+        "simple": "INT mage core that also grants 5 Mana Regen (OB47) \u2014 mana-hungry kits stop going dry between rotates.",
+        "how": "Buy when your clear/ult package is INT-scaled and you were already eyeing Signet; the regen is why it beats thirstier banks.",
         "when": "Mana-hungry mages who rotate often (Nox, classic INT Mid).",
         "when_not": "You already solved mana with Thoth/Yogi and want pure pen/burst instead.",
         "buy_as": "Mid INT flex/core. OB47 mana regen add.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "Lotus Sickle": {
@@ -2236,7 +2213,7 @@
         "when": "Healer/buff supports (Aphrodite, Yemoja, Guan, Sylvanus, Ix Chel) pocketing a crit/AS carry; niche Jorm DoT/heal itemization after OB47.",
         "when_not": "No ally buffs/heals/shields in kit; team never basic-attacks.",
         "buy_as": "Support 2nd after Thebes (cheap CDR + Int). OB45 AD scaling on bonus dmg; OB47 Jorm proc note.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "lotus sickle": {
@@ -2255,7 +2232,7 @@
         "when": "Healer/buff supports (Aphrodite, Yemoja, Guan, Sylvanus, Ix Chel) pocketing a crit/AS carry; niche Jorm DoT/heal itemization after OB47.",
         "when_not": "No ally buffs/heals/shields in kit; team never basic-attacks.",
         "buy_as": "Support 2nd after Thebes (cheap CDR + Int). OB45 AD scaling on bonus dmg; OB47 Jorm proc note.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "Soul Locket": {
@@ -2270,11 +2247,11 @@
           "Mid"
         ],
         "simple": "+10% stronger heals/shields. Buff/heal/shield allies to charge Soul stacks. Active: ghost form \u2014 move speed, walk through walls/players, and damage reduction from your stacks. OB47: max stacks 70\u219235 but DR per stack 1%\u21922% (same 70% DR cap, fewer stacks to full).",
-        "how": "Same trigger as Lotus Sickle. Build stacks while healing, then press the active when you\u2019re dove or need to escape. Long cooldown \u2014 treat it like a save button, not spam. Hits full DR sooner after the Night Update curve change.",
+        "how": "Same trigger as Lotus Sickle. Build stacks while healing, then press the active when you\u2019re dove or need to escape. Long cooldown \u2014 treat it like a save button, not spam. Hits full DR sooner after the stack-curve change.",
         "when": "Enchanter supports who stay in fights and get focused.",
         "when_not": "You never heal/buff allies; you already have 3 better actives.",
         "buy_as": "Support 2nd\u20133rd with Sickle. Pop when dove or escaping. OB47 stack curve remade.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "soul locket": {
@@ -2289,11 +2266,11 @@
           "Mid"
         ],
         "simple": "+10% stronger heals/shields. Buff/heal/shield allies to charge Soul stacks. Active: ghost form \u2014 move speed, walk through walls/players, and damage reduction from your stacks. OB47: max stacks 70\u219235 but DR per stack 1%\u21922% (same 70% DR cap, fewer stacks to full).",
-        "how": "Same trigger as Lotus Sickle. Build stacks while healing, then press the active when you\u2019re dove or need to escape. Long cooldown \u2014 treat it like a save button, not spam. Hits full DR sooner after the Night Update curve change.",
+        "how": "Same trigger as Lotus Sickle. Build stacks while healing, then press the active when you\u2019re dove or need to escape. Long cooldown \u2014 treat it like a save button, not spam. Hits full DR sooner after the stack-curve change.",
         "when": "Enchanter supports who stay in fights and get focused.",
         "when_not": "You never heal/buff allies; you already have 3 better actives.",
         "buy_as": "Support 2nd\u20133rd with Sickle. Pop when dove or escaping. OB47 stack curve remade.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "Vital Amplifier": {
@@ -2313,7 +2290,7 @@
         "when": "Self-heal kits that also basic-attack (Wild Artemis, some bruisers).",
         "when_not": "No self-heal in kit; pure ability mage who never autos.",
         "buy_as": "After a STR/INT core so adaptive lands correctly. Remade OB43.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "vital amplifier": {
@@ -2333,7 +2310,7 @@
         "when": "Self-heal kits that also basic-attack (Wild Artemis, some bruisers).",
         "when_not": "No self-heal in kit; pure ability mage who never autos.",
         "buy_as": "After a STR/INT core so adaptive lands correctly. Remade OB43.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "Rod Of Asclepius": {
@@ -2350,7 +2327,7 @@
         "when": "True healers (Aphrodite, Yemoja, Guan Yu).",
         "when_not": "No heal abilities \u2014 dead item.",
         "buy_as": "Support heal core 3rd\u20135th. Remade OB43.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "rod of asclepius": {
@@ -2367,7 +2344,7 @@
         "when": "True healers (Aphrodite, Yemoja, Guan Yu).",
         "when_not": "No heal abilities \u2014 dead item.",
         "buy_as": "Support heal core 3rd\u20135th. Remade OB43.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "Lifebinder": {
@@ -2386,7 +2363,7 @@
         "when": "Healers who group fight and can mark the dive target.",
         "when_not": "No heal identity; active slots full.",
         "buy_as": "Healer flex active. Remade OB43; OB47 heal-scaling bugfix.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "lifebinder": {
@@ -2405,7 +2382,7 @@
         "when": "Healers who group fight and can mark the dive target.",
         "when_not": "No heal identity; active slots full.",
         "buy_as": "Healer flex active. Remade OB43; OB47 heal-scaling bugfix.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "Chandra's Grace": {
@@ -2422,7 +2399,7 @@
         "when": "Support heal/amp paths after Thebes / Sickle / Asclepius.",
         "when_not": "You\u2019re full damage with no heals; non-healer Solo looking for free aura.",
         "buy_as": "Support heal flex after core enchanter items. Remade OB43; hotfix 9/9.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "chandra's grace": {
@@ -2439,7 +2416,7 @@
         "when": "Support heal/amp paths after Thebes / Sickle / Asclepius.",
         "when_not": "You\u2019re full damage with no heals; non-healer Solo looking for free aura.",
         "buy_as": "Support heal flex after core enchanter items. Remade OB43; hotfix 9/9.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "Barbed Carver": {
@@ -2458,7 +2435,7 @@
         "when": "Physical ability junglers/bruisers who also basic-attack in the combo.",
         "when_not": "Pure mage INT kits; you never land abilities.",
         "buy_as": "Jungle 1st\u20133rd on ability-physical kits. Live shop name \u2014 not Serrated Edge.",
-        "featured": true,
+        "featured": false,
         "patch": "OB15+"
       },
       "barbed carver": {
@@ -2477,7 +2454,7 @@
         "when": "Physical ability junglers/bruisers who also basic-attack in the combo.",
         "when_not": "Pure mage INT kits; you never land abilities.",
         "buy_as": "Jungle 1st\u20133rd on ability-physical kits. Live shop name \u2014 not Serrated Edge.",
-        "featured": true,
+        "featured": false,
         "patch": "OB15+"
       },
       "Umbral Link": {
@@ -2517,40 +2494,6 @@
         "when": "Physical LS bruisers (Fenrir, Kali, Chaac paths) who group fight.",
         "when_not": "No LS; always under 50% HP; you never stand near allies.",
         "buy_as": "After or with Bloodforge/DG-style LS cores.",
-        "featured": false,
-        "patch": ""
-      },
-      "Contagion": {
-        "name": "Contagion",
-        "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Support",
-          "Solo"
-        ],
-        "simple": "Enemies who hit you or lifesteal off you get stacks. You AA or hard CC them to explode stacks for % of YOUR max HP damage.",
-        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate with AA or hard CC.",
-        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
-        "when_not": "You need antiheal (buy Stygian/Brawler\u2019s/Divine or Sundering 40%); you\u2019re mid glass.",
-        "buy_as": "Tank flex; never your only anti-heal into Aphro.",
-        "featured": false,
-        "patch": ""
-      },
-      "contagion": {
-        "name": "Contagion",
-        "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Support",
-          "Solo"
-        ],
-        "simple": "Enemies who hit you or lifesteal off you get stacks. You AA or hard CC them to explode stacks for % of YOUR max HP damage.",
-        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate with AA or hard CC.",
-        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
-        "when_not": "You need antiheal (buy Stygian/Brawler\u2019s/Divine or Sundering 40%); you\u2019re mid glass.",
-        "buy_as": "Tank flex; never your only anti-heal into Aphro.",
         "featured": false,
         "patch": ""
       },
@@ -2628,42 +2571,6 @@
         "featured": false,
         "patch": ""
       },
-      "Soul Reaver": {
-        "name": "Soul Reaver",
-        "tags": [
-          "shred",
-          "concept"
-        ],
-        "roles": [
-          "Mid",
-          "Solo"
-        ],
-        "simple": "Ability hits deal extra damage based on the target\u2019s health (base + item HP).",
-        "how": "Tank shred for mages. Still goes through prots \u2014 buy pen too.",
-        "when": "Fat tanks, Thebes stacks, Yogi\u2019s bricks.",
-        "when_not": "All glass enemies and you need pure burst/CDR sooner.",
-        "buy_as": "Mid/offline mage with Obsidian/Deso.",
-        "featured": false,
-        "patch": ""
-      },
-      "soul reaver": {
-        "name": "Soul Reaver",
-        "tags": [
-          "shred",
-          "concept"
-        ],
-        "roles": [
-          "Mid",
-          "Solo"
-        ],
-        "simple": "Ability hits deal extra damage based on the target\u2019s health (base + item HP).",
-        "how": "Tank shred for mages. Still goes through prots \u2014 buy pen too.",
-        "when": "Fat tanks, Thebes stacks, Yogi\u2019s bricks.",
-        "when_not": "All glass enemies and you need pure burst/CDR sooner.",
-        "buy_as": "Mid/offline mage with Obsidian/Deso.",
-        "featured": false,
-        "patch": ""
-      },
       "Ethereal Staff": {
         "name": "Ethereal Staff",
         "tags": [
@@ -2716,7 +2623,7 @@
         "when": "You have reliable hard CC (Ymir, Atlas, Hades, etc.).",
         "when_not": "Soft CC only / no CC in kit.",
         "buy_as": "CC gods \u2014 synergy item, not random bulk. Stronger after OB44.",
-        "featured": true,
+        "featured": false,
         "patch": "OB44"
       },
       "stone of binding": {
@@ -2735,7 +2642,7 @@
         "when": "You have reliable hard CC (Ymir, Atlas, Hades, etc.).",
         "when_not": "Soft CC only / no CC in kit.",
         "buy_as": "CC gods \u2014 synergy item, not random bulk. Stronger after OB44.",
-        "featured": true,
+        "featured": false,
         "patch": "OB44"
       },
       "Gem of Isolation": {
@@ -2754,7 +2661,7 @@
         "when": "Mage supports/bruisers who poke and hate getting locked down.",
         "when_not": "You never land abilities; you already have Tenacity elsewhere and need shred.",
         "buy_as": "Support/Solo flex for poke + anti-CC. OB44 Tenacity package.",
-        "featured": true,
+        "featured": false,
         "patch": "OB44"
       },
       "gem of isolation": {
@@ -2773,7 +2680,7 @@
         "when": "Mage supports/bruisers who poke and hate getting locked down.",
         "when_not": "You never land abilities; you already have Tenacity elsewhere and need shred.",
         "buy_as": "Support/Solo flex for poke + anti-CC. OB44 Tenacity package.",
-        "featured": true,
+        "featured": false,
         "patch": "OB44"
       },
       "Void Stone": {
@@ -2936,7 +2843,7 @@
         "when": "Healer supports who specifically want the bank dump and have an active slot free.",
         "when_not": "No heal abilities; you already have Soul Locket; prefer button-light paths.",
         "buy_as": "Healer flex after Sickle/Asclepius \u2014 not default dual-active. OB45 buffed stats.",
-        "featured": true,
+        "featured": false,
         "patch": "OB45"
       },
       "heartwood charm": {
@@ -2955,7 +2862,7 @@
         "when": "Healer supports who specifically want the bank dump and have an active slot free.",
         "when_not": "No heal abilities; you already have Soul Locket; prefer button-light paths.",
         "buy_as": "Healer flex after Sickle/Asclepius \u2014 not default dual-active. OB45 buffed stats.",
-        "featured": true,
+        "featured": false,
         "patch": "OB45"
       },
       "Daybreak Gavel": {
@@ -2974,7 +2881,7 @@
         "when": "Self-heal kits (Wild Artemis traps, some bruisers) that also cast non-heals.",
         "when_not": "No self-heal; pure ally-heal support with no dump spell.",
         "buy_as": "Pair with Vital Amplifier on self-heal AA paths. Remade OB43.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "daybreak gavel": {
@@ -2993,7 +2900,7 @@
         "when": "Self-heal kits (Wild Artemis traps, some bruisers) that also cast non-heals.",
         "when_not": "No self-heal; pure ally-heal support with no dump spell.",
         "buy_as": "Pair with Vital Amplifier on self-heal AA paths. Remade OB43.",
-        "featured": true,
+        "featured": false,
         "patch": "OB43"
       },
       "Eros' Bow": {
@@ -3011,7 +2918,7 @@
         "when": "Enchanter supports who can AA safely next to the carry; niche Jorm pocket after OB47.",
         "when_not": "You hate actives / never basic-attack; prefer Sickle+Locket only.",
         "buy_as": "Optional 4th after Sickle/Locket \u2014 skip if too many actives. Remade OB43; OB47 Jorm proc note.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "eros' bow": {
@@ -3029,7 +2936,7 @@
         "when": "Enchanter supports who can AA safely next to the carry; niche Jorm pocket after OB47.",
         "when_not": "You hate actives / never basic-attack; prefer Sickle+Locket only.",
         "buy_as": "Optional 4th after Sickle/Locket \u2014 skip if too many actives. Remade OB43; OB47 Jorm proc note.",
-        "featured": true,
+        "featured": false,
         "patch": "OB47"
       },
       "Gluttonous Grimoire": {
@@ -3631,47 +3538,37 @@
       "path_count": 24,
       "staples": [
         {
+          "name": "Odysseus' Bow",
+          "paths": 18,
+          "pct": 75.0
+        },
+        {
           "name": "Tyrfing",
           "paths": 18,
           "pct": 75.0
         },
         {
-          "name": "Odysseus' Bow",
-          "paths": 17,
-          "pct": 70.8
+          "name": "Qin's Blade",
+          "paths": 16,
+          "pct": 66.7
         },
         {
-          "name": "Deathbringer",
+          "name": "Devourer's Gauntlet",
           "paths": 14,
           "pct": 58.3
         },
         {
-          "name": "Devourer's Gauntlet",
+          "name": "Eye of the Storm",
+          "paths": 12,
+          "pct": 50.0
+        },
+        {
+          "name": "Deathbringer",
           "paths": 11,
           "pct": 45.8
         },
         {
-          "name": "Eye of the Storm",
-          "paths": 10,
-          "pct": 41.7
-        },
-        {
-          "name": "Qin's Blade",
-          "paths": 10,
-          "pct": 41.7
-        },
-        {
-          "name": "The Executioner",
-          "paths": 10,
-          "pct": 41.7
-        },
-        {
-          "name": "Soul Reaver",
-          "paths": 5,
-          "pct": 20.8
-        },
-        {
-          "name": "The Cosmic Horror",
+          "name": "Spear of Desolation",
           "paths": 5,
           "pct": 20.8
         },
@@ -3681,7 +3578,7 @@
           "pct": 20.8
         },
         {
-          "name": "Spear of Desolation",
+          "name": "The Cosmic Horror",
           "paths": 5,
           "pct": 20.8
         },
@@ -3691,17 +3588,27 @@
           "pct": 16.7
         },
         {
-          "name": "Tekko-Kagi",
+          "name": "Soul Reaver",
           "paths": 4,
           "pct": 16.7
         },
         {
-          "name": "Spear Of The Magus",
+          "name": "Bloodforge",
           "paths": 3,
           "pct": 12.5
         },
         {
-          "name": "Riptalon",
+          "name": "Tekko-Kagi",
+          "paths": 3,
+          "pct": 12.5
+        },
+        {
+          "name": "Pendulum Blade",
+          "paths": 3,
+          "pct": 12.5
+        },
+        {
+          "name": "Transcendence",
           "paths": 3,
           "pct": 12.5
         }
@@ -3727,31 +3634,21 @@
         },
         {
           "name": "Chronos' Pendant",
-          "paths": 20,
-          "pct": 74.1
+          "paths": 19,
+          "pct": 70.4
         },
         {
-          "name": "Soul Reaver",
+          "name": "Gem of Isolation",
           "paths": 9,
           "pct": 33.3
         },
         {
-          "name": "Gem of Isolation",
-          "paths": 8,
-          "pct": 29.6
-        },
-        {
           "name": "Totem of Death",
-          "paths": 8,
-          "pct": 29.6
+          "paths": 7,
+          "pct": 25.9
         },
         {
-          "name": "Spear Of The Magus",
-          "paths": 5,
-          "pct": 18.5
-        },
-        {
-          "name": "Gluttonous Grimoire",
+          "name": "Soul Reaver",
           "paths": 5,
           "pct": 18.5
         },
@@ -3761,7 +3658,12 @@
           "pct": 18.5
         },
         {
-          "name": "Doom Orb",
+          "name": "Gluttonous Grimoire",
+          "paths": 4,
+          "pct": 14.8
+        },
+        {
+          "name": "Spear Of The Magus",
           "paths": 4,
           "pct": 14.8
         },
@@ -3771,17 +3673,22 @@
           "pct": 14.8
         },
         {
+          "name": "Breastplate of Valor",
+          "paths": 2,
+          "pct": 7.4
+        },
+        {
+          "name": "Doom Orb",
+          "paths": 2,
+          "pct": 7.4
+        },
+        {
           "name": "Polynomicon",
           "paths": 2,
           "pct": 7.4
         },
         {
-          "name": "Dreamer's Idol",
-          "paths": 2,
-          "pct": 7.4
-        },
-        {
-          "name": "Breastplate of Valor",
+          "name": "Staff of Myrddin",
           "paths": 2,
           "pct": 7.4
         }
@@ -3802,66 +3709,66 @@
         },
         {
           "name": "The Crusher",
-          "paths": 21,
-          "pct": 91.3
+          "paths": 19,
+          "pct": 82.6
         },
         {
           "name": "Heartseeker",
-          "paths": 15,
-          "pct": 65.2
+          "paths": 16,
+          "pct": 69.6
         },
         {
           "name": "The Reaper",
+          "paths": 11,
+          "pct": 47.8
+        },
+        {
+          "name": "Pendulum Blade",
           "paths": 9,
           "pct": 39.1
         },
         {
           "name": "Arondight",
-          "paths": 9,
-          "pct": 39.1
+          "paths": 8,
+          "pct": 34.8
         },
         {
           "name": "Tekko-Kagi",
-          "paths": 9,
-          "pct": 39.1
-        },
-        {
-          "name": "Pendulum Blade",
           "paths": 7,
           "pct": 30.4
         },
         {
-          "name": "Bloodforge",
+          "name": "Avatar's Parashu",
           "paths": 5,
           "pct": 21.7
         },
         {
-          "name": "Avatar's Parashu",
-          "paths": 4,
-          "pct": 17.4
-        },
-        {
-          "name": "Damaru",
+          "name": "Qin's Blade",
           "paths": 3,
           "pct": 13.0
         },
         {
-          "name": "Spear Of The Magus",
+          "name": "Bloodforge",
+          "paths": 3,
+          "pct": 13.0
+        },
+        {
+          "name": "Damaru",
           "paths": 1,
           "pct": 4.3
         },
         {
-          "name": "Soul Gem",
+          "name": "Mystical Mail",
           "paths": 1,
           "pct": 4.3
         },
         {
-          "name": "The Cosmic Horror",
+          "name": "Contagion",
           "paths": 1,
           "pct": 4.3
         },
         {
-          "name": "Book of Thoth",
+          "name": "Hide of the Nemean Lion",
           "paths": 1,
           "pct": 4.3
         }
@@ -3876,7 +3783,7 @@
           "pct": 61.9
         },
         {
-          "name": "Gauntlet of Thebes",
+          "name": "Genji's Guard",
           "paths": 10,
           "pct": 47.6
         },
@@ -3886,9 +3793,9 @@
           "pct": 47.6
         },
         {
-          "name": "Genji's Guard",
-          "paths": 10,
-          "pct": 47.6
+          "name": "Gauntlet of Thebes",
+          "paths": 9,
+          "pct": 42.9
         },
         {
           "name": "Contagion",
@@ -3907,13 +3814,8 @@
         },
         {
           "name": "Breastplate of Valor",
-          "paths": 5,
-          "pct": 23.8
-        },
-        {
-          "name": "Shield of the Phoenix",
-          "paths": 5,
-          "pct": 23.8
+          "paths": 6,
+          "pct": 28.6
         },
         {
           "name": "Gladiator's Shield",
@@ -3926,7 +3828,22 @@
           "pct": 19.0
         },
         {
-          "name": "Mystical Mail",
+          "name": "Wyrmskin Hide",
+          "paths": 4,
+          "pct": 19.0
+        },
+        {
+          "name": "Shield of the Phoenix",
+          "paths": 4,
+          "pct": 19.0
+        },
+        {
+          "name": "Kinetic Cuirass",
+          "paths": 4,
+          "pct": 19.0
+        },
+        {
+          "name": "Midgardian Mail",
           "paths": 4,
           "pct": 19.0
         },
@@ -3934,16 +3851,6 @@
           "name": "Ethereal Staff",
           "paths": 4,
           "pct": 19.0
-        },
-        {
-          "name": "Wyrmskin Hide",
-          "paths": 3,
-          "pct": 14.3
-        },
-        {
-          "name": "Kinetic Cuirass",
-          "paths": 3,
-          "pct": 14.3
         }
       ]
     },
@@ -3961,32 +3868,27 @@
           "pct": 60.0
         },
         {
+          "name": "Prophetic Cloak",
+          "paths": 12,
+          "pct": 48.0
+        },
+        {
+          "name": "Contagion",
+          "paths": 12,
+          "pct": 48.0
+        },
+        {
           "name": "Stone of Binding",
           "paths": 11,
           "pct": 44.0
         },
         {
-          "name": "Contagion",
-          "paths": 11,
-          "pct": 44.0
-        },
-        {
-          "name": "Prophetic Cloak",
-          "paths": 10,
-          "pct": 40.0
+          "name": "Ethereal Staff",
+          "paths": 8,
+          "pct": 32.0
         },
         {
           "name": "Gladiator's Shield",
-          "paths": 8,
-          "pct": 32.0
-        },
-        {
-          "name": "Leviathan's Hide",
-          "paths": 8,
-          "pct": 32.0
-        },
-        {
-          "name": "Ethereal Staff",
           "paths": 7,
           "pct": 28.0
         },
@@ -3996,22 +3898,12 @@
           "pct": 20.0
         },
         {
+          "name": "Leviathan's Hide",
+          "paths": 5,
+          "pct": 20.0
+        },
+        {
           "name": "Midgardian Mail",
-          "paths": 4,
-          "pct": 16.0
-        },
-        {
-          "name": "Lotus Sickle",
-          "paths": 4,
-          "pct": 16.0
-        },
-        {
-          "name": "Rod Of Asclepius",
-          "paths": 4,
-          "pct": 16.0
-        },
-        {
-          "name": "Genji's Guard",
           "paths": 4,
           "pct": 16.0
         },
@@ -4021,7 +3913,22 @@
           "pct": 16.0
         },
         {
-          "name": "Doublet of Binding",
+          "name": "Rod Of Asclepius",
+          "paths": 4,
+          "pct": 16.0
+        },
+        {
+          "name": "Lotus Sickle",
+          "paths": 4,
+          "pct": 16.0
+        },
+        {
+          "name": "Genji's Guard",
+          "paths": 4,
+          "pct": 16.0
+        },
+        {
+          "name": "Breastplate of Valor",
           "paths": 4,
           "pct": 16.0
         }
@@ -4042,38 +3949,48 @@
           "pct": 4.2,
           "missing_sample": [
             "Cupid",
-            "Princess Bari",
-            "Hachiman",
-            "Hou Yi",
             "Sol",
-            "Chronos",
+            "Hachiman",
             "Anhur",
-            "Danzaburou",
-            "Ishtar",
-            "Ullr",
             "Xbalanque",
-            "Medusa"
+            "Ishtar",
+            "Jing Wei",
+            "Danzaburou",
+            "Cernunnos",
+            "Apollo",
+            "Medusa",
+            "Ullr"
           ]
         },
         "tanks_hp": {
           "label": "vs high HP / tanks",
-          "covered": 15,
+          "covered": 9,
           "total": 24,
-          "pct": 62.5,
+          "pct": 37.5,
           "missing_sample": [
+            "Cupid",
             "Hachiman",
-            "Danzaburou",
-            "Ishtar",
+            "Anhur",
             "Xbalanque",
-            "Medusa",
-            "Neith",
-            "Rama",
+            "Ishtar",
+            "Jing Wei",
+            "Danzaburou",
             "Apollo",
-            "Artemis"
+            "Medusa",
+            "Ullr",
+            "Neith",
+            "Hou Yi"
           ]
         }
       },
       "multi_gap_sample": [
+        {
+          "god": "Cupid",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
         {
           "god": "Hachiman",
           "missing": [
@@ -4082,14 +3999,7 @@
           ]
         },
         {
-          "god": "Danzaburou",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Ishtar",
+          "god": "Anhur",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4103,21 +4013,21 @@
           ]
         },
         {
-          "god": "Medusa",
+          "god": "Ishtar",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Neith",
+          "god": "Jing Wei",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Rama",
+          "god": "Danzaburou",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4131,7 +4041,49 @@
           ]
         },
         {
+          "god": "Medusa",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Ullr",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Neith",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Hou Yi",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Rama",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
           "god": "Artemis",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Tsukuyomi",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4152,49 +4104,42 @@
           "total": 27,
           "pct": 18.5,
           "missing_sample": [
-            "Princess Bari",
-            "Baron Samedi",
-            "Scylla",
+            "Sol",
             "Hel",
             "Ah Puch",
-            "Sol",
-            "Chronos",
-            "Vulcan",
             "Eset",
-            "Discordia",
+            "Scylla",
             "Poseidon",
-            "Neith"
+            "Baron Samedi",
+            "Princess Bari",
+            "Discordia",
+            "The Morrigan",
+            "Kukulkan",
+            "Vulcan"
           ]
         },
         "tanks_hp": {
           "label": "vs high HP / tanks",
-          "covered": 9,
+          "covered": 7,
           "total": 27,
-          "pct": 33.3,
+          "pct": 25.9,
           "missing_sample": [
-            "Baron Samedi",
             "Hel",
             "Ah Puch",
-            "Kukulkan",
-            "Merlin",
-            "Sol",
             "Eset",
-            "The Morrigan",
             "Poseidon",
+            "Baron Samedi",
+            "Kukulkan",
+            "Vulcan",
+            "Merlin",
             "Neith",
-            "Janus",
-            "Morgan Le Fay"
+            "Nu Wa",
+            "Chronos",
+            "Ix Chel"
           ]
         }
       },
       "multi_gap_sample": [
-        {
-          "god": "Baron Samedi",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
         {
           "god": "Hel",
           "missing": [
@@ -4204,13 +4149,6 @@
         },
         {
           "god": "Ah Puch",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Sol",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4231,6 +4169,27 @@
           ]
         },
         {
+          "god": "Baron Samedi",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Kukulkan",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Vulcan",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
           "god": "Neith",
           "missing": [
             "heal",
@@ -4238,7 +4197,21 @@
           ]
         },
         {
-          "god": "Janus",
+          "god": "Nu Wa",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Chronos",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Ix Chel",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4259,20 +4232,6 @@
           ]
         },
         {
-          "god": "Ix Chel",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Zeus",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
           "god": "Hecate",
           "missing": [
             "heal",
@@ -4280,7 +4239,7 @@
           ]
         },
         {
-          "god": "Agni",
+          "god": "Janus",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4302,16 +4261,16 @@
           "pct": 0.0,
           "missing_sample": [
             "Ne Zha",
-            "Tsukuyomi",
-            "Awilix",
-            "Mordred",
-            "Ratatoskr",
-            "Fenrir",
             "Odin",
-            "Loki",
-            "Achilles",
+            "Ratatoskr",
+            "Awilix",
+            "Fenrir",
+            "Mordred",
+            "Thanatos",
+            "Cernunnos",
+            "Tsukuyomi",
+            "Nemesis",
             "Mercury",
-            "Gilgamesh",
             "Aladdin"
           ]
         },
@@ -4322,58 +4281,23 @@
           "pct": 4.3,
           "missing_sample": [
             "Ne Zha",
-            "Tsukuyomi",
-            "Awilix",
-            "Mordred",
-            "Ratatoskr",
-            "Fenrir",
             "Odin",
-            "Loki",
-            "Achilles",
+            "Ratatoskr",
+            "Awilix",
+            "Fenrir",
+            "Mordred",
+            "Thanatos",
+            "Cernunnos",
+            "Tsukuyomi",
             "Mercury",
-            "Gilgamesh",
-            "Aladdin"
+            "Aladdin",
+            "Gilgamesh"
           ]
         }
       },
       "multi_gap_sample": [
         {
           "god": "Ne Zha",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Tsukuyomi",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Awilix",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Mordred",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Ratatoskr",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Fenrir",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4387,35 +4311,35 @@
           ]
         },
         {
-          "god": "Loki",
+          "god": "Ratatoskr",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Achilles",
+          "god": "Awilix",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Mercury",
+          "god": "Fenrir",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Gilgamesh",
+          "god": "Mordred",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Aladdin",
+          "god": "Thanatos",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4429,6 +4353,41 @@
           ]
         },
         {
+          "god": "Tsukuyomi",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Mercury",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Aladdin",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Gilgamesh",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Pele",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
           "god": "Hun Batz",
           "missing": [
             "heal",
@@ -4436,7 +4395,7 @@
           ]
         },
         {
-          "god": "Thanatos",
+          "god": "Ravana",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4455,81 +4414,79 @@
       "answers": {
         "heal": {
           "label": "vs heals / sustain",
-          "covered": 3,
+          "covered": 2,
           "total": 21,
-          "pct": 14.3,
+          "pct": 9.5,
           "missing_sample": [
             "Sun Wukong",
             "Chaac",
-            "Cu Chulainn",
             "Amaterasu",
             "Odin",
-            "Hua Mulan",
-            "Jormungandr",
-            "Hercules",
-            "Achilles",
-            "Gilgamesh",
+            "Cu Chulainn",
             "Bellona",
-            "Cabrakan"
+            "Hua Mulan",
+            "Osiris",
+            "Hercules",
+            "Jormungandr",
+            "Gilgamesh",
+            "Horus"
           ]
         },
         "physical": {
           "label": "vs physical damage",
-          "covered": 9,
+          "covered": 10,
           "total": 21,
-          "pct": 42.9,
+          "pct": 47.6,
           "missing_sample": [
             "Sun Wukong",
             "Chaac",
-            "Osiris",
             "Mordred",
             "Hua Mulan",
-            "Jormungandr",
-            "Hercules",
-            "Achilles",
             "Guan Yu",
-            "Cabrakan",
+            "Hercules",
+            "Jormungandr",
+            "Gilgamesh",
+            "Horus",
             "Nike",
             "Cerberus"
           ]
         },
         "magic": {
           "label": "vs magic damage",
-          "covered": 10,
+          "covered": 11,
           "total": 21,
-          "pct": 47.6,
+          "pct": 52.4,
           "missing_sample": [
             "Sun Wukong",
-            "Amaterasu",
-            "Mordred",
             "Odin",
+            "Bellona",
+            "Mordred",
             "Jormungandr",
             "Gilgamesh",
-            "Bellona",
-            "Cabrakan",
+            "Horus",
             "Artio",
             "Nike",
-            "Horus"
+            "Cabrakan"
           ]
         },
         "cc_dive": {
           "label": "vs CC / dive",
-          "covered": 1,
+          "covered": 0,
           "total": 21,
-          "pct": 4.8,
+          "pct": 0.0,
           "missing_sample": [
             "Sun Wukong",
             "Chaac",
-            "Cu Chulainn",
-            "Osiris",
             "Amaterasu",
-            "Mordred",
             "Odin",
-            "Jormungandr",
+            "Cu Chulainn",
+            "Bellona",
+            "Mordred",
+            "Hua Mulan",
+            "Guan Yu",
+            "Osiris",
             "Hercules",
-            "Achilles",
-            "Gilgamesh",
-            "Bellona"
+            "Jormungandr"
           ]
         }
       },
@@ -4552,6 +4509,21 @@
           ]
         },
         {
+          "god": "Amaterasu",
+          "missing": [
+            "heal",
+            "cc_dive"
+          ]
+        },
+        {
+          "god": "Odin",
+          "missing": [
+            "heal",
+            "magic",
+            "cc_dive"
+          ]
+        },
+        {
           "god": "Cu Chulainn",
           "missing": [
             "heal",
@@ -4559,14 +4531,7 @@
           ]
         },
         {
-          "god": "Osiris",
-          "missing": [
-            "physical",
-            "cc_dive"
-          ]
-        },
-        {
-          "god": "Amaterasu",
+          "god": "Bellona",
           "missing": [
             "heal",
             "magic",
@@ -4582,26 +4547,24 @@
           ]
         },
         {
-          "god": "Odin",
+          "god": "Hua Mulan",
           "missing": [
             "heal",
-            "magic",
+            "physical",
             "cc_dive"
           ]
         },
         {
-          "god": "Hua Mulan",
+          "god": "Guan Yu",
           "missing": [
-            "heal",
-            "physical"
+            "physical",
+            "cc_dive"
           ]
         },
         {
-          "god": "Jormungandr",
+          "god": "Osiris",
           "missing": [
             "heal",
-            "physical",
-            "magic",
             "cc_dive"
           ]
         },
@@ -4614,10 +4577,11 @@
           ]
         },
         {
-          "god": "Achilles",
+          "god": "Jormungandr",
           "missing": [
             "heal",
             "physical",
+            "magic",
             "cc_dive"
           ]
         },
@@ -4625,30 +4589,24 @@
           "god": "Gilgamesh",
           "missing": [
             "heal",
+            "physical",
             "magic",
             "cc_dive"
           ]
         },
         {
-          "god": "Bellona",
+          "god": "Horus",
           "missing": [
             "heal",
+            "physical",
             "magic",
             "cc_dive"
           ]
         },
         {
-          "god": "Guan Yu",
-          "missing": [
-            "physical",
-            "cc_dive"
-          ]
-        },
-        {
-          "god": "Cabrakan",
+          "god": "Artio",
           "missing": [
             "heal",
-            "physical",
             "magic",
             "cc_dive"
           ]
@@ -4670,18 +4628,18 @@
           "total": 25,
           "pct": 8.0,
           "missing_sample": [
-            "Baron Samedi",
+            "Nox",
             "Hel",
             "Ganesha",
             "Kumbhakarna",
-            "Jormungandr",
-            "Athena",
+            "Baron Samedi",
+            "Bacchus",
             "Ares",
             "Charon",
-            "Bacchus",
             "Guan Yu",
-            "Khepri",
-            "Sobek"
+            "Athena",
+            "Jormungandr",
+            "Khepri"
           ]
         },
         "attack_speed": {
@@ -4691,37 +4649,37 @@
           "pct": 32.0,
           "missing_sample": [
             "Hel",
-            "Kumbhakarna",
+            "Ganesha",
             "Ymir",
-            "Jormungandr",
-            "Athena",
+            "Kumbhakarna",
             "Charon",
-            "Yemoja",
+            "Athena",
+            "Jormungandr",
+            "Khepri",
             "Sobek",
-            "Atlas",
-            "Cabrakan",
-            "Artio",
-            "Ix Chel"
+            "Ix Chel",
+            "Horus",
+            "Sylvanus"
           ]
         },
         "magic": {
           "label": "vs magic damage",
-          "covered": 6,
+          "covered": 5,
           "total": 25,
-          "pct": 24.0,
+          "pct": 20.0,
           "missing_sample": [
-            "Baron Samedi",
+            "Nox",
             "Hel",
-            "Jormungandr",
-            "Athena",
-            "Ares",
-            "Charon",
+            "Baron Samedi",
             "Bacchus",
+            "Ares",
             "Guan Yu",
-            "Yemoja",
+            "Athena",
+            "Jormungandr",
             "Khepri",
             "Sobek",
-            "Cabrakan"
+            "Horus",
+            "Artio"
           ]
         },
         "heal": {
@@ -4730,24 +4688,24 @@
           "total": 25,
           "pct": 20.0,
           "missing_sample": [
-            "Baron Samedi",
+            "Nox",
             "Hel",
             "Ganesha",
-            "Kumbhakarna",
             "Ymir",
-            "Jormungandr",
-            "Athena",
+            "Kumbhakarna",
+            "Baron Samedi",
             "Charon",
-            "Yemoja",
+            "Athena",
+            "Jormungandr",
             "Khepri",
             "Sobek",
-            "Atlas"
+            "Ix Chel"
           ]
         }
       },
       "multi_gap_sample": [
         {
-          "god": "Baron Samedi",
+          "god": "Nox",
           "missing": [
             "crit",
             "magic",
@@ -4767,13 +4725,6 @@
           "god": "Ganesha",
           "missing": [
             "crit",
-            "heal"
-          ]
-        },
-        {
-          "god": "Kumbhakarna",
-          "missing": [
-            "crit",
             "attack_speed",
             "heal"
           ]
@@ -4786,21 +4737,26 @@
           ]
         },
         {
-          "god": "Jormungandr",
+          "god": "Kumbhakarna",
           "missing": [
             "crit",
             "attack_speed",
+            "heal"
+          ]
+        },
+        {
+          "god": "Baron Samedi",
+          "missing": [
+            "crit",
             "magic",
             "heal"
           ]
         },
         {
-          "god": "Athena",
+          "god": "Bacchus",
           "missing": [
             "crit",
-            "attack_speed",
-            "magic",
-            "heal"
+            "magic"
           ]
         },
         {
@@ -4815,15 +4771,7 @@
           "missing": [
             "crit",
             "attack_speed",
-            "magic",
             "heal"
-          ]
-        },
-        {
-          "god": "Bacchus",
-          "missing": [
-            "crit",
-            "magic"
           ]
         },
         {
@@ -4834,8 +4782,18 @@
           ]
         },
         {
-          "god": "Yemoja",
+          "god": "Athena",
           "missing": [
+            "crit",
+            "attack_speed",
+            "magic",
+            "heal"
+          ]
+        },
+        {
+          "god": "Jormungandr",
+          "missing": [
+            "crit",
             "attack_speed",
             "magic",
             "heal"
@@ -4845,6 +4803,7 @@
           "god": "Khepri",
           "missing": [
             "crit",
+            "attack_speed",
             "magic",
             "heal"
           ]
@@ -4859,7 +4818,7 @@
           ]
         },
         {
-          "god": "Atlas",
+          "god": "Ix Chel",
           "missing": [
             "crit",
             "attack_speed",
@@ -4895,7 +4854,7 @@
           "complete": true
         },
         {
-          "god": "Anubis",
+          "god": "Agni",
           "score": 2,
           "max": 4,
           "parts": {
@@ -4911,20 +4870,8 @@
           "score": 2,
           "max": 4,
           "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Chronos",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
+            "anti_heal": true,
+            "pct_hp": false,
             "pen": true,
             "shred": false
           },
@@ -4943,36 +4890,12 @@
           "complete": false
         },
         {
-          "god": "Kukulkan",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": true,
-            "pct_hp": false,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
           "god": "Merlin",
           "score": 2,
           "max": 4,
           "parts": {
             "anti_heal": true,
             "pct_hp": false,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Nu Wa",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
             "pen": true,
             "shred": false
           },
@@ -5001,11 +4924,47 @@
             "shred": false
           },
           "complete": false
+        },
+        {
+          "god": "Scylla",
+          "score": 2,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": true,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Sol",
+          "score": 2,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": true,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
+          "god": "The Morrigan",
+          "score": 2,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": true,
+            "shred": false
+          },
+          "complete": false
         }
       ],
       "weak": [
         {
-          "god": "Agni",
+          "god": "Anubis",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5018,6 +4977,18 @@
         },
         {
           "god": "Baron Samedi",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": true,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
+          "god": "Chronos",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5089,31 +5060,19 @@
           "complete": false
         },
         {
+          "god": "Kukulkan",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": true,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
           "god": "Morgan Le Fay",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": false,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Poseidon",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": false,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Ra",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5186,6 +5145,18 @@
           "complete": false
         },
         {
+          "god": "Chaac",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
           "god": "Guan Yu",
           "score": 1,
           "max": 4,
@@ -5242,18 +5213,6 @@
             "pct_hp": false,
             "pen": false,
             "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Odin",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": false,
-            "pen": false,
-            "shred": true
           },
           "complete": false
         }
@@ -5284,6 +5243,18 @@
           "complete": false
         },
         {
+          "god": "Chaac",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
           "god": "Guan Yu",
           "score": 1,
           "max": 4,
@@ -5344,23 +5315,11 @@
           "complete": false
         },
         {
-          "god": "Odin",
-          "score": 1,
+          "god": "Achilles",
+          "score": 0,
           "max": 4,
           "parts": {
             "anti_heal": false,
-            "pct_hp": false,
-            "pen": false,
-            "shred": true
-          },
-          "complete": false
-        },
-        {
-          "god": "Osiris",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": true,
             "pct_hp": false,
             "pen": false,
             "shred": false
@@ -5368,7 +5327,7 @@
           "complete": false
         },
         {
-          "god": "Achilles",
+          "god": "Amaterasu",
           "score": 0,
           "max": 4,
           "parts": {
@@ -5744,12 +5703,12 @@
           "complete": false
         },
         {
-          "god": "Athena",
+          "god": "Artio",
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
+            "anti_heal": true,
+            "pct_hp": false,
             "pen": false,
             "shred": false
           },
@@ -5794,12 +5753,12 @@
           "complete": false
         },
         {
-          "god": "Athena",
+          "god": "Artio",
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
+            "anti_heal": true,
+            "pct_hp": false,
             "pen": false,
             "shred": false
           },
@@ -5818,6 +5777,18 @@
           "complete": false
         },
         {
+          "god": "Cabrakan",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": false,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
           "god": "Charon",
           "score": 1,
           "max": 4,
@@ -5830,19 +5801,19 @@
           "complete": false
         },
         {
-          "god": "Geb",
+          "god": "Jormungandr",
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": true,
-            "pct_hp": false,
+            "anti_heal": false,
+            "pct_hp": true,
             "pen": false,
             "shred": false
           },
           "complete": false
         },
         {
-          "god": "Jormungandr",
+          "god": "Khepri",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5874,18 +5845,6 @@
             "pct_hp": false,
             "pen": false,
             "shred": true
-          },
-          "complete": false
-        },
-        {
-          "god": "Sobek",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": false,
-            "shred": false
           },
           "complete": false
         }
@@ -5956,6 +5915,18 @@
           "patches_touched": 7
         },
         {
+          "entity_name": "Nox",
+          "trajectory": "rising",
+          "recent_5_score": 2.8740054865118454,
+          "recent_10_score": 2.8740054865118454,
+          "net_weighted_score": 2.8740054865118454,
+          "buff_events": 4,
+          "nerf_events": 4,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "neutral",
+          "patches_touched": 2
+        },
+        {
           "entity_name": "Hel",
           "trajectory": "rising",
           "recent_5_score": 2.6819235038093674,
@@ -6004,6 +5975,18 @@
           "patches_touched": 21
         },
         {
+          "entity_name": "Sol",
+          "trajectory": "rising",
+          "recent_5_score": 2.0710134467909294,
+          "recent_10_score": 2.0710134467909294,
+          "net_weighted_score": 2.050926613173291,
+          "buff_events": 8,
+          "nerf_events": 8,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "buff",
+          "patches_touched": 19
+        },
+        {
           "entity_name": "Princess Bari",
           "trajectory": "rising",
           "recent_5_score": 2.0379052251195735,
@@ -6014,33 +5997,21 @@
           "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "neutral",
           "patches_touched": 12
-        },
-        {
-          "entity_name": "Cupid",
-          "trajectory": "rising",
-          "recent_5_score": 2.006399586631877,
-          "recent_10_score": 2.0732169904924023,
-          "net_weighted_score": 2.432801043691222,
-          "buff_events": 6,
-          "nerf_events": 6,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 17
-        },
-        {
-          "entity_name": "Sun Wukong",
-          "trajectory": "rising",
-          "recent_5_score": 1.541261854527595,
-          "recent_10_score": 1.5465651553864939,
-          "net_weighted_score": 1.5616683712949075,
-          "buff_events": 3,
-          "nerf_events": 2,
-          "last_patch": "SMITE 2 Open Beta 47",
-          "last_direction": "neutral",
-          "patches_touched": 11
         }
       ],
       "falling": [
+        {
+          "entity_name": "Izanami",
+          "trajectory": "falling",
+          "recent_5_score": -7.928526462075803,
+          "recent_10_score": -7.928526462075803,
+          "net_weighted_score": -8.002003281907268,
+          "buff_events": 1,
+          "nerf_events": 13,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "neutral",
+          "patches_touched": 16
+        },
         {
           "entity_name": "Susano",
           "trajectory": "falling",
@@ -6052,42 +6023,6 @@
           "last_patch": "SMITE 2 Open Beta 45",
           "last_direction": "neutral",
           "patches_touched": 15
-        },
-        {
-          "entity_name": "Ix Chel",
-          "trajectory": "falling",
-          "recent_5_score": -5.307256069445166,
-          "recent_10_score": -5.2482468395008235,
-          "net_weighted_score": -5.2482468395008235,
-          "buff_events": 0,
-          "nerf_events": 8,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 4
-        },
-        {
-          "entity_name": "Nut",
-          "trajectory": "falling",
-          "recent_5_score": -3.939654745351348,
-          "recent_10_score": -3.939654745351348,
-          "net_weighted_score": -4.105908358945085,
-          "buff_events": 1,
-          "nerf_events": 7,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 7
-        },
-        {
-          "entity_name": "Nox",
-          "trajectory": "falling",
-          "recent_5_score": -3.8958189076097733,
-          "recent_10_score": -3.8958189076097733,
-          "net_weighted_score": -3.8958189076097733,
-          "buff_events": 2,
-          "nerf_events": 6,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 2
         },
         {
           "entity_name": "Horus",
@@ -6102,16 +6037,16 @@
           "patches_touched": 8
         },
         {
-          "entity_name": "Izanami",
+          "entity_name": "Nut",
           "trajectory": "falling",
-          "recent_5_score": -3.1703576069429302,
-          "recent_10_score": -3.1703576069429302,
-          "net_weighted_score": -3.243834426774395,
+          "recent_5_score": -2.3505243105687392,
+          "recent_10_score": -2.3505243105687392,
+          "net_weighted_score": -2.513275367813411,
           "buff_events": 1,
-          "nerf_events": 7,
-          "last_patch": "SMITE 2 Open Beta 47",
-          "last_direction": "nerf",
-          "patches_touched": 15
+          "nerf_events": 5,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "neutral",
+          "patches_touched": 7
         },
         {
           "entity_name": "Artemis",
@@ -6184,6 +6119,30 @@
           "last_patch": "SMITE 2 Open Beta 48",
           "last_direction": "fix",
           "patches_touched": 20
+        },
+        {
+          "entity_name": "Hades",
+          "trajectory": "falling",
+          "recent_5_score": -1.0443743752960981,
+          "recent_10_score": -1.0443743752960981,
+          "net_weighted_score": -1.0897965854810987,
+          "buff_events": 8,
+          "nerf_events": 10,
+          "last_patch": "SMITE 2 Open Beta 45",
+          "last_direction": "buff",
+          "patches_touched": 16
+        },
+        {
+          "entity_name": "Cernunnos",
+          "trajectory": "falling",
+          "recent_5_score": -0.8908987181403393,
+          "recent_10_score": -0.8908987181403393,
+          "net_weighted_score": -0.8686674505821247,
+          "buff_events": 6,
+          "nerf_events": 2,
+          "last_patch": "SMITE 2 Open Beta 47",
+          "last_direction": "neutral",
+          "patches_touched": 16
         }
       ],
       "volatile": [
@@ -6216,12 +6175,12 @@
           "trajectory": "volatile",
           "recent_5_score": 0.0,
           "recent_10_score": -1.2430441898369227,
-          "net_weighted_score": -2.027305640099094,
-          "buff_events": 5,
+          "net_weighted_score": -2.1676133961377655,
+          "buff_events": 4,
           "nerf_events": 16,
           "last_patch": "SMITE 2 Open Beta 48",
           "last_direction": "neutral",
-          "patches_touched": 16
+          "patches_touched": 15
         },
         {
           "entity_name": "Ra",
@@ -6288,15 +6247,27 @@
           "trajectory": "volatile",
           "recent_5_score": -0.3711289179581638,
           "recent_10_score": -0.3711289179581638,
-          "net_weighted_score": -0.3267360803999261,
-          "buff_events": 7,
+          "net_weighted_score": -0.1864283243612545,
+          "buff_events": 8,
           "nerf_events": 6,
           "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "neutral",
-          "patches_touched": 17
+          "patches_touched": 18
         }
       ],
       "new_or_fresh": [
+        {
+          "entity_name": "Nox",
+          "trajectory": "rising",
+          "recent_5_score": 2.8740054865118454,
+          "recent_10_score": 2.8740054865118454,
+          "net_weighted_score": 2.8740054865118454,
+          "buff_events": 4,
+          "nerf_events": 4,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "neutral",
+          "patches_touched": 2
+        },
         {
           "entity_name": "Hel",
           "trajectory": "rising",
@@ -6308,6 +6279,18 @@
           "last_patch": "SMITE 2 Open Beta 47",
           "last_direction": "neutral",
           "patches_touched": 3
+        },
+        {
+          "entity_name": "Kumbhakarna",
+          "trajectory": "rising",
+          "recent_5_score": 1.7240722596448257,
+          "recent_10_score": 1.7240722596448257,
+          "net_weighted_score": 1.7240722596448257,
+          "buff_events": 2,
+          "nerf_events": 1,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "new",
+          "patches_touched": 2
         },
         {
           "entity_name": "Kuzenbo",
@@ -6332,18 +6315,6 @@
           "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "shift",
           "patches_touched": 3
-        },
-        {
-          "entity_name": "Kumbhakarna",
-          "trajectory": "new",
-          "recent_5_score": 0.020000000000000018,
-          "recent_10_score": 0.020000000000000018,
-          "net_weighted_score": 0.020000000000000018,
-          "buff_events": 0,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "new",
-          "patches_touched": 2
         },
         {
           "entity_name": "Cu Chulainn",
@@ -6397,6 +6368,18 @@
           "last_patch": "SMITE 2 Open Beta 47",
           "last_direction": "buff",
           "patches_touched": 3
+        },
+        {
+          "entity_name": "Qin's Blade",
+          "trajectory": "rising",
+          "recent_5_score": 3.3913043478260874,
+          "recent_10_score": 3.3913043478260874,
+          "net_weighted_score": 3.349470186724152,
+          "buff_events": 109,
+          "nerf_events": 66,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "buff",
+          "patches_touched": 7
         },
         {
           "entity_name": "Eros' Bow",
@@ -6493,18 +6476,6 @@
           "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "buff",
           "patches_touched": 3
-        },
-        {
-          "entity_name": "Eye of the Storm",
-          "trajectory": "rising",
-          "recent_5_score": 1.5244570727875946,
-          "recent_10_score": 4.53460028958679,
-          "net_weighted_score": 4.5270726071125775,
-          "buff_events": 6,
-          "nerf_events": 2,
-          "last_patch": "SMITE 2 Open Beta 46",
-          "last_direction": "buff",
-          "patches_touched": 9
         }
       ],
       "falling": [
@@ -6549,12 +6520,24 @@
           "trajectory": "falling",
           "recent_5_score": -1.7099070027179195,
           "recent_10_score": -1.7024070027179197,
-          "net_weighted_score": -1.9002293170076354,
-          "buff_events": 0,
-          "nerf_events": 5,
+          "net_weighted_score": -1.9161296121552407,
+          "buff_events": 1,
+          "nerf_events": 7,
           "last_patch": "SMITE 2 Open Beta 46",
           "last_direction": "nerf",
           "patches_touched": 7
+        },
+        {
+          "entity_name": "Soul Reaver",
+          "trajectory": "falling",
+          "recent_5_score": -1.25,
+          "recent_10_score": -1.25,
+          "net_weighted_score": -1.1670393365431002,
+          "buff_events": 4,
+          "nerf_events": 5,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "buff",
+          "patches_touched": 10
         },
         {
           "entity_name": "Heartwood Charm",
@@ -6900,16 +6883,16 @@
       "total_tracked": 226
     },
     "patch_axes_avg_r5": {
-      "damage": 0.142,
+      "damage": 0.145,
+      "general": 0.103,
       "survivability": -0.033,
       "cooldown": -0.025,
-      "general": -0.012,
-      "utility": -0.008,
       "mana": -0.007,
       "heal": 0.006,
       "pen": -0.004,
       "crit": 0.003,
-      "attack_speed": 0.003
+      "attack_speed": 0.003,
+      "utility": 0.002
     },
     "axis_note": "Average recent-5 patch axes across gods \u2014 positive = meta tilted toward that axis."
   },
@@ -6920,39 +6903,39 @@
         {
           "name": "Cupid",
           "rank": 1,
-          "score": 81.4
+          "score": 91.6
         },
         {
-          "name": "Princess Bari",
+          "name": "Sol",
           "rank": 2,
-          "score": 75.1
+          "score": 82.5
         },
         {
           "name": "Hachiman",
           "rank": 3,
-          "score": 70.8
+          "score": 70.2
         }
       ],
       "a_tier": [
         {
-          "name": "Hou Yi",
-          "rank": 4,
-          "score": 65.2
-        },
-        {
-          "name": "Sol",
-          "rank": 5,
-          "score": 64.1
-        },
-        {
-          "name": "Chronos",
-          "rank": 6,
-          "score": 61.0
-        },
-        {
           "name": "Anhur",
+          "rank": 4,
+          "score": 65.3
+        },
+        {
+          "name": "Xbalanque",
+          "rank": 5,
+          "score": 63.5
+        },
+        {
+          "name": "Ishtar",
+          "rank": 6,
+          "score": 61.5
+        },
+        {
+          "name": "Princess Bari",
           "rank": 7,
-          "score": 60.1
+          "score": 60.7
         }
       ],
       "tier_counts": {
@@ -6967,51 +6950,51 @@
       "count": 27,
       "s_tier": [
         {
-          "name": "Princess Bari",
+          "name": "Sol",
           "rank": 1,
-          "score": 75.1
+          "score": 82.5
         },
         {
-          "name": "Baron Samedi",
+          "name": "Nox",
           "rank": 2,
-          "score": 69.1
-        },
-        {
-          "name": "Scylla",
-          "rank": 3,
-          "score": 68.8
+          "score": 79.1
         },
         {
           "name": "Hel",
+          "rank": 3,
+          "score": 73.8
+        },
+        {
+          "name": "Ah Puch",
           "rank": 4,
-          "score": 67.3
+          "score": 68.6
         }
       ],
       "a_tier": [
         {
-          "name": "Ah Puch",
+          "name": "Eset",
           "rank": 5,
-          "score": 65.7
+          "score": 63.9
         },
         {
-          "name": "Kukulkan",
+          "name": "Scylla",
           "rank": 6,
-          "score": 65.0
+          "score": 62.1
         },
         {
-          "name": "Merlin",
+          "name": "Poseidon",
           "rank": 7,
-          "score": 64.4
+          "score": 62.0
         },
         {
-          "name": "Sol",
+          "name": "Baron Samedi",
           "rank": 8,
-          "score": 64.1
+          "score": 61.9
         },
         {
-          "name": "Chronos",
+          "name": "Princess Bari",
           "rank": 9,
-          "score": 61.0
+          "score": 60.7
         }
       ],
       "tier_counts": {
@@ -7028,44 +7011,44 @@
         {
           "name": "Ne Zha",
           "rank": 1,
-          "score": 81.7
+          "score": 82.3
         },
         {
-          "name": "Tsukuyomi",
+          "name": "Odin",
           "rank": 2,
-          "score": 61.4
+          "score": 66.3
         },
         {
-          "name": "Awilix",
+          "name": "Ratatoskr",
           "rank": 3,
-          "score": 59.8
+          "score": 62.9
         }
       ],
       "a_tier": [
         {
-          "name": "Mordred",
+          "name": "Awilix",
           "rank": 4,
-          "score": 59.7
-        },
-        {
-          "name": "Ratatoskr",
-          "rank": 5,
-          "score": 58.8
+          "score": 60.9
         },
         {
           "name": "Fenrir",
-          "rank": 6,
-          "score": 58.4
+          "rank": 5,
+          "score": 60.4
         },
         {
-          "name": "Odin",
+          "name": "Mordred",
+          "rank": 6,
+          "score": 60.2
+        },
+        {
+          "name": "Thanatos",
           "rank": 7,
           "score": 58.1
         },
         {
-          "name": "Loki",
+          "name": "Cernunnos",
           "rank": 8,
-          "score": 58.1
+          "score": 57.0
         }
       ],
       "tier_counts": {
@@ -7082,39 +7065,39 @@
         {
           "name": "Sun Wukong",
           "rank": 1,
-          "score": 76.0
+          "score": 74.0
         },
         {
           "name": "Chaac",
           "rank": 2,
-          "score": 75.9
+          "score": 70.3
         },
         {
-          "name": "Cu Chulainn",
+          "name": "Amaterasu",
           "rank": 3,
-          "score": 68.6
+          "score": 67.9
         }
       ],
       "a_tier": [
         {
-          "name": "Osiris",
+          "name": "Odin",
           "rank": 4,
-          "score": 63.3
+          "score": 66.3
         },
         {
-          "name": "Amaterasu",
+          "name": "Cu Chulainn",
           "rank": 5,
-          "score": 60.8
+          "score": 65.7
+        },
+        {
+          "name": "Bellona",
+          "rank": 6,
+          "score": 61.0
         },
         {
           "name": "Mordred",
-          "rank": 6,
-          "score": 59.7
-        },
-        {
-          "name": "Odin",
           "rank": 7,
-          "score": 58.1
+          "score": 60.2
         }
       ],
       "tier_counts": {
@@ -7129,46 +7112,46 @@
       "count": 25,
       "s_tier": [
         {
-          "name": "Baron Samedi",
+          "name": "Nox",
           "rank": 1,
-          "score": 69.1
+          "score": 79.1
         },
         {
           "name": "Hel",
           "rank": 2,
-          "score": 67.3
+          "score": 73.8
         },
         {
           "name": "Ganesha",
           "rank": 3,
-          "score": 66.6
+          "score": 64.8
         }
       ],
       "a_tier": [
         {
-          "name": "Kumbhakarna",
-          "rank": 4,
-          "score": 62.1
-        },
-        {
           "name": "Ymir",
+          "rank": 4,
+          "score": 64.5
+        },
+        {
+          "name": "Kumbhakarna",
           "rank": 5,
-          "score": 60.2
+          "score": 62.9
         },
         {
-          "name": "Jormungandr",
+          "name": "Baron Samedi",
           "rank": 6,
-          "score": 57.9
+          "score": 61.9
         },
         {
-          "name": "Athena",
+          "name": "Bacchus",
           "rank": 7,
-          "score": 53.8
+          "score": 59.3
         },
         {
           "name": "Ares",
           "rank": 8,
-          "score": 51.0
+          "score": 58.3
         }
       ],
       "tier_counts": {
@@ -7188,8 +7171,8 @@
     "Support paths under-buy anti-crit (Spectral on ~8.0% of recs) \u2014 flex Spectral almost every game.",
     "Support/Solo anti-heal is rare in defaults (~20.0% support) \u2014 Stygian/Brawler's is a live flex.",
     "Gods rising (r5 patch): Hachiman, Ne Zha, Ah Puch, Chronos.",
-    "Items hot (r5 patch): Gluttonous Grimoire, Selflessness, War Flag, Eros' Bow.",
-    "Patch axes (avg r5): damage +0.14, survivability -0.03, cooldown -0.03."
+    "Items hot (r5 patch): Gluttonous Grimoire, Selflessness, War Flag, Qin's Blade.",
+    "Patch axes (avg r5): damage +0.14, general +0.10, survivability -0.03."
   ],
   "patch_overview": {
     "current_patch": "OB48",
@@ -7256,18 +7239,18 @@
     "items": [
       {
         "name": "Soul Reaver",
-        "lean": "up",
-        "why": "Bonus damage from target item health now scales up with your item Intelligence. Mage finishers like it more."
+        "lean": "watch",
+        "why": "OB48 added INT scaling on the item-health bonus, then a hotfix softened the %. Still a mage shred finisher \u2014 less free than launch notes."
       },
       {
         "name": "Qin\u2019s Blade",
-        "lean": "up",
-        "why": "Bonus damage from target item health scales with your item Attack Damage and Strength. Auto carries lean in."
+        "lean": "watch",
+        "why": "OB48 added AD/STR scaling on the item-health bonus, then a hotfix raised the AD/STR needed. Still shred into fat tanks \u2014 greedier than day-one."
       },
       {
         "name": "Contagion",
         "lean": "down",
-        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine \u2014 less oppressive."
+        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine into AA freefire \u2014 worse as a greed core."
       },
       {
         "name": "Kinetic Cuirass",
