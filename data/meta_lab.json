@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:17:20.325051+00:00",
+  "generated_at": "2026-11-29T19:21:22.495535+00:00",
   "game": "SMITE 2",
   "disclaimer": "Kit + patch model \u2014 not live win rates. Staples/coverage reflect algorithm recommended paths; flex chips are situational swaps.",
   "flex_catalog": {
@@ -3666,22 +3666,22 @@
           "pct": 41.7
         },
         {
-          "name": "The Cosmic Horror",
-          "paths": 5,
-          "pct": 20.8
-        },
-        {
-          "name": "Spear of Desolation",
-          "paths": 5,
-          "pct": 20.8
-        },
-        {
           "name": "Soul Reaver",
           "paths": 5,
           "pct": 20.8
         },
         {
+          "name": "The Cosmic Horror",
+          "paths": 5,
+          "pct": 20.8
+        },
+        {
           "name": "Book of Thoth",
+          "paths": 5,
+          "pct": 20.8
+        },
+        {
+          "name": "Spear of Desolation",
           "paths": 5,
           "pct": 20.8
         },
@@ -3746,12 +3746,12 @@
           "pct": 29.6
         },
         {
-          "name": "Gluttonous Grimoire",
+          "name": "Spear Of The Magus",
           "paths": 5,
           "pct": 18.5
         },
         {
-          "name": "Spear Of The Magus",
+          "name": "Gluttonous Grimoire",
           "paths": 5,
           "pct": 18.5
         },
@@ -3771,12 +3771,12 @@
           "pct": 14.8
         },
         {
-          "name": "Dreamer's Idol",
+          "name": "Polynomicon",
           "paths": 2,
           "pct": 7.4
         },
         {
-          "name": "Polynomicon",
+          "name": "Dreamer's Idol",
           "paths": 2,
           "pct": 7.4
         },
@@ -3796,12 +3796,12 @@
           "pct": 95.7
         },
         {
-          "name": "The Crusher",
+          "name": "Hydra's Lament",
           "paths": 21,
           "pct": 91.3
         },
         {
-          "name": "Hydra's Lament",
+          "name": "The Crusher",
           "paths": 21,
           "pct": 91.3
         },
@@ -3846,17 +3846,17 @@
           "pct": 13.0
         },
         {
+          "name": "Spear Of The Magus",
+          "paths": 1,
+          "pct": 4.3
+        },
+        {
           "name": "Soul Gem",
           "paths": 1,
           "pct": 4.3
         },
         {
           "name": "The Cosmic Horror",
-          "paths": 1,
-          "pct": 4.3
-        },
-        {
-          "name": "Spear of Desolation",
           "paths": 1,
           "pct": 4.3
         },
@@ -3881,22 +3881,22 @@
           "pct": 47.6
         },
         {
-          "name": "Genji's Guard",
-          "paths": 10,
-          "pct": 47.6
-        },
-        {
           "name": "Eye of the Storm",
           "paths": 10,
           "pct": 47.6
         },
         {
-          "name": "Prophetic Cloak",
+          "name": "Genji's Guard",
+          "paths": 10,
+          "pct": 47.6
+        },
+        {
+          "name": "Contagion",
           "paths": 8,
           "pct": 38.1
         },
         {
-          "name": "Contagion",
+          "name": "Prophetic Cloak",
           "paths": 8,
           "pct": 38.1
         },
@@ -4001,12 +4001,12 @@
           "pct": 16.0
         },
         {
-          "name": "Rod Of Asclepius",
+          "name": "Lotus Sickle",
           "paths": 4,
           "pct": 16.0
         },
         {
-          "name": "Lotus Sickle",
+          "name": "Rod Of Asclepius",
           "paths": 4,
           "pct": 16.0
         },
@@ -6209,19 +6209,19 @@
           "nerf_events": 21,
           "last_patch": "SMITE 2 Open Beta 38",
           "last_direction": "neutral",
-          "patches_touched": 17
+          "patches_touched": 16
         },
         {
           "entity_name": "Kali",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
           "recent_10_score": -1.2430441898369227,
-          "net_weighted_score": -2.1676133961377655,
-          "buff_events": 4,
+          "net_weighted_score": -2.027305640099094,
+          "buff_events": 5,
           "nerf_events": 16,
           "last_patch": "SMITE 2 Open Beta 48",
           "last_direction": "neutral",
-          "patches_touched": 15
+          "patches_touched": 16
         },
         {
           "entity_name": "Ra",
@@ -6288,12 +6288,12 @@
           "trajectory": "volatile",
           "recent_5_score": -0.3711289179581638,
           "recent_10_score": -0.3711289179581638,
-          "net_weighted_score": -0.1864283243612545,
-          "buff_events": 8,
+          "net_weighted_score": -0.3267360803999261,
+          "buff_events": 7,
           "nerf_events": 6,
           "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "neutral",
-          "patches_touched": 18
+          "patches_touched": 17
         }
       ],
       "new_or_fresh": [
@@ -7168,7 +7168,7 @@
         {
           "name": "Ares",
           "rank": 8,
-          "score": 51.2
+          "score": 51.0
         }
       ],
       "tier_counts": {
@@ -7181,9 +7181,10 @@
     }
   },
   "weekly_themes": [
-    "Secret kit \u2192 item cheeses (new slate): Totally new Featured set \u2014 no Bellona/Charon/Nemesis/Ymir leftovers. Permanent Chronos INT, Chaac Rain Dampening, Poseidon Trident BAD, Ganesha permanent CDR, Mulan mastery stats.",
-    "Looking stronger: Chronos, Chaac, Poseidon, Ganesha, Hua Mulan.",
-    "Items worth a look: Book of Thoth, Chronos' Pendant, Breastplate of Valor / Genji's Guard, Alchemist Coat / Radiant Bulwark, Mantle Of Discord.",
+    "OB48 \u00b7 Sleeping Giant Update: Kumbhakarna joins as a new Classic, Sol\u2019s Conflagration aspect got a real rework, and Nox / Love Cupid / Baron got sharper tools. Contagion and Kinetic were trimmed. Tap a chip for the short version.",
+    "Looking stronger: Kumbhakarna, Sol, Nox, Cupid, Baron Samedi.",
+    "Got trimmed: Izanami, Da Ji, Ix Chel.",
+    "Items worth a look: Soul Reaver, Qin\u2019s Blade.",
     "Support paths under-buy anti-crit (Spectral on ~8.0% of recs) \u2014 flex Spectral almost every game.",
     "Support/Solo anti-heal is rare in defaults (~20.0% support) \u2014 Stygian/Brawler's is a live flex.",
     "Gods rising (r5 patch): Hachiman, Ne Zha, Ah Puch, Chronos.",
@@ -7191,68 +7192,87 @@
     "Patch axes (avg r5): damage +0.14, survivability -0.03, cooldown -0.03."
   ],
   "patch_overview": {
-    "current_patch": "OB47",
-    "current_patch_title": "The Night Update",
-    "headline": "Secret kit \u2192 item cheeses (new slate)",
-    "summary": "Totally new Featured set \u2014 no Bellona/Charon/Nemesis/Ymir leftovers. Permanent Chronos INT, Chaac Rain Dampening, Poseidon Trident BAD, Ganesha permanent CDR, Mulan mastery stats.",
-    "disclaimer": "Guided cheese from kit text. Try them; keep what feels real in-game.",
+    "current_patch": "OB48",
+    "current_patch_title": "Sleeping Giant Update",
+    "headline": "OB48 \u00b7 Sleeping Giant Update",
+    "summary": "Kumbhakarna joins as a new Classic, Sol\u2019s Conflagration aspect got a real rework, and Nox / Love Cupid / Baron got sharper tools. Contagion and Kinetic were trimmed. Tap a chip for the short version.",
+    "disclaimer": "Early reads from the OB48 notes and our build model \u2014 ranked inspiration refresh is blocked (tracker 403), so ladder copy is still thin. Featured paths are guided ideas.",
     "gods": [
       {
-        "name": "Chronos",
+        "name": "Kumbhakarna",
+        "role": "Support / Mid",
+        "lean": "up",
+        "why": "Brand new Classic. Sleepy second life, yawn mesmerize (or damage on Rude Awakening), Epic Uppercut knock-up. Expect to see him everywhere while people learn the nap."
+      },
+      {
+        "name": "Sol",
+        "role": "Mid (Conflagration)",
+        "lean": "up",
+        "why": "Conflagration rework: placeable Radiance fields and Stellar Burst that can snap into those fields for a second explosion. Feels like a different aspect."
+      },
+      {
+        "name": "Nox",
         "role": "Mid",
         "lean": "up",
-        "why": "Time Lord stacks permanent Intelligence. Accelerate and Time Rift also grow forever. Play for the long bank."
+        "why": "Siphon scales harder and activates faster; Night Terror\u2019s opener scales more. Same candle Mid \u2014 snappier silence into ult."
       },
       {
-        "name": "Chaac",
-        "role": "Solo",
+        "name": "Cupid",
+        "role": "Support (Love)",
         "lean": "up",
-        "why": "Rain Dance heals and provides Dampening. Fight in your rain; flex Alchemist/Bulwark into heavy CC."
+        "why": "Aspect of Love dropped damage stacks and doubled heal stacks; Heart Bomb initial heal is full. Real enchanter path."
       },
       {
-        "name": "Poseidon",
-        "role": "Mid (Trident)",
+        "name": "Baron Samedi",
+        "role": "Mid",
         "lean": "up",
-        "why": "Aspect of the Trident makes abilities deal extra Basic Attack damage. Mage core with a hybrid AS flex."
+        "why": "Vivid Gaze debuff lasts longer and scales harder with protections. Stickier setup mage."
       },
       {
-        "name": "Ganesha",
-        "role": "Support (Triumphant)",
+        "name": "Cerberus",
+        "role": "Support (Souls)",
         "lean": "up",
-        "why": "Each god kill grants permanent Cooldown Rate. Take finishes \u2014 your buttons get faster all game."
+        "why": "Aspect of Souls Ghastly Breath now has displacement immunity \u2014 harder to interrupt the breath."
       },
       {
-        "name": "Hua Mulan",
-        "role": "Solo",
-        "lean": "up",
-        "why": "Mastered abilities permanently grant Strength or Protections. Solo lane is where you live long enough to finish the tracks."
+        "name": "Izanami",
+        "role": "Carry (Sickle)",
+        "lean": "down",
+        "why": "Sickle root smaller, Fade Away lost MS, Dark Portal softer, base AS/AD trimmed. Still playable \u2014 less free than launch."
+      },
+      {
+        "name": "Da Ji",
+        "role": "Jungle",
+        "lean": "down",
+        "why": "Base One Thousand Cuts lost Strength scaling and mitigation. Aspect attack-item procs got a correctness buff, but base is softer."
+      },
+      {
+        "name": "Ix Chel",
+        "role": "Mid",
+        "lean": "down",
+        "why": "Threads of Light costs more mana. Slightly greedier to spam."
       }
     ],
     "items": [
       {
-        "name": "Book of Thoth",
+        "name": "Soul Reaver",
         "lean": "up",
-        "why": "Chronos permanent INT and Poseidon\u2019s mage floor both want a real Intelligence bank."
+        "why": "Bonus damage from target item health now scales up with your item Intelligence. Mage finishers like it more."
       },
       {
-        "name": "Chronos' Pendant",
+        "name": "Qin\u2019s Blade",
         "lean": "up",
-        "why": "Cooldown for Poseidon Trident uptime and anyone stacking casts for permanent effects."
+        "why": "Bonus damage from target item health scales with your item Attack Damage and Strength. Auto carries lean in."
       },
       {
-        "name": "Breastplate of Valor / Genji's Guard",
-        "lean": "up",
-        "why": "CDR shells that stack with Ganesha Triumphant\u2019s permanent Cooldown Rate."
+        "name": "Contagion",
+        "lean": "down",
+        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine \u2014 less oppressive."
       },
       {
-        "name": "Alchemist Coat / Radiant Bulwark",
-        "lean": "up",
-        "why": "Dampening/tenacity flexes that ride Chaac\u2019s Rain Dance damp field."
-      },
-      {
-        "name": "Mantle Of Discord",
-        "lean": "up",
-        "why": "Tenacity on Mulan Solo so mastery fights don\u2019t end on the first stun."
+        "name": "Kinetic Cuirass",
+        "lean": "down",
+        "why": "Needs 4 hits for the bonus instead of 3. Slower payoff in short trades."
       }
     ]
   }

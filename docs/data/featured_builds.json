@@ -1,276 +1,295 @@
 {
   "title": "Featured Builds",
-  "blurb": "Brand-new secret kit\u2192item cheeses \u2014 permanent stacks, Dampening, Basic-Attack ability damage, and mastery snowballs. None of these were Featured before.",
+  "blurb": "OB48 \u00b7 Sleeping Giant \u2014 new Classic Kumbhakarna, Sol Conflagration rework, and the patch\u2019s real buffs. Plain English on the kit, the items, and how to play them.",
   "builds": [
     {
-      "id": "chronos-mid-permanent-int",
-      "god": "Chronos",
-      "role": "Mid",
-      "aspect": null,
-      "patch": "CHEESE",
-      "patch_label": "Secret \u00b7 permanent Intelligence",
-      "headline": "Time Lord permanent INT bank",
-      "tagline": "Stacks of permanent Intelligence over the match \u2014 plus Accelerate and Time Rift that also grow forever.",
-      "hook_label": "Secret \u00b7 permanent INT / AS / Rift damage",
-      "ability_plain": "Base Chronos (no Relativity). Time Lord gives permanent Intelligence stacks as the match goes on \u2014 up to a huge INT bank if the game lasts. Accelerate can add more permanent Intelligence and permanent Attack Speed per stack. Time Rift permanently increases its own damage every time it hits an enemy god. Most people treat him like a normal Thoth Mid. The secret is playing for the snowball: live, hit Rifts, Accelerate on cooldown, and let the permanent stats take over.",
-      "playstyle": "Conduit into Book of Thoth so the permanent INT has a home. Spear of Desolation and Cosmic Horror punch through once you\u2019re stacked. Soul Reaver finishes fat targets. Prophetic for a little shell; Totem late for execute. Skills 4 > 1 > 3 > 2. Don\u2019t throw your life \u2014 every death slows the permanent bank. Hit gods with Rift whenever it\u2019s free.",
-      "starter_why": "Conduit Gem \u2014 Mid starter into the Thoth bank that multiplies permanent INT.",
-      "relics_why": "Beads and Aegis \u2014 Chronos needs to live long enough for Time Lord to matter.",
-      "item_why": [
-        {
-          "match": "thoth",
-          "why": "Huge Intelligence item \u2014 every permanent Time Lord stack makes Thoth hit harder."
-        },
-        {
-          "match": "desolation",
-          "why": "Flat pen and power so Rifts and Stop Time actually chunk once you\u2019re stacked."
-        },
-        {
-          "match": "cosmic",
-          "why": "More pen and burst after the permanent INT is online."
-        },
-        {
-          "match": "reaver",
-          "why": "Punishes high-HP targets once your permanent bank is real."
-        },
-        {
-          "match": "prophetic",
-          "why": "Dual prots so you survive rotates \u2014 dead Chronos farms zero permanent stacks."
-        },
-        {
-          "match": "totem",
-          "why": "Late execute when Stop Time + Rift have already softened them."
-        }
-      ]
-    },
-    {
-      "id": "chaac-solo-dampening",
-      "god": "Chaac",
-      "role": "Solo",
-      "aspect": null,
-      "patch": "CHEESE",
-      "patch_label": "Secret \u00b7 Rain Dance Dampening",
-      "headline": "Rain Dance is a Dampening aura",
-      "tagline": "His heal storm also gives Dampening \u2014 lean into tenacity/damp items and sit in the rain.",
-      "hook_label": "Secret \u00b7 Rain Dance provides Dampening",
-      "ability_plain": "Base Chaac (not Fulmination \u2014 that aspect removes the heal). Rain Dance heals over time and provides Dampening while slowing enemies\u2019 movement and attack speed. Most Solo builds ignore that line and just buy generic warrior items. The cheese is treating Rain Dance like a personal damp field: fight inside your rain, stack protections, and flex Alchemist Coat / Radiant Bulwark / Mantle when the enemy is CC-heavy so their crowd control melts while you heal.",
-      "playstyle": "Warrior's Axe into Prophetic and Shifter for the Solo shell. Genji into mage poke. Eye of the Storm / Wyrmskin / Kinetic for lane answers. Drop Rain Dance on yourself before the trade \u2014 heal + Dampening + their AS slow. If they have lots of stun/root, first or second flex into Alchemist or Bulwark even if the default list doesn\u2019t show it. Skills 4 > 2 > 1 > 3.",
-      "starter_why": "Warrior's Axe \u2014 Solo pressure while you set up rain trades.",
-      "relics_why": "Beads and Aegis \u2014 still bring cleanse; Rain Dance Dampening is bonus, not a full Beads replacement.",
-      "item_why": [
-        {
-          "match": "prophetic",
-          "why": "Dual prots early so you can stand in rain and actually use the Dampening window."
-        },
-        {
-          "match": "shifter",
-          "why": "Adaptive Solo item \u2014 power when winning the rain trade, prots when poked."
-        },
-        {
-          "match": "genji",
-          "why": "Magical shell + cooldown so Rain Dance is up for every all-in."
-        },
-        {
-          "match": "eye of the storm",
-          "why": "Attack-speed and power answer when you win the damp trade and start swinging."
-        },
-        {
-          "match": "wyrmskin",
-          "why": "Physical shell when the enemy Solo or Jungle is the problem."
-        },
-        {
-          "match": "kinetic",
-          "why": "More Solo durability so you stay in the rain long enough for heal ticks to matter."
-        }
-      ]
-    },
-    {
-      "id": "poseidon-trident-mid",
-      "god": "Poseidon",
-      "role": "Mid",
-      "aspect": "Aspect of the Trident",
-      "patch": "CHEESE",
-      "patch_label": "Secret \u00b7 abilities scale with Basic Attack Damage",
-      "headline": "Trident turns abilities into BA damage",
-      "tagline": "Side waves always on; activate Trident so abilities deal extra Basic Attack damage \u2014 hybrid cheese on a mage shell.",
-      "hook_label": "Secret \u00b7 Trident adds Basic Attack damage to abilities",
-      "ability_plain": "Aspect of the Trident. Attacks always fire side waves. Trident no longer buffs Tidal Surge the old way \u2014 activate it to focus the side waves so they pierce, and both abilities deal extra Basic Attack damage. Everyone still builds pure Thoth Mid. The secret is that Attack Speed and Basic Attack Damage items suddenly feed your abilities too. Use the exported mage core, then flex Eye of the Storm / AS / hybrid items when you\u2019re ahead so Trident\u2019s BAD line wakes up.",
-      "playstyle": "Conduit \u2192 Thoth \u2192 Chronos\u2019 Pendant for tide uptime. Desolation and Cosmic for pen. Gem of Focus / Valor as the shell. Whirlpool, activate Trident, surf with Tide \u2014 side waves should feel chunkier than base Poseidon. If the BAD scaling is real in your hands, second flex into attack-speed items instead of a sixth pure INT item. Skills 4 > 1 > 3 > 2.",
-      "starter_why": "Conduit Gem \u2014 Mid opener into the Thoth core while you learn Trident timing.",
-      "relics_why": "Beads and Aegis \u2014 standard Mid; you still die if you surf in blind.",
-      "item_why": [
-        {
-          "match": "thoth",
-          "why": "Still your Intelligence bank \u2014 whirlpool and tide need a real mage floor."
-        },
-        {
-          "match": "chronos",
-          "why": "Cooldown so Trident, whirlpool, and tide are ready every rotate."
-        },
-        {
-          "match": "desolation",
-          "why": "Flat pen so the BAD-amped abilities punch tanks."
-        },
-        {
-          "match": "focus",
-          "why": "Mana and power while you spam the Trident pattern."
-        },
-        {
-          "match": "cosmic",
-          "why": "More pen/burst on the mage half of the hybrid."
-        },
-        {
-          "match": "valor",
-          "why": "Physical shell + cooldown if their Jungle is diving you mid-surf."
-        }
-      ]
-    },
-    {
-      "id": "ganesha-triumphant-support",
-      "god": "Ganesha",
+      "id": "kumbha-support",
+      "god": "Kumbhakarna",
       "role": "Support",
-      "aspect": "Aspect of the Triumphant",
-      "patch": "CHEESE",
-      "patch_label": "Secret \u00b7 permanent Cooldown Rate",
-      "headline": "Kills buy permanent CDR",
-      "tagline": "Triumphant no longer gifts kills to allies \u2014 each god kill gives you permanent Cooldown Rate instead.",
-      "hook_label": "Secret \u00b7 permanent Cooldown Rate per god kill",
-      "ability_plain": "Aspect of the Triumphant. Ohm no longer silences \u2014 it damages and gives Movement Speed to you and allies. Turn of Fate only procs on your next ability hit. You no longer bestow kills to allies; each god kill gives permanent Cooldown Rate. That is the cheese: you want kills and assists that finish, then spam more because every takedown makes every button faster forever. Build CDR shells (Valor, Genji, Alchemist) and play for the permanent haste snowball.",
-      "playstyle": "Selflessness into Breastplate of Valor and Genji \u2014 cooldown and prots. Alchemist and Kinetic for poke lanes. Isolation and Binding to lock people so you can secure the kill credit. Don\u2019t gift the last hit away \u2014 this aspect wants YOUR kills for the permanent CDR. Skills 4 > 1 > 3 > 2.",
-      "starter_why": "Selflessness \u2014 Support income into the CDR/prot shell.",
-      "relics_why": "Beads and Aegis \u2014 classic Support while you stack permanent haste.",
+      "aspect": null,
+      "patch": "OB48",
+      "patch_label": "OB48 \u00b7 Sleeping Giant",
+      "headline": "Sleepy lockdown Support",
+      "tagline": "New Classic. Die into a nap, yawn to mesmerize, then uppercut the dive off your Carry.",
+      "hook_label": "New god \u00b7 Sleepy second life",
+      "ability_plain": "Kumbhakarna is the new Classic Support. Sleepy: when you would die you fall asleep instead \u2014 if you survive the nap you wake with a chunk of health and mana. Throw Back dashes into the first enemy and can yeet minions through the wave. Groggy Strike roots after a windup. Mighty Yawn mesmerizes nearby gods (they wake early if damaged, then take a slow and attack-speed cut). You can Yawn while asleep. Epic Uppercut dashes, uppercuts the first god, then knocks back the landing zone. You\u2019re a peel tank: nap, yawn the assassin, uppercut the clump.",
+      "playstyle": "Selflessness into Thebes. Genji and Alchemist for magical poke. Isolation and Binding so yawned targets stay stuck. Wyrmskin when the ADC is the problem. Save Beads for the real dive; your passive is the panic button. Level ult, then Throw Back, then Yawn, then Groggy. Skills 4 > 1 > 2 > 3.",
+      "starter_why": "Selflessness \u2014 Support gold and shared sustain for the new tank.",
+      "relics_why": "Beads and Aegis \u2014 classic Support peel while Sleepy covers the true death.",
       "item_why": [
         {
-          "match": "breastplate",
-          "why": "Physical prots + cooldown \u2014 stacks with the permanent Cooldown Rate you\u2019re farming."
+          "match": "thebes",
+          "why": "Assist stacks of Health and prots \u2014 you need a body for Sleepy naps and yawn channels."
         },
         {
           "match": "genji",
-          "why": "Magical prots + cooldown \u2014 same idea on the other side."
+          "why": "Magical protections and cooldown so Yawn and Uppercut come up every fight."
         },
         {
           "match": "alchemist",
-          "why": "Softer poke so you stay in fights long enough to snag kill credit."
-        },
-        {
-          "match": "kinetic",
-          "why": "Extra Support durability while you contest finishes."
+          "why": "Softer ability poke while you set roots and yawns in duo."
         },
         {
           "match": "isolation",
-          "why": "Slow stick so Ohm and marks turn into secured kills."
+          "why": "Slow stick after Yawn so they can\u2019t walk out of Uppercut."
         },
         {
           "match": "binding",
-          "why": "Prot shred on CC\u2019d targets \u2014 helps you claim the takedown that buys more CDR."
+          "why": "Prot shred on crowd-controlled targets \u2014 root or yawn into Binding feels nasty."
+        },
+        {
+          "match": "wyrmskin",
+          "why": "Physical shell when the enemy Carry is cooking your ADC."
         }
       ]
     },
     {
-      "id": "mulan-solo-mastery",
-      "god": "Hua Mulan",
-      "role": "Solo",
-      "aspect": null,
-      "patch": "CHEESE",
-      "patch_label": "Secret \u00b7 permanent STR / prots from mastery",
-      "headline": "Master abilities for permanent stats",
-      "tagline": "Mastered Spear Thrust, Grapple, and Cross Strike permanently grant Strength or Protections \u2014 live long and finish the mastery tracks.",
-      "hook_label": "Secret \u00b7 mastery \u2192 permanent Strength / Protections",
-      "ability_plain": "Base Hua Mulan. Each ability has Skilled / Adept / Mastered ranks. Mastering Spear Thrust permanently gains Strength. Mastering Grapple permanently gains Protections. Cross Strike mastery adds more permanent power fantasy. Most Jungle paths just burst and die. Solo is the cheese lane: stay alive, hit the mastery breakpoints, and walk out of laning with free permanent stats the enemy Solo never got.",
-      "playstyle": "Warrior's Axe into Shifter and Genji. Eye of the Storm for AS trades. Mantle of Discord for tenacity in the brawl. Doublet and Draconic to finish the shell. Prioritize landing the abilities that finish mastery \u2014 don\u2019t waste the game as Skilled-only. Skills 4 > 3 > 1 > 2. Short deaths; long mastery.",
-      "starter_why": "Warrior's Axe \u2014 Solo pressure while you grind mastery ranks.",
-      "relics_why": "Beads and Aegis \u2014 dying resets your tempo; mastery needs uptime.",
+      "id": "kumbha-rude-awakening-mid",
+      "god": "Kumbhakarna",
+      "role": "Mid",
+      "aspect": "Aspect of the Rude Awakening",
+      "patch": "OB48",
+      "patch_label": "OB48 \u00b7 Sleeping Giant",
+      "headline": "Rude Awakening Mid",
+      "tagline": "Yawn deals damage and spreads; Groggy hits harder without the root \u2014 sleepy mage bully.",
+      "hook_label": "New aspect \u00b7 damage yawn chain",
+      "ability_plain": "Aspect of the Rude Awakening flips the Support kit into a damage plan. Throw Back knocks gods back a short distance. Groggy Strike no longer roots but hits harder. Mighty Yawn no longer mesmerizes \u2014 it deals damage, then enemies yawn again shortly after and damage everyone around them. Sleepy and Epic Uppercut still give you the second life and the knock-up finisher. This Mid path is Book of Thoth into pen: you\u2019re a zone mage who chains yawns, not a Thebes peel bot.",
+      "playstyle": "Conduit \u2192 Thoth \u2192 Chronos\u2019 Pendant for yawn uptime. Desolation and Cosmic Horror for pen. Soul Reaver and Isolation to finish. Dash in with Throw Back, smash Groggy, drop Yawn for the bounce damage, ult when someone is already soft. Skills 4 > 1 > 2 > 3.",
+      "starter_why": "Conduit Gem \u2014 Mid starter into the Thoth bank for yawn damage.",
+      "relics_why": "Beads and Aegis \u2014 Mid peel; Sleepy is backup, not a plan to face-check every fight.",
       "item_why": [
         {
-          "match": "shifter",
-          "why": "Adaptive Solo item while you trade to finish mastery stacks."
+          "match": "thoth",
+          "why": "Intelligence bank so Yawn chain damage and Uppercut actually chunk."
         },
         {
-          "match": "genji",
-          "why": "Magical shell + cooldown so Grapple and Spear are up for mastery progress."
+          "match": "chronos",
+          "why": "Cooldown \u2014 more Yawns and Groggy smashes every rotate."
         },
         {
-          "match": "eye of the storm",
-          "why": "Attack speed after Cross Strike so you win the extended mastery fight."
+          "match": "desolation",
+          "why": "Flat pen so the aspect damage plan punches tanks."
         },
         {
-          "match": "discord",
-          "why": "Tenacity so CC doesn\u2019t delete you before Grapple mastery finishes."
+          "match": "cosmic",
+          "why": "More pen and burst after the yawn bounce lands."
         },
         {
-          "match": "doublet",
-          "why": "Extra bindings/prots shell \u2014 lives longer = more mastery uptime."
+          "match": "reaver",
+          "why": "Punishes high-HP targets once Uppercut and yawns have softened them."
         },
         {
-          "match": "draconic",
-          "why": "Physical answer late once permanent STR/prots are already online."
+          "match": "isolation",
+          "why": "Slow stick so the second yawn bounce hits the same clump."
+        }
+      ]
+    },
+    {
+      "id": "sol-conflagration-mid",
+      "god": "Sol",
+      "role": "Mid",
+      "aspect": "Aspect of Conflagration",
+      "patch": "OB48",
+      "patch_label": "OB48 \u00b7 Sleeping Giant",
+      "headline": "Conflagration rework Mid",
+      "tagline": "Radiance is a placeable field; Stellar Burst can bounce into it for a second boom.",
+      "hook_label": "Aspect rework \u00b7 Radiance + Burst combo",
+      "ability_plain": "OB48 reworks Aspect of Conflagration. Radiance now lasts 6 seconds and can be cast up to 8m away \u2014 it no longer grows extra radius from Passive Heat. If Stellar Burst fully expands while a Radiance field is on the map, a projectile flies to that field and Burst goes off again there (two fields = two projectiles). Disapparate no longer leaves a trail. You\u2019re playing field + burst combo Mid, not the old heat-radius plan.",
+      "playstyle": "Conduit into Magus and Thoth. Chronos keeps Radiance and Burst ready. Desolation and Cosmic for pen. Isolation to hold people on the field. Drop Radiance on the wave or fight, expand Stellar Burst so it snaps to the field for the second boom. Skills 4 > 1 > 3 > 2.",
+      "starter_why": "Conduit Gem \u2014 Mid opener into the Magus/Thoth Conflagration core.",
+      "relics_why": "Beads and Aegis \u2014 you need to finish the Burst expand; dying mid-combo wastes the rework.",
+      "item_why": [
+        {
+          "match": "magus",
+          "why": "Magical shred so Radiance and the double Burst actually melt."
+        },
+        {
+          "match": "thoth",
+          "why": "Intelligence bank for both Burst explosions."
+        },
+        {
+          "match": "chronos",
+          "why": "Cooldown so Radiance fields are up for every Burst combo."
+        },
+        {
+          "match": "desolation",
+          "why": "Flat pen on the mage nuke plan."
+        },
+        {
+          "match": "cosmic",
+          "why": "More pen and burst when the second boom lands."
+        },
+        {
+          "match": "isolation",
+          "why": "Slow so enemies stay on the Radiance field for the snap Burst."
+        }
+      ]
+    },
+    {
+      "id": "nox-mid-ob48",
+      "god": "Nox",
+      "role": "Mid",
+      "aspect": null,
+      "patch": "OB48",
+      "patch_label": "OB48 \u00b7 Sleeping Giant",
+      "headline": "Faster Siphon Mid",
+      "tagline": "Siphon hits harder and comes out quicker; Night Terror initial scaling up \u2014 same candle Mid, sharper buttons.",
+      "hook_label": "Patch buff \u00b7 Siphon / Terror",
+      "ability_plain": "Base Nox Mid got real help in OB48. Siphon Darkness Intelligence scaling went 90% \u2192 100% and the activation delay dropped 0.7s \u2192 0.4s (cancel now respects CC immunity). Night Terror initial hit INT scaling 40% \u2192 50%. Shadow Lock DoT numbers were shuffled (slightly fewer ticks, a bit more per tick). Same candle Mid fantasy \u2014 lock, silence, ult \u2014 just snappier and meaner on the big buttons.",
+      "playstyle": "Conduit \u2192 Thoth \u2192 Chronos. Desolation and Cosmic for pen. Soul Reaver / Soul Gem to finish. Fight after a couple candles. Lock \u2192 faster Siphon \u2192 Night Terror. Skills 4 > 1 > 2 > 3. Beads and Aegis as usual.",
+      "starter_why": "Conduit Gem \u2014 Mid starter into candle Intelligence.",
+      "relics_why": "Beads and Aegis \u2014 live through Lock long enough to land the faster Siphon and Terror.",
+      "item_why": [
+        {
+          "match": "thoth",
+          "why": "Intelligence bank \u2014 Siphon\u2019s new 100% INT scaling loves this."
+        },
+        {
+          "match": "chronos",
+          "why": "Cooldown so Lock and Siphon are ready every rotate."
+        },
+        {
+          "match": "desolation",
+          "why": "Flat pen for Lock ticks and the stronger Terror opener."
+        },
+        {
+          "match": "cosmic",
+          "why": "More pen and burst after the silence lands."
+        },
+        {
+          "match": "reaver",
+          "why": "Punishes health bars after DoTs soften them."
+        },
+        {
+          "match": "soul gem",
+          "why": "Sustain and ability proc while you chain Lock into Siphon."
+        }
+      ]
+    },
+    {
+      "id": "cupid-love-support",
+      "god": "Cupid",
+      "role": "Support",
+      "aspect": "Aspect of Love",
+      "patch": "OB48",
+      "patch_label": "OB48 \u00b7 Sleeping Giant",
+      "headline": "Love heal Support",
+      "tagline": "Aspect of Love dropped the damage stacks and doubled healing \u2014 full Heart Bomb heals, enchanter path.",
+      "hook_label": "Patch buff \u00b7 Aspect of Love heals",
+      "ability_plain": "Aspect of Love no longer grants increased damage per Lovestruck stack \u2014 healing per stack went 2% \u2192 4%. Heart Bomb\u2019s initial heal is now full healing (was half). This is the enchanter Support read: stack Love for heals, bomb allies for real restore, peel with Thebes and Asclepius. You\u2019re not the crit Carry on this aspect anymore.",
+      "playstyle": "Selflessness into Lotus Sickle and Thebes. Phoenix for the panic shield. Transcendence / Midgardian / Asclepius for the heal shell. Sit on your Carry, stack Love, Heart Bomb when they take a spike. Skills 4 > 1 > 2 > 3.",
+      "starter_why": "Selflessness \u2014 Support income into the heal shell.",
+      "relics_why": "Beads and Aegis \u2014 live long enough for Love stacks and Heart Bomb to matter.",
+      "item_why": [
+        {
+          "match": "sickle",
+          "why": "Heal/share Support toy that rides the stronger Love healing."
+        },
+        {
+          "match": "thebes",
+          "why": "Assist HP/prot stacks while you body-block for Heart Bomb windows."
+        },
+        {
+          "match": "phoenix",
+          "why": "Panic Support active when the dive is already on your Carry."
+        },
+        {
+          "match": "transcendence",
+          "why": "Mana and power so you can keep stacking Love and bombing."
+        },
+        {
+          "match": "midgardian",
+          "why": "Slow people who auto your Carry during the heal window."
+        },
+        {
+          "match": "asclepius",
+          "why": "Heal amp \u2014 the whole point of the Love buff this patch."
         }
       ]
     }
   ],
-  "current_patch": "OB47",
-  "current_patch_title": "The Night Update",
+  "current_patch": "OB48",
+  "current_patch_title": "Sleeping Giant Update",
   "overview": {
-    "headline": "Secret kit \u2192 item cheeses (new slate)",
-    "summary": "Totally new Featured set \u2014 no Bellona/Charon/Nemesis/Ymir leftovers. Permanent Chronos INT, Chaac Rain Dampening, Poseidon Trident BAD, Ganesha permanent CDR, Mulan mastery stats.",
-    "disclaimer": "Guided cheese from kit text. Try them; keep what feels real in-game.",
+    "headline": "OB48 \u00b7 Sleeping Giant Update",
+    "summary": "Kumbhakarna joins as a new Classic, Sol\u2019s Conflagration aspect got a real rework, and Nox / Love Cupid / Baron got sharper tools. Contagion and Kinetic were trimmed. Tap a chip for the short version.",
+    "disclaimer": "Early reads from the OB48 notes and our build model \u2014 ranked inspiration refresh is blocked (tracker 403), so ladder copy is still thin. Featured paths are guided ideas.",
     "gods": [
       {
-        "name": "Chronos",
+        "name": "Kumbhakarna",
+        "role": "Support / Mid",
+        "lean": "up",
+        "why": "Brand new Classic. Sleepy second life, yawn mesmerize (or damage on Rude Awakening), Epic Uppercut knock-up. Expect to see him everywhere while people learn the nap."
+      },
+      {
+        "name": "Sol",
+        "role": "Mid (Conflagration)",
+        "lean": "up",
+        "why": "Conflagration rework: placeable Radiance fields and Stellar Burst that can snap into those fields for a second explosion. Feels like a different aspect."
+      },
+      {
+        "name": "Nox",
         "role": "Mid",
         "lean": "up",
-        "why": "Time Lord stacks permanent Intelligence. Accelerate and Time Rift also grow forever. Play for the long bank."
+        "why": "Siphon scales harder and activates faster; Night Terror\u2019s opener scales more. Same candle Mid \u2014 snappier silence into ult."
       },
       {
-        "name": "Chaac",
-        "role": "Solo",
+        "name": "Cupid",
+        "role": "Support (Love)",
         "lean": "up",
-        "why": "Rain Dance heals and provides Dampening. Fight in your rain; flex Alchemist/Bulwark into heavy CC."
+        "why": "Aspect of Love dropped damage stacks and doubled heal stacks; Heart Bomb initial heal is full. Real enchanter path."
       },
       {
-        "name": "Poseidon",
-        "role": "Mid (Trident)",
+        "name": "Baron Samedi",
+        "role": "Mid",
         "lean": "up",
-        "why": "Aspect of the Trident makes abilities deal extra Basic Attack damage. Mage core with a hybrid AS flex."
+        "why": "Vivid Gaze debuff lasts longer and scales harder with protections. Stickier setup mage."
       },
       {
-        "name": "Ganesha",
-        "role": "Support (Triumphant)",
+        "name": "Cerberus",
+        "role": "Support (Souls)",
         "lean": "up",
-        "why": "Each god kill grants permanent Cooldown Rate. Take finishes \u2014 your buttons get faster all game."
+        "why": "Aspect of Souls Ghastly Breath now has displacement immunity \u2014 harder to interrupt the breath."
       },
       {
-        "name": "Hua Mulan",
-        "role": "Solo",
-        "lean": "up",
-        "why": "Mastered abilities permanently grant Strength or Protections. Solo lane is where you live long enough to finish the tracks."
+        "name": "Izanami",
+        "role": "Carry (Sickle)",
+        "lean": "down",
+        "why": "Sickle root smaller, Fade Away lost MS, Dark Portal softer, base AS/AD trimmed. Still playable \u2014 less free than launch."
+      },
+      {
+        "name": "Da Ji",
+        "role": "Jungle",
+        "lean": "down",
+        "why": "Base One Thousand Cuts lost Strength scaling and mitigation. Aspect attack-item procs got a correctness buff, but base is softer."
+      },
+      {
+        "name": "Ix Chel",
+        "role": "Mid",
+        "lean": "down",
+        "why": "Threads of Light costs more mana. Slightly greedier to spam."
       }
     ],
     "items": [
       {
-        "name": "Book of Thoth",
+        "name": "Soul Reaver",
         "lean": "up",
-        "why": "Chronos permanent INT and Poseidon\u2019s mage floor both want a real Intelligence bank."
+        "why": "Bonus damage from target item health now scales up with your item Intelligence. Mage finishers like it more."
       },
       {
-        "name": "Chronos' Pendant",
+        "name": "Qin\u2019s Blade",
         "lean": "up",
-        "why": "Cooldown for Poseidon Trident uptime and anyone stacking casts for permanent effects."
+        "why": "Bonus damage from target item health scales with your item Attack Damage and Strength. Auto carries lean in."
       },
       {
-        "name": "Breastplate of Valor / Genji's Guard",
-        "lean": "up",
-        "why": "CDR shells that stack with Ganesha Triumphant\u2019s permanent Cooldown Rate."
+        "name": "Contagion",
+        "lean": "down",
+        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine \u2014 less oppressive."
       },
       {
-        "name": "Alchemist Coat / Radiant Bulwark",
-        "lean": "up",
-        "why": "Dampening/tenacity flexes that ride Chaac\u2019s Rain Dance damp field."
-      },
-      {
-        "name": "Mantle Of Discord",
-        "lean": "up",
-        "why": "Tenacity on Mulan Solo so mastery fights don\u2019t end on the first stun."
+        "name": "Kinetic Cuirass",
+        "lean": "down",
+        "why": "Needs 4 hits for the bonus instead of 3. Slower payoff in short trades."
       }
     ]
   }

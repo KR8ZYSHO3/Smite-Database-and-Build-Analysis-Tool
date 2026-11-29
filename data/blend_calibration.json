@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:44:21.154106+00:00",
+  "generated_at": "2026-11-29T19:17:51.882731+00:00",
   "algorithm_version": "1.6.0",
   "ladder_n0": 100,
   "holdout_n": 49,
@@ -12,9 +12,9 @@
     "median_wr": 0.5,
     "high_wr_n": 29,
     "low_wr_n": 19,
-    "high_wr_mean_affinity": -0.0228,
-    "low_wr_mean_affinity": -0.0367,
-    "gap": 0.014
+    "high_wr_mean_affinity": -0.0232,
+    "low_wr_mean_affinity": -0.0361,
+    "gap": 0.0129
   },
   "locked_mean_holdout_hit_rate": 0.1,
   "unlocked_mean_holdout_hit_rate": 0.28,

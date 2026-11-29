@@ -3561,7 +3561,7 @@
           "role": "Carry",
           "tier": "A",
           "rank": 4,
-          "model_score": 65.35853150215462,
+          "model_score": 65.15152710163642,
           "damage_type": "Physical",
           "pantheon": "Chinese",
           "scaling": "Hybrid",
@@ -4347,7 +4347,7 @@
               "eval": "python -m smite2db.eval_builds"
             }
           },
-          "why": "Hou Yi \u00b7 Carry \u00b7 archetype \u00abpower_adc\u00bb (STR / physical). Kit effects: big ult spike, hard crowd control, dash / leap engage, lots of CC, long cooldowns, burst combos. Tags: gap_close, hard_cc, high_cc, long_cd, ult_nuke. Style burst 57%/dps 43%; patch rising (net +2.3, r5 +2.4). Patch axes (r5): cooldown +1.9, damage +1.6, general -0.7. Scale STR 48% / INT 54%. Path: Tyrfing (Carry path fit for kit profile); Devourer's Gauntlet (lifesteal stacking); Odysseus' Bow (Carry path fit for kit profile). Pen: Devourer's Gauntlet, Pendulum Blade. Actives 1/2 \u00b7 pen \u2248 10. Soft high-SR inspiration on 5 item(s) (tracker.gg \u2014 not a meta copy).",
+          "why": "Hou Yi \u00b7 Carry \u00b7 archetype \u00abpower_adc\u00bb (STR / physical). Kit effects: big ult spike, hard crowd control, dash / leap engage, lots of CC, long cooldowns, burst combos. Tags: gap_close, hard_cc, high_cc, long_cd, ult_nuke. Style burst 57%/dps 43%; patch rising (net +2.2, r5 +2.4). Patch axes (r5): cooldown +1.9, damage +1.6, general -0.7. Scale STR 48% / INT 54%. Path: Tyrfing (Carry path fit for kit profile); Devourer's Gauntlet (lifesteal stacking); Odysseus' Bow (Carry path fit for kit profile). Pen: Devourer's Gauntlet, Pendulum Blade. Actives 1/2 \u00b7 pen \u2248 10. Soft high-SR inspiration on 5 item(s) (tracker.gg \u2014 not a meta copy).",
           "confidence": "medium",
           "confidence_card": {
             "confidence": "medium",
@@ -20233,7 +20233,7 @@
           "is_aspect": true,
           "aspect_name": "Aspect of Calamity",
           "aspect_description": "Geb's attacks are ranged, travel slowly, and pierce with damage falloff. Shockwave deals circular damage, Crits, triggers on-hits, and grants Attack Speed on god hit. Stone Shield is self-only and buffs attack damage. Cataclysm causes Knockback rather than a Stun. -7.5% Base Health, -5% Base Protections.",
-          "aspect_id": 1096,
+          "aspect_id": 1177,
           "patch_trajectory": "stable",
           "avg_str_scaling": 0,
           "avg_int_scaling": 36.3,
@@ -21165,7 +21165,7 @@
           "is_aspect": true,
           "aspect_name": "Aspect of Unbound Destruction",
           "aspect_description": "Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage & heal her. Incense doesn't stun or proc Rupture but knocks back & applies Rupture. Destruction doesn't damage, prevent death, or give immunities but gives stats, has a lower cooldown, resets cooldown on Mark kills, makes her Basics apply 2 Rupture stacks & pierce.",
-          "aspect_id": 1066,
+          "aspect_id": 1147,
           "patch_trajectory": "volatile",
           "avg_str_scaling": 54.5,
           "avg_int_scaling": 17.1,
@@ -21916,7 +21916,7 @@
               "eval": "python -m smite2db.eval_builds"
             }
           },
-          "why": "Kali \u00b7 Carry \u00b7 archetype \u00abcrit_adc\u00bb (STR / physical). ASPECT \u00abAspect of Unbound Destruction\u00bb. Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage & heal her. Incense doesn't stun or proc Rupture but knocks back & applie Kit effects: protection shred, basic-attack kit, attack-speed steroid, self heal / drain, heavy healing, execute / threshold. Tags: aa, anti_cc, as_steroid, burst, execute, gap_close, hard_cc, heal. Style burst 40%/dps 85%; patch volatile (net -2.2, r5 +0.0). Patch axes (r5): damage -2.1, general -0.0, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Carry path fit for kit profile); Qin's Blade (Carry path fit for kit profile); The Reaper (penetration required for damage role). Pen: The Reaper. Actives 0/2 \u00b7 pen \u2248 10. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
+          "why": "Kali \u00b7 Carry \u00b7 archetype \u00abcrit_adc\u00bb (STR / physical). ASPECT \u00abAspect of Unbound Destruction\u00bb. Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage & heal her. Incense doesn't stun or proc Rupture but knocks back & applie Kit effects: protection shred, basic-attack kit, attack-speed steroid, self heal / drain, heavy healing, execute / threshold. Tags: aa, anti_cc, as_steroid, burst, execute, gap_close, hard_cc, heal. Style burst 40%/dps 85%; patch volatile (net -2.0, r5 +0.0). Patch axes (r5): damage -2.1, general +0.1, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Carry path fit for kit profile); Qin's Blade (Carry path fit for kit profile); The Reaper (penetration required for damage role). Pen: The Reaper. Actives 0/2 \u00b7 pen \u2248 10. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
           "confidence": "low",
           "confidence_card": {
             "confidence": "low",
@@ -22089,7 +22089,7 @@
           "is_aspect": true,
           "aspect_name": "Aspect of Mangetsu",
           "aspect_description": "When gaining Shingetsu Ranged Attack, they become Mangetsu Ranged Attacks instead. Dark Moon Shuriken no longer sticks to gods. Piercing Moonlight hits each target only once for major damage in an AoE, before returning to his casting location.",
-          "aspect_id": 1037,
+          "aspect_id": 1118,
           "patch_trajectory": "stable",
           "avg_str_scaling": 157.1,
           "avg_int_scaling": 112.5,
@@ -28352,7 +28352,7 @@
           "role": "Mid",
           "tier": "A",
           "rank": 6,
-          "model_score": 64.77769901041137,
+          "model_score": 64.97974647425025,
           "damage_type": "Magical",
           "pantheon": "Maya",
           "scaling": "Intelligence",
@@ -29158,7 +29158,7 @@
               "eval": "python -m smite2db.eval_builds"
             }
           },
-          "why": "Kukulkan \u00b7 Mid \u00b7 archetype \u00abmana_mage\u00bb (INT / magical). Kit effects: big ult spike, mana \u2192 power passive, pet / deployable, dash / leap engage, CC immunity in kit, lots of CC. Tags: anti_cc, burst, dot, gap_close, high_cc, long_cd, mana_stack, pet_zone. Style burst 66%/dps 34%; patch stable (net +0.5, r5 +0.0). Patch axes (r5): general +0.0. Scale STR 0% / INT 85%. Path: Book of Thoth (mana stack \u2192 power scaling); Chronos' Pendant (CDR core for spam / channel kits); The Cosmic Horror (penetration required for damage role). Pen: Book of Thoth, The Cosmic Horror, Spear of Desolation. Actives 0/2 \u00b7 pen \u2248 20. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
+          "why": "Kukulkan \u00b7 Mid \u00b7 archetype \u00abmana_mage\u00bb (INT / magical). Kit effects: big ult spike, mana \u2192 power passive, pet / deployable, dash / leap engage, CC immunity in kit, lots of CC. Tags: anti_cc, burst, dot, gap_close, high_cc, long_cd, mana_stack, pet_zone. Style burst 66%/dps 34%; patch stable (net +0.6, r5 +0.0). Patch axes (r5): general +0.0. Scale STR 0% / INT 85%. Path: Book of Thoth (mana stack \u2192 power scaling); Chronos' Pendant (CDR core for spam / channel kits); The Cosmic Horror (penetration required for damage role). Pen: Book of Thoth, The Cosmic Horror, Spear of Desolation. Actives 0/2 \u00b7 pen \u2248 20. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
           "confidence": "low",
           "confidence_card": {
             "confidence": "low",
@@ -51432,10 +51432,947 @@
           }
         },
         {
-          "god": "Mordred",
+          "god": "Awilix",
           "role": "Jungle",
           "tier": "S",
           "rank": 3,
+          "model_score": 59.84325918117626,
+          "damage_type": "Physical",
+          "pantheon": "Maya",
+          "scaling": "Strength",
+          "archetype": "burst_assassin",
+          "kit_tags": [
+            "as_steroid",
+            "gap_close",
+            "hard_cc",
+            "high_cc",
+            "long_cd",
+            "mobile",
+            "pet_zone",
+            "sustained",
+            "utility"
+          ],
+          "kit_effects": [
+            "attack-speed steroid",
+            "pet / deployable",
+            "hard crowd control",
+            "dash / leap engage",
+            "lots of CC",
+            "high mobility",
+            "sustained DPS",
+            "long cooldowns"
+          ],
+          "kit_effect_scores": {
+            "as_steroid": 1.0,
+            "pet_zone": 1.0,
+            "hard_cc": 1.0,
+            "high_cc": 0.9,
+            "mobile": 0.9,
+            "gap_close": 1.0,
+            "sustained": 0.85,
+            "long_cd": 0.7,
+            "zone": 0.65
+          },
+          "is_aspect": false,
+          "aspect_name": null,
+          "aspect_description": null,
+          "aspect_id": null,
+          "patch_trajectory": "stable",
+          "avg_str_scaling": 64.0,
+          "avg_int_scaling": 0,
+          "starter": {
+            "name": "Bumba's Cudgel",
+            "score": 44.8,
+            "cost": 650,
+            "type": "Starter",
+            "slot": "power",
+            "momentum": 0.49,
+            "ladder_tier": null,
+            "ladder_rank": null,
+            "ladder_score": null,
+            "stats": {
+              "hp": 75.0,
+              "mp": 50.0
+            },
+            "pen": 0,
+            "damp": 0,
+            "plat": 0,
+            "ten": 0,
+            "effect": "Adaptive Stat: +15 Strength or +25 Intelligence (based on highest item stat).\nAbility Used: Buff next Attack within 8s.\n*+20 True Damage (+1 Per Level) to enemies within 1.92m of t",
+            "is_active": false,
+            "score_breakdown": {
+              "ladder": 0.0,
+              "momentum": 5.26,
+              "cost": 4,
+              "active_tax": 0.0
+            },
+            "why": "Jungle starter \u2014 clear / camp sustain"
+          },
+          "items": [
+            {
+              "name": "Jotunn's Revenge",
+              "score": 370.6,
+              "cost": 2400,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 0.26,
+              "ladder_tier": "B",
+              "ladder_rank": 44,
+              "ladder_score": 39.4,
+              "stats": {
+                "pen": 5.0,
+                "str": 35.0,
+                "cdr": 25.0,
+                "mp": 250.0
+              },
+              "pen": 5.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "God Kill or Assist:\n*-1s Cooldown for Non-Ultimate Abilities\n*-5s Cooldown for Ultimate Abilities",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 17.08,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 4.02,
+                "momentum": 0.91,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; high-SR role opener",
+              "inspired": true
+            },
+            {
+              "name": "Pendulum Blade",
+              "score": 243.1,
+              "cost": 2750,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": -0.15,
+              "ladder_tier": "B",
+              "ladder_rank": 51,
+              "ladder_score": 34.3,
+              "stats": {
+                "pen": 10.0,
+                "str": 30.0,
+                "cdr": 10.0
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "On Use: -4s Ability Cooldowns.\nCooldown: 40s\nYou can own up to 3 active items at once",
+              "is_active": true,
+              "score_breakdown": {
+                "ladder": 15.69,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 0.75,
+                "momentum": -6.25,
+                "cost": 10,
+                "active_tax": -16.0
+              },
+              "why": "penetration required for damage role"
+            },
+            {
+              "name": "Hydra's Lament",
+              "score": 267.7,
+              "cost": 2450,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 0.01,
+              "ladder_tier": "B",
+              "ladder_rank": 76,
+              "ladder_score": 27.6,
+              "stats": {
+                "str": 45.0,
+                "cdr": 10.0,
+                "mp": 200.0,
+                "mpr": 4.0
+              },
+              "pen": 0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Ability Used: Bonus Damage on your next successful Attack.\n*+30% for Melee or +20% for Ranged\nBuff lasts 8s.",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 13.83,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 3.54,
+                "momentum": 0.06,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; win-aff +0.06",
+              "inspired": true
+            },
+            {
+              "name": "The Reaper",
+              "score": 235.9,
+              "cost": 2600,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": -0.25,
+              "ladder_tier": "B",
+              "ladder_rank": 54,
+              "ladder_score": 33.0,
+              "stats": {
+                "pen": 10.0,
+                "str": 45.0,
+                "ls": 7.5
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Kill a God:\n*Heal +15% of Slain God's Max Health\n*Assist a God: Heal +7.5% of Slain God's Max Health\nDuring Moonlight Phase:\n*Heal +15% of Slain God's Max Health, on Kill or Assist",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 15.34,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 1.92,
+                "momentum": -5.58,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "penetration required for damage role; inspired: high-SR Jungle staple",
+              "inspired": true
+            },
+            {
+              "name": "Damaru",
+              "score": 392.8,
+              "cost": 2500,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 4.51,
+              "ladder_tier": "S",
+              "ladder_rank": 4,
+              "ladder_score": 75.1,
+              "stats": {
+                "cdr": 10.0,
+                "echo": 20.0,
+                "mpr": 5.0
+              },
+              "pen": 0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Adaptive Stat:  +35 Strength or +50 Intelligence (based on highest item stat).\nEach time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm\n*Each Stack of Rhythm gives ",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 40.0,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "momentum": 32.73,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "Jungle path fit for kit profile"
+            },
+            {
+              "name": "The Crusher",
+              "score": 304.8,
+              "cost": 2750,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": 0.93,
+              "ladder_tier": "A",
+              "ladder_rank": 34,
+              "ladder_score": 47.6,
+              "stats": {
+                "pen": 10.0,
+                "str": 55.0
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Ability Hit: +Physical Damage.\n*Damage = 35% of your Strength\n*Damage is dealt over 1s\n*Subsequent hits on the same target deal 33% bonus Damage, over 3s.",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 35.59,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 3.28,
+                "momentum": 4.62,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "penetration required for damage role; inspired: high-SR Jungle staple; win-aff +0.10",
+              "inspired": true
+            }
+          ],
+          "full_path": [
+            {
+              "name": "Jotunn's Revenge",
+              "score": 370.6,
+              "cost": 2400,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 0.26,
+              "ladder_tier": "B",
+              "ladder_rank": 44,
+              "ladder_score": 39.4,
+              "stats": {
+                "pen": 5.0,
+                "str": 35.0,
+                "cdr": 25.0,
+                "mp": 250.0
+              },
+              "pen": 5.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "God Kill or Assist:\n*-1s Cooldown for Non-Ultimate Abilities\n*-5s Cooldown for Ultimate Abilities",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 17.08,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 4.02,
+                "momentum": 0.91,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; high-SR role opener",
+              "inspired": true
+            },
+            {
+              "name": "Pendulum Blade",
+              "score": 243.1,
+              "cost": 2750,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": -0.15,
+              "ladder_tier": "B",
+              "ladder_rank": 51,
+              "ladder_score": 34.3,
+              "stats": {
+                "pen": 10.0,
+                "str": 30.0,
+                "cdr": 10.0
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "On Use: -4s Ability Cooldowns.\nCooldown: 40s\nYou can own up to 3 active items at once",
+              "is_active": true,
+              "score_breakdown": {
+                "ladder": 15.69,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 0.75,
+                "momentum": -6.25,
+                "cost": 10,
+                "active_tax": -16.0
+              },
+              "why": "penetration required for damage role"
+            },
+            {
+              "name": "Hydra's Lament",
+              "score": 267.7,
+              "cost": 2450,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 0.01,
+              "ladder_tier": "B",
+              "ladder_rank": 76,
+              "ladder_score": 27.6,
+              "stats": {
+                "str": 45.0,
+                "cdr": 10.0,
+                "mp": 200.0,
+                "mpr": 4.0
+              },
+              "pen": 0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Ability Used: Bonus Damage on your next successful Attack.\n*+30% for Melee or +20% for Ranged\nBuff lasts 8s.",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 13.83,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 3.54,
+                "momentum": 0.06,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; win-aff +0.06",
+              "inspired": true
+            },
+            {
+              "name": "The Reaper",
+              "score": 235.9,
+              "cost": 2600,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": -0.25,
+              "ladder_tier": "B",
+              "ladder_rank": 54,
+              "ladder_score": 33.0,
+              "stats": {
+                "pen": 10.0,
+                "str": 45.0,
+                "ls": 7.5
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Kill a God:\n*Heal +15% of Slain God's Max Health\n*Assist a God: Heal +7.5% of Slain God's Max Health\nDuring Moonlight Phase:\n*Heal +15% of Slain God's Max Health, on Kill or Assist",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 15.34,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 1.92,
+                "momentum": -5.58,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "penetration required for damage role; inspired: high-SR Jungle staple",
+              "inspired": true
+            },
+            {
+              "name": "Damaru",
+              "score": 392.8,
+              "cost": 2500,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 4.51,
+              "ladder_tier": "S",
+              "ladder_rank": 4,
+              "ladder_score": 75.1,
+              "stats": {
+                "cdr": 10.0,
+                "echo": 20.0,
+                "mpr": 5.0
+              },
+              "pen": 0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Adaptive Stat:  +35 Strength or +50 Intelligence (based on highest item stat).\nEach time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm\n*Each Stack of Rhythm gives ",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 40.0,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "momentum": 32.73,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "Jungle path fit for kit profile"
+            },
+            {
+              "name": "The Crusher",
+              "score": 304.8,
+              "cost": 2750,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": 0.93,
+              "ladder_tier": "A",
+              "ladder_rank": 34,
+              "ladder_score": 47.6,
+              "stats": {
+                "pen": 10.0,
+                "str": 55.0
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Ability Hit: +Physical Damage.\n*Damage = 35% of your Strength\n*Damage is dealt over 1s\n*Subsequent hits on the same target deal 33% bonus Damage, over 3s.",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 35.59,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 3.28,
+                "momentum": 4.62,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "penetration required for damage role; inspired: high-SR Jungle staple; win-aff +0.10",
+              "inspired": true
+            }
+          ],
+          "inventory_slots": 7,
+          "cores": [
+            {
+              "name": "Jotunn's Revenge",
+              "score": 370.6,
+              "cost": 2400,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 0.26,
+              "ladder_tier": "B",
+              "ladder_rank": 44,
+              "ladder_score": 39.4,
+              "stats": {
+                "pen": 5.0,
+                "str": 35.0,
+                "cdr": 25.0,
+                "mp": 250.0
+              },
+              "pen": 5.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "God Kill or Assist:\n*-1s Cooldown for Non-Ultimate Abilities\n*-5s Cooldown for Ultimate Abilities",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 17.08,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 4.02,
+                "momentum": 0.91,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; high-SR role opener",
+              "inspired": true
+            },
+            {
+              "name": "Pendulum Blade",
+              "score": 243.1,
+              "cost": 2750,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": -0.15,
+              "ladder_tier": "B",
+              "ladder_rank": 51,
+              "ladder_score": 34.3,
+              "stats": {
+                "pen": 10.0,
+                "str": 30.0,
+                "cdr": 10.0
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "On Use: -4s Ability Cooldowns.\nCooldown: 40s\nYou can own up to 3 active items at once",
+              "is_active": true,
+              "score_breakdown": {
+                "ladder": 15.69,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 0.75,
+                "momentum": -6.25,
+                "cost": 10,
+                "active_tax": -16.0
+              },
+              "why": "penetration required for damage role"
+            },
+            {
+              "name": "Hydra's Lament",
+              "score": 267.7,
+              "cost": 2450,
+              "type": "Offensive",
+              "slot": "power",
+              "momentum": 0.01,
+              "ladder_tier": "B",
+              "ladder_rank": 76,
+              "ladder_score": 27.6,
+              "stats": {
+                "str": 45.0,
+                "cdr": 10.0,
+                "mp": 200.0,
+                "mpr": 4.0
+              },
+              "pen": 0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Ability Used: Bonus Damage on your next successful Attack.\n*+30% for Melee or +20% for Ranged\nBuff lasts 8s.",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 13.83,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 3.54,
+                "momentum": 0.06,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; win-aff +0.06",
+              "inspired": true
+            },
+            {
+              "name": "The Reaper",
+              "score": 235.9,
+              "cost": 2600,
+              "type": "Offensive",
+              "slot": "pen",
+              "momentum": -0.25,
+              "ladder_tier": "B",
+              "ladder_rank": 54,
+              "ladder_score": 33.0,
+              "stats": {
+                "pen": 10.0,
+                "str": 45.0,
+                "ls": 7.5
+              },
+              "pen": 10.0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "Kill a God:\n*Heal +15% of Slain God's Max Health\n*Assist a God: Heal +7.5% of Slain God's Max Health\nDuring Moonlight Phase:\n*Heal +15% of Slain God's Max Health, on Kill or Assist",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 15.34,
+                "ladder_weighted": 0.0,
+                "ladder_sample_w": 0.0,
+                "inspire": 1.92,
+                "momentum": -5.58,
+                "cost": 10,
+                "active_tax": 0.0
+              },
+              "why": "penetration required for damage role; inspired: high-SR Jungle staple",
+              "inspired": true
+            }
+          ],
+          "defense": [],
+          "relics": [
+            {
+              "name": "Blink Rune",
+              "score": 37.3,
+              "cost": 0,
+              "type": "Relic",
+              "slot": "power",
+              "momentum": -0.45,
+              "ladder_tier": null,
+              "ladder_rank": null,
+              "ladder_score": null,
+              "stats": {},
+              "pen": 0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "On Use: Teleport up to 5.6m.\nCannot be used for 3s after dealing or taking God damage.\nCan be used while casting.\nDamage or Kill a God within 4s of use: -30s Cooldown\nCooldown: 170",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 0.0,
+                "momentum": -4.56,
+                "cost": 0.0,
+                "active_tax": 0.0
+              }
+            },
+            {
+              "name": "Purification Beads",
+              "score": 32.7,
+              "cost": 0,
+              "type": "Relic",
+              "slot": "power",
+              "momentum": -0.89,
+              "ladder_tier": null,
+              "ladder_rank": null,
+              "ladder_score": null,
+              "stats": {},
+              "pen": 0,
+              "damp": 0,
+              "plat": 0,
+              "ten": 0,
+              "effect": "On Use: Immune to Crowd Control for 2s.\nCooldown: 150s",
+              "is_active": false,
+              "score_breakdown": {
+                "ladder": 0.0,
+                "momentum": -16.02,
+                "cost": 0.0,
+                "active_tax": 0.0
+              }
+            }
+          ],
+          "max_shop_actives": 3,
+          "hard_max_actives": 3,
+          "active_count": 1,
+          "pen_total": 35.0,
+          "min_build_pen": 20.0,
+          "algorithm": {
+            "version": "1.6.0",
+            "doc": "docs/BUILD_ALGORITHM.md",
+            "phases": [
+              {
+                "id": "P0_context",
+                "name": "Context",
+                "summary": "Kit bias, tags, effects, damage type, aspect, role profile"
+              },
+              {
+                "id": "P1_score_universe",
+                "name": "Score universe",
+                "summary": "Role base \u00d7 ladder \u00d7 patch for every T3 shop item"
+              },
+              {
+                "id": "P2_hard_gates",
+                "name": "Hard gates",
+                "summary": "Illegal items out: type, god-only, heal/LS, removed, aspect hard-bans, role toys"
+              },
+              {
+                "id": "P3_god_rescore",
+                "name": "God rescore",
+                "summary": "Kit affinity + signatures + sample-weighted ladder/inspire (capped)"
+              },
+              {
+                "id": "P4_archetype",
+                "name": "Archetype",
+                "summary": "Map kit \u00d7 role \u2192 slot recipe (burst_mage, crit_adc, \u2026)"
+              },
+              {
+                "id": "P5_assemble",
+                "name": "Assemble slots",
+                "summary": "Fill 6 slots; ranked cores = #1; flex = mild near-peer diversify"
+              },
+              {
+                "id": "P6_repair",
+                "name": "Structural repair",
+                "summary": "Pen floor, jungle openers, inject high-SR staples, actives, trim shells"
+              },
+              {
+                "id": "P7_buy_order",
+                "name": "Buy order",
+                "summary": "high-SR avg_slot \u2295 role spike phases (order = half the build)"
+              },
+              {
+                "id": "P8_explain",
+                "name": "Explain + gate",
+                "summary": "Why lines, inspired flags, quality checks"
+              }
+            ],
+            "priority": [
+              {
+                "rank": "1",
+                "layer": "hard_gates",
+                "rule": "Illegal items never appear"
+              },
+              {
+                "rank": "2",
+                "layer": "kit_identity",
+                "rule": "Hooks + stat elasticity amplify unique scaling; identity_lock beats staples"
+              },
+              {
+                "rank": "3",
+                "layer": "role_job",
+                "rule": "Role constraints (soft under lock); meta staples \u00d7 staple_soft_factor"
+              },
+              {
+                "rank": "4",
+                "layer": "buy_order",
+                "rule": "Spike timing before late % pen / luxury"
+              },
+              {
+                "rank": "5",
+                "layer": "ladder_patch",
+                "rule": "S/A momentum \u00d7 sample weight \u00d7 identity mute"
+              },
+              {
+                "rank": "6",
+                "layer": "high_sr_inspire",
+                "rule": "Flex only under lock; skip fighting staples; scaled by n"
+              },
+              {
+                "rank": "7",
+                "layer": "diversify",
+                "rule": "Shell/flex only \u2014 never scramble openers/pen"
+              }
+            ],
+            "role_spike_openers": {
+              "Mid": [
+                "Book of Thoth",
+                "Spear of Desolation",
+                "Chronos' Pendant",
+                "Doom Orb"
+              ],
+              "Carry": [
+                "Tyrfing",
+                "Devourer's Gauntlet",
+                "Transcendence",
+                "Lernaean Bow",
+                "The Executioner"
+              ],
+              "Jungle": [
+                "Jotunn's Revenge",
+                "Hydra's Lament",
+                "Transcendence",
+                "Heartseeker",
+                "Devourer's Gauntlet"
+              ],
+              "Solo": [
+                "Shifter's Shield",
+                "Genji's Guard",
+                "Breastplate of Valor",
+                "Runeforged Hammer"
+              ],
+              "Support": [
+                "Gauntlet of Thebes",
+                "Shifter's Shield",
+                "Stampede",
+                "Prophetic Cloak"
+              ]
+            },
+            "role_late_items": {
+              "Mid": [
+                "Obsidian Shard",
+                "Rod of Tahuti",
+                "Soul Reaver",
+                "Soul Gem"
+              ],
+              "Carry": [
+                "Titan's Bane",
+                "Deathbringer",
+                "Demon Blade"
+              ],
+              "Jungle": [
+                "Titan's Bane",
+                "Avatar's Parashu"
+              ],
+              "Solo": [
+                "Draconic Scale",
+                "Hussar's Wings"
+              ],
+              "Support": [
+                "Spectral Armor",
+                "Mantle Of Discord"
+              ]
+            },
+            "philosophy": "Kit payoff first (stat elasticity + identity hooks), role as constraints. Ladder/inspire weight scales with god\u00d7role n (n/n0); identity_strength mutes role staples and flex-only inspire under lock. Aspect hard-bans drop removed-mechanic families. Each build exports confidence + score_breakdown. Hard gates and soft pen floors always win \u2014 Obsidian/Titan are tank flex, not mandatory cores.",
+            "blend": {
+              "ladder_n0": 100,
+              "module": "smite2db.build_blend",
+              "eval": "python -m smite2db.eval_builds"
+            }
+          },
+          "why": "Awilix \u00b7 Jungle \u00b7 archetype \u00abburst_assassin\u00bb (STR / physical). Kit effects: attack-speed steroid, pet / deployable, hard crowd control, dash / leap engage, lots of CC, high mobility. Tags: as_steroid, gap_close, hard_cc, high_cc, long_cd, mobile, pet_zone, sustained. Style burst 23%/dps 77%; patch stable (net +0.0, r5 +0.0). Patch axes (r5): attack_speed +0.0, damage +0.0, general -0.0. Scale STR 64% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, Pendulum Blade, The Reaper, The Crusher. Actives 1/3 \u00b7 pen \u2248 35. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
+          "confidence": "low",
+          "confidence_card": {
+            "confidence": "low",
+            "confidence_score": 0.12,
+            "ladder_games": 0,
+            "ladder_weight": 0.0,
+            "kit_weight": 1.0,
+            "identity_lock": false,
+            "identity_hooks": [],
+            "aspect_hard_ban_hits": [],
+            "rationale": "0 god\u00d7role games \u2192 ladder weight 0.00; treat as kit/role theory until sample grows"
+          },
+          "score_breakdown": {
+            "kit": 105.7,
+            "role": 65.1,
+            "ladder": 0.0,
+            "inspire": 13.5,
+            "other": 234.0
+          },
+          "ladder_games": 0,
+          "ladder_weight": 0.0,
+          "identity_lock": false,
+          "identity_strength": 0.0,
+          "identity_hooks": [],
+          "skill_priority": "4 > 3 > 1 > 2",
+          "skill_order": "3/1/2/3/4/3/3/3/4/1/1/1/4/1/2/2/4/2/2/4",
+          "skill_order_list": [
+            3,
+            1,
+            2,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            4,
+            1,
+            2,
+            2,
+            4,
+            2,
+            2,
+            4
+          ],
+          "skill_max_order": [
+            3,
+            1,
+            2
+          ],
+          "skill_note": "Max 3 (Moonlight Charge) first; take ult at 5/9/13/17/20.",
+          "skill_names": {
+            "1": "Summon Suku",
+            "2": "Feather Step",
+            "3": "Moonlight Charge",
+            "4": "Gravity Surge"
+          },
+          "role_tier_scope": "role:Jungle",
+          "flex_chips": [
+            {
+              "id": "heal",
+              "label": "vs heals / sustain",
+              "short": "heal",
+              "why": "Healing reduction \u2014 stops Yogi's, Aphro, Hel, Cu sustain, lifesteal. Sundering relics apply 40% healing reduction.",
+              "in_path": false,
+              "path_items": [],
+              "suggest": [
+                "Divine Ruin",
+                "Brawler's Beat Stick"
+              ]
+            },
+            {
+              "id": "tanks_hp",
+              "label": "vs high HP / tanks",
+              "short": "tanks",
+              "why": "%HP, pen, and prot shred so fat targets take real damage.",
+              "in_path": false,
+              "path_items": [],
+              "suggest": [
+                "Soul Reaver",
+                "Ethereal Staff"
+              ]
+            },
+            {
+              "id": "cc_dive",
+              "label": "vs CC / dive",
+              "short": "CC",
+              "why": "Absorb or survive hard CC and all-ins.",
+              "in_path": false,
+              "path_items": [],
+              "suggest": [
+                "Magi's Cloak",
+                "Spirit Robe"
+              ]
+            },
+            {
+              "id": "physical",
+              "label": "vs physical damage",
+              "short": "phys",
+              "why": "Physical bulk into ADCs, hunters, physical junglers.",
+              "in_path": false,
+              "path_items": [],
+              "suggest": [
+                "Breastplate of Valor",
+                "Berserker's Shield"
+              ]
+            }
+          ],
+          "answer_flags": {
+            "heal": false,
+            "tanks_hp": false,
+            "cc_dive": false,
+            "physical": false
+          }
+        },
+        {
+          "god": "Mordred",
+          "role": "Jungle",
+          "tier": "A",
+          "rank": 4,
           "model_score": 59.6917687708014,
           "damage_type": "Physical",
           "pantheon": "Arthurian",
@@ -52325,943 +53262,6 @@
             "2": "Bloodrage",
             "3": "Severing Slice",
             "4": "Pursue the Weak"
-          },
-          "role_tier_scope": "role:Jungle",
-          "flex_chips": [
-            {
-              "id": "heal",
-              "label": "vs heals / sustain",
-              "short": "heal",
-              "why": "Healing reduction \u2014 stops Yogi's, Aphro, Hel, Cu sustain, lifesteal. Sundering relics apply 40% healing reduction.",
-              "in_path": false,
-              "path_items": [],
-              "suggest": [
-                "Divine Ruin",
-                "Brawler's Beat Stick"
-              ]
-            },
-            {
-              "id": "tanks_hp",
-              "label": "vs high HP / tanks",
-              "short": "tanks",
-              "why": "%HP, pen, and prot shred so fat targets take real damage.",
-              "in_path": false,
-              "path_items": [],
-              "suggest": [
-                "Soul Reaver",
-                "Ethereal Staff"
-              ]
-            },
-            {
-              "id": "cc_dive",
-              "label": "vs CC / dive",
-              "short": "CC",
-              "why": "Absorb or survive hard CC and all-ins.",
-              "in_path": false,
-              "path_items": [],
-              "suggest": [
-                "Magi's Cloak",
-                "Spirit Robe"
-              ]
-            },
-            {
-              "id": "physical",
-              "label": "vs physical damage",
-              "short": "phys",
-              "why": "Physical bulk into ADCs, hunters, physical junglers.",
-              "in_path": false,
-              "path_items": [],
-              "suggest": [
-                "Breastplate of Valor",
-                "Berserker's Shield"
-              ]
-            }
-          ],
-          "answer_flags": {
-            "heal": false,
-            "tanks_hp": false,
-            "cc_dive": false,
-            "physical": false
-          }
-        },
-        {
-          "god": "Awilix",
-          "role": "Jungle",
-          "tier": "A",
-          "rank": 4,
-          "model_score": 59.63625478065806,
-          "damage_type": "Physical",
-          "pantheon": "Maya",
-          "scaling": "Strength",
-          "archetype": "burst_assassin",
-          "kit_tags": [
-            "as_steroid",
-            "gap_close",
-            "hard_cc",
-            "high_cc",
-            "long_cd",
-            "mobile",
-            "pet_zone",
-            "sustained",
-            "utility"
-          ],
-          "kit_effects": [
-            "attack-speed steroid",
-            "pet / deployable",
-            "hard crowd control",
-            "dash / leap engage",
-            "lots of CC",
-            "high mobility",
-            "sustained DPS",
-            "long cooldowns"
-          ],
-          "kit_effect_scores": {
-            "as_steroid": 1.0,
-            "pet_zone": 1.0,
-            "hard_cc": 1.0,
-            "high_cc": 0.9,
-            "mobile": 0.9,
-            "gap_close": 1.0,
-            "sustained": 0.85,
-            "long_cd": 0.7,
-            "zone": 0.65
-          },
-          "is_aspect": false,
-          "aspect_name": null,
-          "aspect_description": null,
-          "aspect_id": null,
-          "patch_trajectory": "stable",
-          "avg_str_scaling": 64.0,
-          "avg_int_scaling": 0,
-          "starter": {
-            "name": "Bumba's Cudgel",
-            "score": 44.8,
-            "cost": 650,
-            "type": "Starter",
-            "slot": "power",
-            "momentum": 0.49,
-            "ladder_tier": null,
-            "ladder_rank": null,
-            "ladder_score": null,
-            "stats": {
-              "hp": 75.0,
-              "mp": 50.0
-            },
-            "pen": 0,
-            "damp": 0,
-            "plat": 0,
-            "ten": 0,
-            "effect": "Adaptive Stat: +15 Strength or +25 Intelligence (based on highest item stat).\nAbility Used: Buff next Attack within 8s.\n*+20 True Damage (+1 Per Level) to enemies within 1.92m of t",
-            "is_active": false,
-            "score_breakdown": {
-              "ladder": 0.0,
-              "momentum": 5.26,
-              "cost": 4,
-              "active_tax": 0.0
-            },
-            "why": "Jungle starter \u2014 clear / camp sustain"
-          },
-          "items": [
-            {
-              "name": "Jotunn's Revenge",
-              "score": 370.6,
-              "cost": 2400,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 0.26,
-              "ladder_tier": "B",
-              "ladder_rank": 44,
-              "ladder_score": 39.4,
-              "stats": {
-                "pen": 5.0,
-                "str": 35.0,
-                "cdr": 25.0,
-                "mp": 250.0
-              },
-              "pen": 5.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "God Kill or Assist:\n*-1s Cooldown for Non-Ultimate Abilities\n*-5s Cooldown for Ultimate Abilities",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 17.08,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 4.02,
-                "momentum": 0.91,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; high-SR role opener",
-              "inspired": true
-            },
-            {
-              "name": "Pendulum Blade",
-              "score": 243.1,
-              "cost": 2750,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": -0.15,
-              "ladder_tier": "B",
-              "ladder_rank": 51,
-              "ladder_score": 34.3,
-              "stats": {
-                "pen": 10.0,
-                "str": 30.0,
-                "cdr": 10.0
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "On Use: -4s Ability Cooldowns.\nCooldown: 40s\nYou can own up to 3 active items at once",
-              "is_active": true,
-              "score_breakdown": {
-                "ladder": 15.69,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 0.75,
-                "momentum": -6.25,
-                "cost": 10,
-                "active_tax": -16.0
-              },
-              "why": "penetration required for damage role"
-            },
-            {
-              "name": "Hydra's Lament",
-              "score": 267.7,
-              "cost": 2450,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 0.01,
-              "ladder_tier": "B",
-              "ladder_rank": 76,
-              "ladder_score": 27.6,
-              "stats": {
-                "str": 45.0,
-                "cdr": 10.0,
-                "mp": 200.0,
-                "mpr": 4.0
-              },
-              "pen": 0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Ability Used: Bonus Damage on your next successful Attack.\n*+30% for Melee or +20% for Ranged\nBuff lasts 8s.",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 13.83,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 3.54,
-                "momentum": 0.06,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; win-aff +0.06",
-              "inspired": true
-            },
-            {
-              "name": "The Reaper",
-              "score": 235.9,
-              "cost": 2600,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": -0.25,
-              "ladder_tier": "B",
-              "ladder_rank": 54,
-              "ladder_score": 33.0,
-              "stats": {
-                "pen": 10.0,
-                "str": 45.0,
-                "ls": 7.5
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Kill a God:\n*Heal +15% of Slain God's Max Health\n*Assist a God: Heal +7.5% of Slain God's Max Health\nDuring Moonlight Phase:\n*Heal +15% of Slain God's Max Health, on Kill or Assist",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 15.34,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 1.92,
-                "momentum": -5.58,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "penetration required for damage role; inspired: high-SR Jungle staple",
-              "inspired": true
-            },
-            {
-              "name": "Damaru",
-              "score": 392.8,
-              "cost": 2500,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 4.51,
-              "ladder_tier": "S",
-              "ladder_rank": 4,
-              "ladder_score": 75.1,
-              "stats": {
-                "cdr": 10.0,
-                "echo": 20.0,
-                "mpr": 5.0
-              },
-              "pen": 0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Adaptive Stat:  +35 Strength or +50 Intelligence (based on highest item stat).\nEach time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm\n*Each Stack of Rhythm gives ",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 40.0,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "momentum": 32.73,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "Jungle path fit for kit profile"
-            },
-            {
-              "name": "The Crusher",
-              "score": 304.8,
-              "cost": 2750,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": 0.93,
-              "ladder_tier": "A",
-              "ladder_rank": 34,
-              "ladder_score": 47.6,
-              "stats": {
-                "pen": 10.0,
-                "str": 55.0
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Ability Hit: +Physical Damage.\n*Damage = 35% of your Strength\n*Damage is dealt over 1s\n*Subsequent hits on the same target deal 33% bonus Damage, over 3s.",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 35.59,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 3.28,
-                "momentum": 4.62,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "penetration required for damage role; inspired: high-SR Jungle staple; win-aff +0.10",
-              "inspired": true
-            }
-          ],
-          "full_path": [
-            {
-              "name": "Jotunn's Revenge",
-              "score": 370.6,
-              "cost": 2400,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 0.26,
-              "ladder_tier": "B",
-              "ladder_rank": 44,
-              "ladder_score": 39.4,
-              "stats": {
-                "pen": 5.0,
-                "str": 35.0,
-                "cdr": 25.0,
-                "mp": 250.0
-              },
-              "pen": 5.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "God Kill or Assist:\n*-1s Cooldown for Non-Ultimate Abilities\n*-5s Cooldown for Ultimate Abilities",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 17.08,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 4.02,
-                "momentum": 0.91,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; high-SR role opener",
-              "inspired": true
-            },
-            {
-              "name": "Pendulum Blade",
-              "score": 243.1,
-              "cost": 2750,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": -0.15,
-              "ladder_tier": "B",
-              "ladder_rank": 51,
-              "ladder_score": 34.3,
-              "stats": {
-                "pen": 10.0,
-                "str": 30.0,
-                "cdr": 10.0
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "On Use: -4s Ability Cooldowns.\nCooldown: 40s\nYou can own up to 3 active items at once",
-              "is_active": true,
-              "score_breakdown": {
-                "ladder": 15.69,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 0.75,
-                "momentum": -6.25,
-                "cost": 10,
-                "active_tax": -16.0
-              },
-              "why": "penetration required for damage role"
-            },
-            {
-              "name": "Hydra's Lament",
-              "score": 267.7,
-              "cost": 2450,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 0.01,
-              "ladder_tier": "B",
-              "ladder_rank": 76,
-              "ladder_score": 27.6,
-              "stats": {
-                "str": 45.0,
-                "cdr": 10.0,
-                "mp": 200.0,
-                "mpr": 4.0
-              },
-              "pen": 0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Ability Used: Bonus Damage on your next successful Attack.\n*+30% for Melee or +20% for Ranged\nBuff lasts 8s.",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 13.83,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 3.54,
-                "momentum": 0.06,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; win-aff +0.06",
-              "inspired": true
-            },
-            {
-              "name": "The Reaper",
-              "score": 235.9,
-              "cost": 2600,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": -0.25,
-              "ladder_tier": "B",
-              "ladder_rank": 54,
-              "ladder_score": 33.0,
-              "stats": {
-                "pen": 10.0,
-                "str": 45.0,
-                "ls": 7.5
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Kill a God:\n*Heal +15% of Slain God's Max Health\n*Assist a God: Heal +7.5% of Slain God's Max Health\nDuring Moonlight Phase:\n*Heal +15% of Slain God's Max Health, on Kill or Assist",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 15.34,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 1.92,
-                "momentum": -5.58,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "penetration required for damage role; inspired: high-SR Jungle staple",
-              "inspired": true
-            },
-            {
-              "name": "Damaru",
-              "score": 392.8,
-              "cost": 2500,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 4.51,
-              "ladder_tier": "S",
-              "ladder_rank": 4,
-              "ladder_score": 75.1,
-              "stats": {
-                "cdr": 10.0,
-                "echo": 20.0,
-                "mpr": 5.0
-              },
-              "pen": 0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Adaptive Stat:  +35 Strength or +50 Intelligence (based on highest item stat).\nEach time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm\n*Each Stack of Rhythm gives ",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 40.0,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "momentum": 32.73,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "Jungle path fit for kit profile"
-            },
-            {
-              "name": "The Crusher",
-              "score": 304.8,
-              "cost": 2750,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": 0.93,
-              "ladder_tier": "A",
-              "ladder_rank": 34,
-              "ladder_score": 47.6,
-              "stats": {
-                "pen": 10.0,
-                "str": 55.0
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Ability Hit: +Physical Damage.\n*Damage = 35% of your Strength\n*Damage is dealt over 1s\n*Subsequent hits on the same target deal 33% bonus Damage, over 3s.",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 35.59,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 3.28,
-                "momentum": 4.62,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "penetration required for damage role; inspired: high-SR Jungle staple; win-aff +0.10",
-              "inspired": true
-            }
-          ],
-          "inventory_slots": 7,
-          "cores": [
-            {
-              "name": "Jotunn's Revenge",
-              "score": 370.6,
-              "cost": 2400,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 0.26,
-              "ladder_tier": "B",
-              "ladder_rank": 44,
-              "ladder_score": 39.4,
-              "stats": {
-                "pen": 5.0,
-                "str": 35.0,
-                "cdr": 25.0,
-                "mp": 250.0
-              },
-              "pen": 5.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "God Kill or Assist:\n*-1s Cooldown for Non-Ultimate Abilities\n*-5s Cooldown for Ultimate Abilities",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 17.08,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 4.02,
-                "momentum": 0.91,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; high-SR role opener",
-              "inspired": true
-            },
-            {
-              "name": "Pendulum Blade",
-              "score": 243.1,
-              "cost": 2750,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": -0.15,
-              "ladder_tier": "B",
-              "ladder_rank": 51,
-              "ladder_score": 34.3,
-              "stats": {
-                "pen": 10.0,
-                "str": 30.0,
-                "cdr": 10.0
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "On Use: -4s Ability Cooldowns.\nCooldown: 40s\nYou can own up to 3 active items at once",
-              "is_active": true,
-              "score_breakdown": {
-                "ladder": 15.69,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 0.75,
-                "momentum": -6.25,
-                "cost": 10,
-                "active_tax": -16.0
-              },
-              "why": "penetration required for damage role"
-            },
-            {
-              "name": "Hydra's Lament",
-              "score": 267.7,
-              "cost": 2450,
-              "type": "Offensive",
-              "slot": "power",
-              "momentum": 0.01,
-              "ladder_tier": "B",
-              "ladder_rank": 76,
-              "ladder_score": 27.6,
-              "stats": {
-                "str": 45.0,
-                "cdr": 10.0,
-                "mp": 200.0,
-                "mpr": 4.0
-              },
-              "pen": 0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Ability Used: Bonus Damage on your next successful Attack.\n*+30% for Melee or +20% for Ranged\nBuff lasts 8s.",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 13.83,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 3.54,
-                "momentum": 0.06,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "CDR + pen for gank/engage; inspired: high-SR Jungle staple; win-aff +0.06",
-              "inspired": true
-            },
-            {
-              "name": "The Reaper",
-              "score": 235.9,
-              "cost": 2600,
-              "type": "Offensive",
-              "slot": "pen",
-              "momentum": -0.25,
-              "ladder_tier": "B",
-              "ladder_rank": 54,
-              "ladder_score": 33.0,
-              "stats": {
-                "pen": 10.0,
-                "str": 45.0,
-                "ls": 7.5
-              },
-              "pen": 10.0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "Kill a God:\n*Heal +15% of Slain God's Max Health\n*Assist a God: Heal +7.5% of Slain God's Max Health\nDuring Moonlight Phase:\n*Heal +15% of Slain God's Max Health, on Kill or Assist",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 15.34,
-                "ladder_weighted": 0.0,
-                "ladder_sample_w": 0.0,
-                "inspire": 1.92,
-                "momentum": -5.58,
-                "cost": 10,
-                "active_tax": 0.0
-              },
-              "why": "penetration required for damage role; inspired: high-SR Jungle staple",
-              "inspired": true
-            }
-          ],
-          "defense": [],
-          "relics": [
-            {
-              "name": "Blink Rune",
-              "score": 37.3,
-              "cost": 0,
-              "type": "Relic",
-              "slot": "power",
-              "momentum": -0.45,
-              "ladder_tier": null,
-              "ladder_rank": null,
-              "ladder_score": null,
-              "stats": {},
-              "pen": 0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "On Use: Teleport up to 5.6m.\nCannot be used for 3s after dealing or taking God damage.\nCan be used while casting.\nDamage or Kill a God within 4s of use: -30s Cooldown\nCooldown: 170",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 0.0,
-                "momentum": -4.56,
-                "cost": 0.0,
-                "active_tax": 0.0
-              }
-            },
-            {
-              "name": "Purification Beads",
-              "score": 32.7,
-              "cost": 0,
-              "type": "Relic",
-              "slot": "power",
-              "momentum": -0.89,
-              "ladder_tier": null,
-              "ladder_rank": null,
-              "ladder_score": null,
-              "stats": {},
-              "pen": 0,
-              "damp": 0,
-              "plat": 0,
-              "ten": 0,
-              "effect": "On Use: Immune to Crowd Control for 2s.\nCooldown: 150s",
-              "is_active": false,
-              "score_breakdown": {
-                "ladder": 0.0,
-                "momentum": -16.02,
-                "cost": 0.0,
-                "active_tax": 0.0
-              }
-            }
-          ],
-          "max_shop_actives": 3,
-          "hard_max_actives": 3,
-          "active_count": 1,
-          "pen_total": 35.0,
-          "min_build_pen": 20.0,
-          "algorithm": {
-            "version": "1.6.0",
-            "doc": "docs/BUILD_ALGORITHM.md",
-            "phases": [
-              {
-                "id": "P0_context",
-                "name": "Context",
-                "summary": "Kit bias, tags, effects, damage type, aspect, role profile"
-              },
-              {
-                "id": "P1_score_universe",
-                "name": "Score universe",
-                "summary": "Role base \u00d7 ladder \u00d7 patch for every T3 shop item"
-              },
-              {
-                "id": "P2_hard_gates",
-                "name": "Hard gates",
-                "summary": "Illegal items out: type, god-only, heal/LS, removed, aspect hard-bans, role toys"
-              },
-              {
-                "id": "P3_god_rescore",
-                "name": "God rescore",
-                "summary": "Kit affinity + signatures + sample-weighted ladder/inspire (capped)"
-              },
-              {
-                "id": "P4_archetype",
-                "name": "Archetype",
-                "summary": "Map kit \u00d7 role \u2192 slot recipe (burst_mage, crit_adc, \u2026)"
-              },
-              {
-                "id": "P5_assemble",
-                "name": "Assemble slots",
-                "summary": "Fill 6 slots; ranked cores = #1; flex = mild near-peer diversify"
-              },
-              {
-                "id": "P6_repair",
-                "name": "Structural repair",
-                "summary": "Pen floor, jungle openers, inject high-SR staples, actives, trim shells"
-              },
-              {
-                "id": "P7_buy_order",
-                "name": "Buy order",
-                "summary": "high-SR avg_slot \u2295 role spike phases (order = half the build)"
-              },
-              {
-                "id": "P8_explain",
-                "name": "Explain + gate",
-                "summary": "Why lines, inspired flags, quality checks"
-              }
-            ],
-            "priority": [
-              {
-                "rank": "1",
-                "layer": "hard_gates",
-                "rule": "Illegal items never appear"
-              },
-              {
-                "rank": "2",
-                "layer": "kit_identity",
-                "rule": "Hooks + stat elasticity amplify unique scaling; identity_lock beats staples"
-              },
-              {
-                "rank": "3",
-                "layer": "role_job",
-                "rule": "Role constraints (soft under lock); meta staples \u00d7 staple_soft_factor"
-              },
-              {
-                "rank": "4",
-                "layer": "buy_order",
-                "rule": "Spike timing before late % pen / luxury"
-              },
-              {
-                "rank": "5",
-                "layer": "ladder_patch",
-                "rule": "S/A momentum \u00d7 sample weight \u00d7 identity mute"
-              },
-              {
-                "rank": "6",
-                "layer": "high_sr_inspire",
-                "rule": "Flex only under lock; skip fighting staples; scaled by n"
-              },
-              {
-                "rank": "7",
-                "layer": "diversify",
-                "rule": "Shell/flex only \u2014 never scramble openers/pen"
-              }
-            ],
-            "role_spike_openers": {
-              "Mid": [
-                "Book of Thoth",
-                "Spear of Desolation",
-                "Chronos' Pendant",
-                "Doom Orb"
-              ],
-              "Carry": [
-                "Tyrfing",
-                "Devourer's Gauntlet",
-                "Transcendence",
-                "Lernaean Bow",
-                "The Executioner"
-              ],
-              "Jungle": [
-                "Jotunn's Revenge",
-                "Hydra's Lament",
-                "Transcendence",
-                "Heartseeker",
-                "Devourer's Gauntlet"
-              ],
-              "Solo": [
-                "Shifter's Shield",
-                "Genji's Guard",
-                "Breastplate of Valor",
-                "Runeforged Hammer"
-              ],
-              "Support": [
-                "Gauntlet of Thebes",
-                "Shifter's Shield",
-                "Stampede",
-                "Prophetic Cloak"
-              ]
-            },
-            "role_late_items": {
-              "Mid": [
-                "Obsidian Shard",
-                "Rod of Tahuti",
-                "Soul Reaver",
-                "Soul Gem"
-              ],
-              "Carry": [
-                "Titan's Bane",
-                "Deathbringer",
-                "Demon Blade"
-              ],
-              "Jungle": [
-                "Titan's Bane",
-                "Avatar's Parashu"
-              ],
-              "Solo": [
-                "Draconic Scale",
-                "Hussar's Wings"
-              ],
-              "Support": [
-                "Spectral Armor",
-                "Mantle Of Discord"
-              ]
-            },
-            "philosophy": "Kit payoff first (stat elasticity + identity hooks), role as constraints. Ladder/inspire weight scales with god\u00d7role n (n/n0); identity_strength mutes role staples and flex-only inspire under lock. Aspect hard-bans drop removed-mechanic families. Each build exports confidence + score_breakdown. Hard gates and soft pen floors always win \u2014 Obsidian/Titan are tank flex, not mandatory cores.",
-            "blend": {
-              "ladder_n0": 100,
-              "module": "smite2db.build_blend",
-              "eval": "python -m smite2db.eval_builds"
-            }
-          },
-          "why": "Awilix \u00b7 Jungle \u00b7 archetype \u00abburst_assassin\u00bb (STR / physical). Kit effects: attack-speed steroid, pet / deployable, hard crowd control, dash / leap engage, lots of CC, high mobility. Tags: as_steroid, gap_close, hard_cc, high_cc, long_cd, mobile, pet_zone, sustained. Style burst 23%/dps 77%; patch stable (net -0.1, r5 +0.0). Patch axes (r5): cooldown -0.1, attack_speed +0.0, damage +0.0. Scale STR 64% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, Pendulum Blade, The Reaper, The Crusher. Actives 1/3 \u00b7 pen \u2248 35. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
-          "confidence": "low",
-          "confidence_card": {
-            "confidence": "low",
-            "confidence_score": 0.12,
-            "ladder_games": 0,
-            "ladder_weight": 0.0,
-            "kit_weight": 1.0,
-            "identity_lock": false,
-            "identity_hooks": [],
-            "aspect_hard_ban_hits": [],
-            "rationale": "0 god\u00d7role games \u2192 ladder weight 0.00; treat as kit/role theory until sample grows"
-          },
-          "score_breakdown": {
-            "kit": 105.7,
-            "role": 65.1,
-            "ladder": 0.0,
-            "inspire": 13.5,
-            "other": 234.0
-          },
-          "ladder_games": 0,
-          "ladder_weight": 0.0,
-          "identity_lock": false,
-          "identity_strength": 0.0,
-          "identity_hooks": [],
-          "skill_priority": "4 > 3 > 1 > 2",
-          "skill_order": "3/1/2/3/4/3/3/3/4/1/1/1/4/1/2/2/4/2/2/4",
-          "skill_order_list": [
-            3,
-            1,
-            2,
-            3,
-            4,
-            3,
-            3,
-            3,
-            4,
-            1,
-            1,
-            1,
-            4,
-            1,
-            2,
-            2,
-            4,
-            2,
-            2,
-            4
-          ],
-          "skill_max_order": [
-            3,
-            1,
-            2
-          ],
-          "skill_note": "Max 3 (Moonlight Charge) first; take ult at 5/9/13/17/20.",
-          "skill_names": {
-            "1": "Summon Suku",
-            "2": "Feather Step",
-            "3": "Moonlight Charge",
-            "4": "Gravity Surge"
           },
           "role_tier_scope": "role:Jungle",
           "flex_chips": [
@@ -56143,7 +56143,7 @@
           "role": "Jungle",
           "tier": "A",
           "rank": 8,
-          "model_score": 58.084588494172365,
+          "model_score": 58.08654456318462,
           "damage_type": "Physical",
           "pantheon": "Norse",
           "scaling": "Strength",
@@ -57080,7 +57080,7 @@
           "role": "Jungle",
           "tier": "B",
           "rank": 9,
-          "model_score": 56.508339598307586,
+          "model_score": 56.275985014892875,
           "damage_type": "Physical",
           "pantheon": "Greek",
           "scaling": "Strength",
@@ -57899,7 +57899,7 @@
               "eval": "python -m smite2db.eval_builds"
             }
           },
-          "why": "Achilles \u00b7 Jungle \u00b7 archetype \u00absustain_assassin\u00bb (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.4, r5 +0.0). Patch axes (r5): general +0.4, attack_speed +0.0, survivability +0.0. Scale STR 83% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); The Crusher (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, The Crusher, Heartseeker. Actives 1/3 \u00b7 pen \u2248 25. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
+          "why": "Achilles \u00b7 Jungle \u00b7 archetype \u00absustain_assassin\u00bb (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.3, r5 +0.0). Patch axes (r5): general +0.4, mana -0.1, survivability -0.1. Scale STR 83% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); The Crusher (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, The Crusher, Heartseeker. Actives 1/3 \u00b7 pen \u2248 25. Soft high-SR inspiration on 4 item(s) (tracker.gg \u2014 not a meta copy).",
           "confidence": "low",
           "confidence_card": {
             "confidence": "low",
@@ -68354,7 +68354,7 @@
           "role": "Jungle",
           "tier": "D",
           "rank": 21,
-          "model_score": 33.69669887964674,
+          "model_score": 33.95750808128049,
           "damage_type": "Physical",
           "pantheon": "Hindu",
           "scaling": "Strength",
@@ -69171,7 +69171,7 @@
               "eval": "python -m smite2db.eval_builds"
             }
           },
-          "why": "Kali \u00b7 Jungle \u00b7 archetype \u00absustain_assassin\u00bb (STR / physical). Kit effects: protection shred, self heal / drain, heavy healing, execute / threshold, hard crowd control, dash / leap engage. Tags: anti_cc, execute, gap_close, hard_cc, heal, heavy_heal, hybrid_bulk, long_cd. Style burst 0%/dps 100%; patch volatile (net -2.2, r5 +0.0). Patch axes (r5): damage -2.1, general -0.0, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Jungle path fit for kit profile); Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role). Pen: Jotunn's Revenge, Pendulum Blade, The Crusher. Actives 1/3 \u00b7 pen \u2248 25. Soft high-SR inspiration on 5 item(s) (tracker.gg \u2014 not a meta copy).",
+          "why": "Kali \u00b7 Jungle \u00b7 archetype \u00absustain_assassin\u00bb (STR / physical). Kit effects: protection shred, self heal / drain, heavy healing, execute / threshold, hard crowd control, dash / leap engage. Tags: anti_cc, execute, gap_close, hard_cc, heal, heavy_heal, hybrid_bulk, long_cd. Style burst 0%/dps 100%; patch volatile (net -2.0, r5 +0.0). Patch axes (r5): damage -2.1, general +0.1, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Jungle path fit for kit profile); Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role). Pen: Jotunn's Revenge, Pendulum Blade, The Crusher. Actives 1/3 \u00b7 pen \u2248 25. Soft high-SR inspiration on 5 item(s) (tracker.gg \u2014 not a meta copy).",
           "confidence": "low",
           "confidence_card": {
             "confidence": "low",
@@ -81548,7 +81548,7 @@
           "role": "Solo",
           "tier": "B",
           "rank": 11,
-          "model_score": 56.508339598307586,
+          "model_score": 56.275985014892875,
           "damage_type": "Physical",
           "pantheon": "Greek",
           "scaling": "Strength",
@@ -82364,7 +82364,7 @@
               "eval": "python -m smite2db.eval_builds"
             }
           },
-          "why": "Achilles \u00b7 Solo \u00b7 archetype \u00absustain_solo\u00bb (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.4, r5 +0.0). Patch axes (r5): general +0.4, attack_speed +0.0, survivability +0.0. Scale STR 83% / INT 0%. Path: Shifter's Shield (offline hybrid tank); Mystical Mail (Solo path fit for kit profile); Genji's Guard (magic prot + CDR for mages). Actives 1/3 \u00b7 pen \u2248 0. Soft high-SR inspiration on 2 item(s) (tracker.gg \u2014 not a meta copy).",
+          "why": "Achilles \u00b7 Solo \u00b7 archetype \u00absustain_solo\u00bb (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.3, r5 +0.0). Patch axes (r5): general +0.4, mana -0.1, survivability -0.1. Scale STR 83% / INT 0%. Path: Shifter's Shield (offline hybrid tank); Mystical Mail (Solo path fit for kit profile); Genji's Guard (magic prot + CDR for mages). Actives 1/3 \u00b7 pen \u2248 0. Soft high-SR inspiration on 2 item(s) (tracker.gg \u2014 not a meta copy).",
           "confidence": "low",
           "confidence_card": {
             "confidence": "low",
@@ -96649,7 +96649,7 @@
           "role": "Support",
           "tier": "A",
           "rank": 5,
-          "model_score": 60.19853047344398,
+          "model_score": 60.19657440443172,
           "damage_type": "Magical",
           "pantheon": "Norse",
           "scaling": "Intelligence",
@@ -99437,7 +99437,7 @@
           "role": "Support",
           "tier": "A",
           "rank": 8,
-          "model_score": 51.24883342085357,
+          "model_score": 50.988024219219824,
           "damage_type": "Magical",
           "pantheon": "Greek",
           "scaling": "Intelligence",
@@ -100250,7 +100250,7 @@
               "eval": "python -m smite2db.eval_builds"
             }
           },
-          "why": "Ares \u00b7 Support \u00b7 archetype \u00abshield_support\u00bb (INT / magical). Kit effects: damage over time, channel / cast time, big ult spike, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, burst, channel, dot, hard_cc, heal, heavy_dot, long_cd. Style burst 84%/dps 16%; patch volatile (net -0.2, r5 -0.4). Patch axes (r5): general -0.6, survivability +0.3, damage -0.2. Scale STR 34% / INT 30%. Path: Gauntlet of Thebes (team aura / support core); Shifter's Shield (offline hybrid tank); Alchemist Coat (tenacity / anti-CC bulk). Actives 0/2 \u00b7 pen \u2248 0. Soft high-SR inspiration on 3 item(s) (tracker.gg \u2014 not a meta copy).",
+          "why": "Ares \u00b7 Support \u00b7 archetype \u00abshield_support\u00bb (INT / magical). Kit effects: damage over time, channel / cast time, big ult spike, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, burst, channel, dot, hard_cc, heal, heavy_dot, long_cd. Style burst 84%/dps 16%; patch volatile (net -0.3, r5 -0.4). Patch axes (r5): general -0.6, survivability +0.3, damage -0.2. Scale STR 34% / INT 30%. Path: Gauntlet of Thebes (team aura / support core); Shifter's Shield (offline hybrid tank); Alchemist Coat (tenacity / anti-CC bulk). Actives 0/2 \u00b7 pen \u2248 0. Soft high-SR inspiration on 3 item(s) (tracker.gg \u2014 not a meta copy).",
           "confidence": "low",
           "confidence_card": {
             "confidence": "low",

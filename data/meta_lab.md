@@ -2,13 +2,14 @@
 
 Kit + patch model — not live win rates. Staples/coverage reflect algorithm recommended paths; flex chips are situational swaps.
 
-_Generated: 2026-11-28T22:17:20.325051+00:00_
+_Generated: 2026-11-29T19:21:22.495535+00:00_
 
 ## Weekly themes
 
-- Secret kit → item cheeses (new slate): Totally new Featured set — no Bellona/Charon/Nemesis/Ymir leftovers. Permanent Chronos INT, Chaac Rain Dampening, Poseidon Trident BAD, Ganesha permanent CDR, Mulan mastery stats.
-- Looking stronger: Chronos, Chaac, Poseidon, Ganesha, Hua Mulan.
-- Items worth a look: Book of Thoth, Chronos' Pendant, Breastplate of Valor / Genji's Guard, Alchemist Coat / Radiant Bulwark, Mantle Of Discord.
+- OB48 · Sleeping Giant Update: Kumbhakarna joins as a new Classic, Sol’s Conflagration aspect got a real rework, and Nox / Love Cupid / Baron got sharper tools. Contagion and Kinetic were trimmed. Tap a chip for the short version.
+- Looking stronger: Kumbhakarna, Sol, Nox, Cupid, Baron Samedi.
+- Got trimmed: Izanami, Da Ji, Ix Chel.
+- Items worth a look: Soul Reaver, Qin’s Blade.
 - Support paths under-buy anti-crit (Spectral on ~8.0% of recs) — flex Spectral almost every game.
 - Support/Solo anti-heal is rare in defaults (~20.0% support) — Stygian/Brawler's is a live flex.
 - Gods rising (r5 patch): Hachiman, Ne Zha, Ah Puch, Chronos.
@@ -28,10 +29,10 @@ _Generated: 2026-11-28T22:17:20.325051+00:00_
 | Eye of the Storm | 10 | 41.7 |
 | Qin's Blade | 10 | 41.7 |
 | The Executioner | 10 | 41.7 |
-| The Cosmic Horror | 5 | 20.8 |
-| Spear of Desolation | 5 | 20.8 |
 | Soul Reaver | 5 | 20.8 |
+| The Cosmic Horror | 5 | 20.8 |
 | Book of Thoth | 5 | 20.8 |
+| Spear of Desolation | 5 | 20.8 |
 | Sands Of Time | 4 | 16.7 |
 | Tekko-Kagi | 4 | 16.7 |
 | Spear Of The Magus | 3 | 12.5 |
@@ -48,13 +49,13 @@ _Generated: 2026-11-28T22:17:20.325051+00:00_
 | Soul Reaver | 9 | 33.3 |
 | Gem of Isolation | 8 | 29.6 |
 | Totem of Death | 8 | 29.6 |
-| Gluttonous Grimoire | 5 | 18.5 |
 | Spear Of The Magus | 5 | 18.5 |
+| Gluttonous Grimoire | 5 | 18.5 |
 | Divine Ruin | 5 | 18.5 |
 | Doom Orb | 4 | 14.8 |
 | Rod of Tahuti | 4 | 14.8 |
-| Dreamer's Idol | 2 | 7.4 |
 | Polynomicon | 2 | 7.4 |
+| Dreamer's Idol | 2 | 7.4 |
 | Breastplate of Valor | 2 | 7.4 |
 
 ### Jungle (23 paths)
@@ -62,8 +63,8 @@ _Generated: 2026-11-28T22:17:20.325051+00:00_
 | Item | Paths | % |
 |------|------:|--:|
 | Jotunn's Revenge | 22 | 95.7 |
-| The Crusher | 21 | 91.3 |
 | Hydra's Lament | 21 | 91.3 |
+| The Crusher | 21 | 91.3 |
 | Heartseeker | 15 | 65.2 |
 | The Reaper | 9 | 39.1 |
 | Arondight | 9 | 39.1 |
@@ -72,9 +73,9 @@ _Generated: 2026-11-28T22:17:20.325051+00:00_
 | Bloodforge | 5 | 21.7 |
 | Avatar's Parashu | 4 | 17.4 |
 | Damaru | 3 | 13.0 |
+| Spear Of The Magus | 1 | 4.3 |
 | Soul Gem | 1 | 4.3 |
 | The Cosmic Horror | 1 | 4.3 |
-| Spear of Desolation | 1 | 4.3 |
 | Book of Thoth | 1 | 4.3 |
 
 ### Solo (21 paths)
@@ -83,10 +84,10 @@ _Generated: 2026-11-28T22:17:20.325051+00:00_
 |------|------:|--:|
 | Shifter's Shield | 13 | 61.9 |
 | Gauntlet of Thebes | 10 | 47.6 |
-| Genji's Guard | 10 | 47.6 |
 | Eye of the Storm | 10 | 47.6 |
-| Prophetic Cloak | 8 | 38.1 |
+| Genji's Guard | 10 | 47.6 |
 | Contagion | 8 | 38.1 |
+| Prophetic Cloak | 8 | 38.1 |
 | Stone of Binding | 6 | 28.6 |
 | Breastplate of Valor | 5 | 23.8 |
 | Shield of the Phoenix | 5 | 23.8 |
@@ -111,8 +112,8 @@ _Generated: 2026-11-28T22:17:20.325051+00:00_
 | Ethereal Staff | 7 | 28.0 |
 | Stygian Anchor | 5 | 20.0 |
 | Midgardian Mail | 4 | 16.0 |
-| Rod Of Asclepius | 4 | 16.0 |
 | Lotus Sickle | 4 | 16.0 |
+| Rod Of Asclepius | 4 | 16.0 |
 | Genji's Guard | 4 | 16.0 |
 | Alchemist Coat | 4 | 16.0 |
 | Doublet of Binding | 4 | 16.0 |

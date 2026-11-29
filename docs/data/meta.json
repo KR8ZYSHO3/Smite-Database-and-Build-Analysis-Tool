@@ -1,14 +1,14 @@
 {
   "game": "SMITE 2",
   "source": "https://wiki.smite2.com",
-  "exported_at": "2026-11-28T22:16:40.497998+00:00",
+  "exported_at": "2026-11-29T19:20:31.453921+00:00",
   "repo": "https://github.com/KR8ZYSHO3/Smite-Database-and-Build-Analysis-Tool",
   "live_url": "https://smitebuilddatabase.netlify.app/",
   "live_url_alt": "https://smitebuilddatabase.netlify.app/",
-  "scraped_at": "2026-11-28T15:41:32.629103+00:00",
+  "scraped_at": "2026-11-29T19:14:57.489750+00:00",
   "last_results": "{\"gods\": 95, \"abilities\": 591, \"aspects\": 81, \"items\": 261, \"patches\": 60, \"patch_changes\": 18854}",
-  "analysis_last_analysis_at": "2026-11-28T22:16:40.488997+00:00",
-  "analysis_last_analysis_results": "{\"weights\": {\"patch\": 0.26, \"kit\": 0.24, \"build\": 0.18, \"ladder\": 0.24, \"novelty\": 0.03, \"stability\": 0.05}, \"abilities\": {\"abilities\": 591, \"gods\": 95}, \"patches\": {\"patch_impact_rows\": 3171, \"entities_scored\": 322}, \"builds\": {\"gods\": 95, \"items_cataloged\": 261, \"engine\": \"conquest_builds\"}, \"tiers\": {\"tier_rows\": 528, \"gods_scored\": 95}}",
+  "analysis_last_analysis_at": "2026-11-29T19:20:31.441900+00:00",
+  "analysis_last_analysis_results": "{\"weights\": {\"patch\": 0.26, \"kit\": 0.24, \"build\": 0.18, \"ladder\": 0.24, \"novelty\": 0.03, \"stability\": 0.05}, \"abilities\": {\"abilities\": 591, \"gods\": 95}, \"patches\": {\"patch_impact_rows\": 3170, \"entities_scored\": 322}, \"builds\": {\"gods\": 95, \"items_cataloged\": 261, \"engine\": \"conquest_builds\"}, \"tiers\": {\"tier_rows\": 528, \"gods_scored\": 95}}",
   "analysis_weights": "{\"patch\": 0.26, \"kit\": 0.24, \"build\": 0.18, \"ladder\": 0.24, \"novelty\": 0.03, \"stability\": 0.05}",
   "latest_patch": "SMITE 2 Open Beta 48",
   "latest_patch_date": "Sleeping Giant Update",
@@ -169,7 +169,7 @@
   "has_meta_lab": true,
   "blend_calibration": {
     "algorithm_version": "1.6.0",
-    "generated_at": "2026-11-28T15:44:21.154106+00:00",
+    "generated_at": "2026-11-29T19:17:51.882731+00:00",
     "holdout_n": 49,
     "holdout_mean_hit_rate": 0.262,
     "unlocked_mean_holdout_hit_rate": 0.28,
@@ -180,9 +180,9 @@
       "median_wr": 0.5,
       "high_wr_n": 29,
       "low_wr_n": 19,
-      "high_wr_mean_affinity": -0.0228,
-      "low_wr_mean_affinity": -0.0367,
-      "gap": 0.014
+      "high_wr_mean_affinity": -0.0232,
+      "low_wr_mean_affinity": -0.0361,
+      "gap": 0.0129
     },
     "note": "inspire_sample_scale mutes slightly when holdout_mean_hit_rate < 0.20; win-aff boosts items over-represented in higher-WR inspiration bags."
   }

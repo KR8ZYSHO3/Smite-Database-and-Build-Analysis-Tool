@@ -82,11 +82,11 @@ Hachiman · Carry · archetype «crit_adc» (STR / physical). Kit effects: basic
   6. Deathbringer (power, 2900g)
 - **Relics:** Purification Beads (35.7), Aegis of Acceleration (28.0)
 
-#### Hou Yi — A-tier (role rank #4, model 65.4)
+#### Hou Yi — A-tier (role rank #4, model 65.2)
 
 *Physical · Hybrid scaling (STR 48.3% / INT 53.5%)*
 
-Hou Yi · Carry · archetype «power_adc» (STR / physical). Kit effects: big ult spike, hard crowd control, dash / leap engage, lots of CC, long cooldowns, burst combos. Tags: gap_close, hard_cc, high_cc, long_cd, ult_nuke. Style burst 57%/dps 43%; patch rising (net +2.3, r5 +2.4). Patch axes (r5): cooldown +1.9, damage +1.6, general -0.7. Scale STR 48% / INT 54%. Path: Tyrfing (Carry path fit for kit profile); Devourer's Gauntlet (lifesteal stacking); Odysseus' Bow (Carry path fit for kit profile). Pen: Devourer's Gauntlet, Pendulum Blade. Actives 1/2 · pen ≈ 10. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
+Hou Yi · Carry · archetype «power_adc» (STR / physical). Kit effects: big ult spike, hard crowd control, dash / leap engage, lots of CC, long cooldowns, burst combos. Tags: gap_close, hard_cc, high_cc, long_cd, ult_nuke. Style burst 57%/dps 43%; patch rising (net +2.2, r5 +2.4). Patch axes (r5): cooldown +1.9, damage +1.6, general -0.7. Scale STR 48% / INT 54%. Path: Tyrfing (Carry path fit for kit profile); Devourer's Gauntlet (lifesteal stacking); Odysseus' Bow (Carry path fit for kit profile). Pen: Devourer's Gauntlet, Pendulum Blade. Actives 1/2 · pen ≈ 10. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Gilded Arrow
 - **Buy order** (actives 1/2, pen ≈ 10.0):
@@ -390,7 +390,7 @@ Geb · Carry · archetype «aa_mage» (INT / magical). ASPECT «Aspect of Calami
 
 *Physical · Strength scaling (STR 54.5% / INT 17.1%)*
 
-Kali · Carry · archetype «crit_adc» (STR / physical). ASPECT «Aspect of Unbound Destruction». Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage & heal her. Incense doesn't stun or proc Rupture but knocks back & applie Kit effects: protection shred, basic-attack kit, attack-speed steroid, self heal / drain, heavy healing, execute / threshold. Tags: aa, anti_cc, as_steroid, burst, execute, gap_close, hard_cc, heal. Style burst 40%/dps 85%; patch volatile (net -2.2, r5 +0.0). Patch axes (r5): damage -2.1, general -0.0, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Carry path fit for kit profile); Qin's Blade (Carry path fit for kit profile); The Reaper (penetration required for damage role). Pen: The Reaper. Actives 0/2 · pen ≈ 10. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
+Kali · Carry · archetype «crit_adc» (STR / physical). ASPECT «Aspect of Unbound Destruction». Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage & heal her. Incense doesn't stun or proc Rupture but knocks back & applie Kit effects: protection shred, basic-attack kit, attack-speed steroid, self heal / drain, heavy healing, execute / threshold. Tags: aa, anti_cc, as_steroid, burst, execute, gap_close, hard_cc, heal. Style burst 40%/dps 85%; patch volatile (net -2.0, r5 +0.0). Patch axes (r5): damage -2.1, general +0.1, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Carry path fit for kit profile); Qin's Blade (Carry path fit for kit profile); The Reaper (penetration required for damage role). Pen: The Reaper. Actives 0/2 · pen ≈ 10. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Gilded Arrow
 - **Buy order** (actives 0/2, pen ≈ 10.0):
@@ -530,11 +530,11 @@ Ah Puch · Mid · archetype «mana_mage» (INT / magical). Kit effects: damage o
   6. Breastplate of Valor (defense, 2400g)
 - **Relics:** Aegis of Acceleration (40.0), Blink Rune (33.3)
 
-#### Kukulkan — A-tier (role rank #6, model 64.8)
+#### Kukulkan — A-tier (role rank #6, model 65.0)
 
 *Magical · Intelligence scaling (STR 0% / INT 85.4%)*
 
-Kukulkan · Mid · archetype «mana_mage» (INT / magical). Kit effects: big ult spike, mana → power passive, pet / deployable, dash / leap engage, CC immunity in kit, lots of CC. Tags: anti_cc, burst, dot, gap_close, high_cc, long_cd, mana_stack, pet_zone. Style burst 66%/dps 34%; patch stable (net +0.5, r5 +0.0). Patch axes (r5): general +0.0. Scale STR 0% / INT 85%. Path: Book of Thoth (mana stack → power scaling); Chronos' Pendant (CDR core for spam / channel kits); The Cosmic Horror (penetration required for damage role). Pen: Book of Thoth, The Cosmic Horror, Spear of Desolation. Actives 0/2 · pen ≈ 20. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
+Kukulkan · Mid · archetype «mana_mage» (INT / magical). Kit effects: big ult spike, mana → power passive, pet / deployable, dash / leap engage, CC immunity in kit, lots of CC. Tags: anti_cc, burst, dot, gap_close, high_cc, long_cd, mana_stack, pet_zone. Style burst 66%/dps 34%; patch stable (net +0.6, r5 +0.0). Patch axes (r5): general +0.0. Scale STR 0% / INT 85%. Path: Book of Thoth (mana stack → power scaling); Chronos' Pendant (CDR core for spam / channel kits); The Cosmic Horror (penetration required for damage role). Pen: Book of Thoth, The Cosmic Horror, Spear of Desolation. Actives 0/2 · pen ≈ 20. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Conduit Gem
 - **Buy order** (actives 0/2, pen ≈ 20.0):
@@ -945,7 +945,23 @@ Tsukuyomi · Jungle · archetype «burst_assassin» (STR / physical). Kit effect
   6. Avatar's Parashu (pen, active, pen 10.0, 3700g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Mordred — S-tier (role rank #3, model 59.7)
+#### Awilix — S-tier (role rank #3, model 59.8)
+
+*Physical · Strength scaling (STR 64.0% / INT 0%)*
+
+Awilix · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: attack-speed steroid, pet / deployable, hard crowd control, dash / leap engage, lots of CC, high mobility. Tags: as_steroid, gap_close, hard_cc, high_cc, long_cd, mobile, pet_zone, sustained. Style burst 23%/dps 77%; patch stable (net +0.0, r5 +0.0). Patch axes (r5): attack_speed +0.0, damage +0.0, general -0.0. Scale STR 64% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, Pendulum Blade, The Reaper, The Crusher. Actives 1/3 · pen ≈ 35. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
+
+- **Starter:** Bumba's Cudgel
+- **Buy order** (actives 1/3, pen ≈ 35.0):
+  1. Jotunn's Revenge (power, pen 5.0, 2400g)
+  2. Pendulum Blade (pen, active, pen 10.0, 2750g)
+  3. Hydra's Lament (power, 2450g)
+  4. The Reaper (pen, pen 10.0, 2600g)
+  5. Damaru (power, 2500g)
+  6. The Crusher (pen, pen 10.0, 2750g)
+- **Relics:** Blink Rune (37.3), Purification Beads (32.7)
+
+#### Mordred — A-tier (role rank #4, model 59.7)
 
 *Physical · Strength scaling (STR 77.5% / INT 45.8%)*
 
@@ -959,22 +975,6 @@ Mordred · Jungle · archetype «burst_assassin» (STR / physical). Kit effects:
   4. The Crusher (pen, pen 10.0, 2750g)
   5. Heartseeker (pen, pen 10.0, 3000g)
   6. Avatar's Parashu (pen, active, pen 10.0, 3700g)
-- **Relics:** Blink Rune (37.3), Purification Beads (32.7)
-
-#### Awilix — A-tier (role rank #4, model 59.6)
-
-*Physical · Strength scaling (STR 64.0% / INT 0%)*
-
-Awilix · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: attack-speed steroid, pet / deployable, hard crowd control, dash / leap engage, lots of CC, high mobility. Tags: as_steroid, gap_close, hard_cc, high_cc, long_cd, mobile, pet_zone, sustained. Style burst 23%/dps 77%; patch stable (net -0.1, r5 +0.0). Patch axes (r5): cooldown -0.1, attack_speed +0.0, damage +0.0. Scale STR 64% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, Pendulum Blade, The Reaper, The Crusher. Actives 1/3 · pen ≈ 35. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
-
-- **Starter:** Bumba's Cudgel
-- **Buy order** (actives 1/3, pen ≈ 35.0):
-  1. Jotunn's Revenge (power, pen 5.0, 2400g)
-  2. Pendulum Blade (pen, active, pen 10.0, 2750g)
-  3. Hydra's Lament (power, 2450g)
-  4. The Reaper (pen, pen 10.0, 2600g)
-  5. Damaru (power, 2500g)
-  6. The Crusher (pen, pen 10.0, 2750g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
 #### Ratatoskr — A-tier (role rank #5, model 58.8)
@@ -1041,11 +1041,11 @@ Loki · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: ch
   6. Avatar's Parashu (pen, active, pen 10.0, 3700g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Achilles — B-tier (role rank #9, model 56.5)
+#### Achilles — B-tier (role rank #9, model 56.3)
 
 *Physical · Strength scaling (STR 82.9% / INT 0%)*
 
-Achilles · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.4, r5 +0.0). Patch axes (r5): general +0.4, attack_speed +0.0, survivability +0.0. Scale STR 83% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); The Crusher (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, The Crusher, Heartseeker. Actives 1/3 · pen ≈ 25. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
+Achilles · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.3, r5 +0.0). Patch axes (r5): general +0.4, mana -0.1, survivability -0.1. Scale STR 83% / INT 0%. Path: Jotunn's Revenge (CDR + pen for gank/engage); The Crusher (penetration required for damage role); Hydra's Lament (CDR + pen for gank/engage). Pen: Jotunn's Revenge, The Crusher, Heartseeker. Actives 1/3 · pen ≈ 25. Soft high-SR inspiration on 4 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Bumba's Cudgel
 - **Buy order** (actives 1/3, pen ≈ 25.0):
@@ -1233,11 +1233,11 @@ Bastet · Jungle · archetype «burst_assassin» (STR / physical). Kit effects: 
   6. Bloodforge (pen, active, pen 10.0, 2550g)
 - **Relics:** Blink Rune (37.3), Purification Beads (32.7)
 
-#### Kali — D-tier (role rank #21, model 33.7)
+#### Kali — D-tier (role rank #21, model 34.0)
 
 *Physical · Strength scaling (STR 54.5% / INT 17.1%)*
 
-Kali · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: protection shred, self heal / drain, heavy healing, execute / threshold, hard crowd control, dash / leap engage. Tags: anti_cc, execute, gap_close, hard_cc, heal, heavy_heal, hybrid_bulk, long_cd. Style burst 0%/dps 100%; patch volatile (net -2.2, r5 +0.0). Patch axes (r5): damage -2.1, general -0.0, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Jungle path fit for kit profile); Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role). Pen: Jotunn's Revenge, Pendulum Blade, The Crusher. Actives 1/3 · pen ≈ 25. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
+Kali · Jungle · archetype «sustain_assassin» (STR / physical). Kit effects: protection shred, self heal / drain, heavy healing, execute / threshold, hard crowd control, dash / leap engage. Tags: anti_cc, execute, gap_close, hard_cc, heal, heavy_heal, hybrid_bulk, long_cd. Style burst 0%/dps 100%; patch volatile (net -2.0, r5 +0.0). Patch axes (r5): damage -2.1, general +0.1, survivability -0.0. Scale STR 54% / INT 17%. Path: Tyrfing (Jungle path fit for kit profile); Jotunn's Revenge (CDR + pen for gank/engage); Pendulum Blade (penetration required for damage role). Pen: Jotunn's Revenge, Pendulum Blade, The Crusher. Actives 1/3 · pen ≈ 25. Soft high-SR inspiration on 5 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Bumba's Cudgel
 - **Buy order** (actives 1/3, pen ≈ 25.0):
@@ -1476,11 +1476,11 @@ Hercules · Solo · archetype «sustain_solo» (STR / physical). Kit effects: bi
   6. Eye of the Storm (power, 2600g)
 - **Relics:** Purification Beads (36.7), Aegis of Acceleration (32.0)
 
-#### Achilles — B-tier (role rank #11, model 56.5)
+#### Achilles — B-tier (role rank #11, model 56.3)
 
 *Physical · Strength scaling (STR 82.9% / INT 0%)*
 
-Achilles · Solo · archetype «sustain_solo» (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.4, r5 +0.0). Patch axes (r5): general +0.4, attack_speed +0.0, survivability +0.0. Scale STR 83% / INT 0%. Path: Shifter's Shield (offline hybrid tank); Mystical Mail (Solo path fit for kit profile); Genji's Guard (magic prot + CDR for mages). Actives 1/3 · pen ≈ 0. Soft high-SR inspiration on 2 item(s) (tracker.gg — not a meta copy).
+Achilles · Solo · archetype «sustain_solo» (STR / physical). Kit effects: big ult spike, basic-attack kit, self heal / drain, execute / threshold, shields, hard crowd control. Tags: aa, anti_cc, execute, gap_close, hard_cc, heal, heavy_shield, long_cd. Style burst 30%/dps 70%; patch stable (net +0.3, r5 +0.0). Patch axes (r5): general +0.4, mana -0.1, survivability -0.1. Scale STR 83% / INT 0%. Path: Shifter's Shield (offline hybrid tank); Mystical Mail (Solo path fit for kit profile); Genji's Guard (magic prot + CDR for mages). Actives 1/3 · pen ≈ 0. Soft high-SR inspiration on 2 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Warrior's Axe
 - **Buy order** (actives 1/3, pen ≈ 0.0):
@@ -1800,11 +1800,11 @@ Athena · Support · archetype «lockdown_support» (INT / magical). Kit effects
   6. Ethereal Staff (mitigate, 2550g)
 - **Relics:** Purification Beads (40.7), Aegis of Acceleration (32.0)
 
-#### Ares — A-tier (role rank #8, model 51.2)
+#### Ares — A-tier (role rank #8, model 51.0)
 
 *Magical · Intelligence scaling (STR 33.6% / INT 29.6%)*
 
-Ares · Support · archetype «shield_support» (INT / magical). Kit effects: damage over time, channel / cast time, big ult spike, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, burst, channel, dot, hard_cc, heal, heavy_dot, long_cd. Style burst 84%/dps 16%; patch volatile (net -0.2, r5 -0.4). Patch axes (r5): general -0.6, survivability +0.3, damage -0.2. Scale STR 34% / INT 30%. Path: Gauntlet of Thebes (team aura / support core); Shifter's Shield (offline hybrid tank); Alchemist Coat (tenacity / anti-CC bulk). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
+Ares · Support · archetype «shield_support» (INT / magical). Kit effects: damage over time, channel / cast time, big ult spike, pet / deployable, hard crowd control, ally buffs / auras. Tags: anti_cc, burst, channel, dot, hard_cc, heal, heavy_dot, long_cd. Style burst 84%/dps 16%; patch volatile (net -0.3, r5 -0.4). Patch axes (r5): general -0.6, survivability +0.3, damage -0.2. Scale STR 34% / INT 30%. Path: Gauntlet of Thebes (team aura / support core); Shifter's Shield (offline hybrid tank); Alchemist Coat (tenacity / anti-CC bulk). Actives 0/2 · pen ≈ 0. Soft high-SR inspiration on 3 item(s) (tracker.gg — not a meta copy).
 
 - **Starter:** Selflessness
 - **Buy order** (actives 0/2, pen ≈ 0.0):
