@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:08:04.327578+00:00",
+  "generated_at": "2026-12-06T16:56:30.369395+00:00",
   "game": "SMITE 2",
   "disclaimer": "Kit + patch model \u2014 not live win rates. Staples/coverage reflect algorithm recommended paths; flex chips are situational swaps.",
   "flex_catalog": {
@@ -378,7 +378,7 @@
   "flex_item_guide": {
     "title": "Items explained \u2014 simple English",
     "disclaimer": "Plain-language guides for new and situational items. Not live win rates. Primary builds come from this site\u2019s kit + patch model \u2014 not copied from other build sites.",
-    "featured_title": "Sleeping Giant items (OB48)",
+    "featured_title": "Vigilant items (OB49)",
     "featured": [
       {
         "name": "Contagion",
@@ -389,68 +389,84 @@
           "Support",
           "Solo"
         ],
-        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
-        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB49 cut max stacks 10\u21928 (after OB48 already trimmed stacks/damage).",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker again \u2014 still fine into AA/LS, worse as a greed core.",
         "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
         "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
-        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed again OB49.",
         "featured": true,
-        "patch": "OB48"
+        "patch": "OB49"
       },
       {
-        "name": "Kinetic Cuirass",
+        "name": "Demon Blade",
         "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Solo",
-          "Support",
-          "Jungle"
-        ],
-        "simple": "After enough basic hits on you, you deal bonus damage back. OB48: needs 4 hits instead of 3.",
-        "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
-        "when": "Frontline into crit/AS carries who stay on you.",
-        "when_not": "Ability-burst lobbies that never auto you.",
-        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
-        "featured": true,
-        "patch": "OB48"
-      },
-      {
-        "name": "Qin's Blade",
-        "tags": [
-          "shred",
           "concept"
         ],
         "roles": [
           "Carry",
           "Jungle",
-          "Solo"
+          "Mid"
         ],
-        "simple": "Basics deal bonus damage from the target\u2019s item health. OB48: that bonus scales with your item Attack Damage and Strength (hotfix raised the AD/STR needed).",
-        "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
-        "when": "ADC/bruiser into stacked HP tanks.",
-        "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
-        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
+        "simple": "Crit chance item that also buffs your attack speed on crit. OB49: Strength 30\u219235 and the AS buff 30%\u219235%.",
+        "how": "Buy on crit/AS physicals who already stack crit. More raw Strength and a juicier AS window after you crit.",
+        "when": "Carry/Jungle crit paths that already wanted Demon Blade.",
+        "when_not": "Pure ability burst with no crit plan.",
+        "buy_as": "Crit/AS physical core. Buffed OB49 Vigilant.",
         "featured": true,
-        "patch": "OB48"
+        "patch": "OB49"
       },
       {
-        "name": "Soul Reaver",
+        "name": "Pendulum Blade",
         "tags": [
-          "shred",
           "concept"
         ],
         "roles": [
-          "Mid",
-          "Solo"
+          "Carry",
+          "Jungle",
+          "Mid"
         ],
-        "simple": "Ability hits deal extra damage from the target\u2019s health. OB48: that bonus now scales with your item Intelligence (later hotfix softened the %).",
-        "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
-        "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
-        "when_not": "All glass lobby and you need pure burst/CDR sooner.",
-        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
+        "simple": "Strength power item for physical ability / hybrid paths. OB49: Strength 30\u219235.",
+        "how": "Power ADC and ability physical core. Heimdallr Carry and similar STR kits like the bump.",
+        "when": "Power ADC / ability physicals who already eyed Pendulum.",
+        "when_not": "Full crit AS builds that want Demon/Rage instead.",
+        "buy_as": "Power physical core. Buffed OB49.",
         "featured": true,
-        "patch": "OB48"
+        "patch": "OB49"
+      },
+      {
+        "name": "Rage",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle"
+        ],
+        "simple": "Cheap crit chance + Strength. OB49: Strength 30\u219235.",
+        "how": "Early crit power spike. Pairs with Deathbringer / Demon Blade paths.",
+        "when": "Crit ADC/assassin openers that already bought Rage.",
+        "when_not": "Non-crit power or tank shells.",
+        "buy_as": "Crit power flex. Buffed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      {
+        "name": "Riptalon",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Attack-speed / on-hit physical item. OB49 removed the 10% Basic Attack Damage while above 50% Health.",
+        "how": "Still an AS/on-hit toy \u2014 the healthy-AA damage rider is gone. Expect less free damage in lane and mid-fight.",
+        "when": "On-hit / AS paths that still want the rest of the item.",
+        "when_not": "You were buying it mainly for the 10% BA damage rider.",
+        "buy_as": "AS physical flex. Nerfed OB49.",
+        "featured": true,
+        "patch": "OB49"
       }
     ],
     "items": [
@@ -463,68 +479,84 @@
           "Support",
           "Solo"
         ],
-        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
-        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB49 cut max stacks 10\u21928 (after OB48 already trimmed stacks/damage).",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker again \u2014 still fine into AA/LS, worse as a greed core.",
         "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
         "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
-        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed again OB49.",
         "featured": true,
-        "patch": "OB48"
+        "patch": "OB49"
       },
       {
-        "name": "Kinetic Cuirass",
+        "name": "Demon Blade",
         "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Solo",
-          "Support",
-          "Jungle"
-        ],
-        "simple": "After enough basic hits on you, you deal bonus damage back. OB48: needs 4 hits instead of 3.",
-        "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
-        "when": "Frontline into crit/AS carries who stay on you.",
-        "when_not": "Ability-burst lobbies that never auto you.",
-        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
-        "featured": true,
-        "patch": "OB48"
-      },
-      {
-        "name": "Qin's Blade",
-        "tags": [
-          "shred",
           "concept"
         ],
         "roles": [
           "Carry",
           "Jungle",
-          "Solo"
+          "Mid"
         ],
-        "simple": "Basics deal bonus damage from the target\u2019s item health. OB48: that bonus scales with your item Attack Damage and Strength (hotfix raised the AD/STR needed).",
-        "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
-        "when": "ADC/bruiser into stacked HP tanks.",
-        "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
-        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
+        "simple": "Crit chance item that also buffs your attack speed on crit. OB49: Strength 30\u219235 and the AS buff 30%\u219235%.",
+        "how": "Buy on crit/AS physicals who already stack crit. More raw Strength and a juicier AS window after you crit.",
+        "when": "Carry/Jungle crit paths that already wanted Demon Blade.",
+        "when_not": "Pure ability burst with no crit plan.",
+        "buy_as": "Crit/AS physical core. Buffed OB49 Vigilant.",
         "featured": true,
-        "patch": "OB48"
+        "patch": "OB49"
       },
       {
-        "name": "Soul Reaver",
+        "name": "Pendulum Blade",
         "tags": [
-          "shred",
           "concept"
         ],
         "roles": [
-          "Mid",
-          "Solo"
+          "Carry",
+          "Jungle",
+          "Mid"
         ],
-        "simple": "Ability hits deal extra damage from the target\u2019s health. OB48: that bonus now scales with your item Intelligence (later hotfix softened the %).",
-        "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
-        "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
-        "when_not": "All glass lobby and you need pure burst/CDR sooner.",
-        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
+        "simple": "Strength power item for physical ability / hybrid paths. OB49: Strength 30\u219235.",
+        "how": "Power ADC and ability physical core. Heimdallr Carry and similar STR kits like the bump.",
+        "when": "Power ADC / ability physicals who already eyed Pendulum.",
+        "when_not": "Full crit AS builds that want Demon/Rage instead.",
+        "buy_as": "Power physical core. Buffed OB49.",
         "featured": true,
-        "patch": "OB48"
+        "patch": "OB49"
+      },
+      {
+        "name": "Rage",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle"
+        ],
+        "simple": "Cheap crit chance + Strength. OB49: Strength 30\u219235.",
+        "how": "Early crit power spike. Pairs with Deathbringer / Demon Blade paths.",
+        "when": "Crit ADC/assassin openers that already bought Rage.",
+        "when_not": "Non-crit power or tank shells.",
+        "buy_as": "Crit power flex. Buffed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      {
+        "name": "Riptalon",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Attack-speed / on-hit physical item. OB49 removed the 10% Basic Attack Damage while above 50% Health.",
+        "how": "Still an AS/on-hit toy \u2014 the healthy-AA damage rider is gone. Expect less free damage in lane and mid-fight.",
+        "when": "On-hit / AS paths that still want the rest of the item.",
+        "when_not": "You were buying it mainly for the 10% BA damage rider.",
+        "buy_as": "AS physical flex. Nerfed OB49.",
+        "featured": true,
+        "patch": "OB49"
       },
       {
         "name": "Alchemist Coat",
@@ -928,6 +960,24 @@
         "patch": "OB45"
       },
       {
+        "name": "Kinetic Cuirass",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Solo",
+          "Support",
+          "Jungle"
+        ],
+        "simple": "After enough basic hits on you, you deal bonus damage back. OB48: needs 4 hits instead of 3.",
+        "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
+        "when": "Frontline into crit/AS carries who stay on you.",
+        "when_not": "Ability-burst lobbies that never auto you.",
+        "buy_as": "Solo/Support shell flex. OB48 nerf still live.",
+        "featured": false,
+        "patch": "OB48"
+      },
+      {
         "name": "Lifebinder",
         "tags": [
           "concept",
@@ -1111,6 +1161,25 @@
         "patch": ""
       },
       {
+        "name": "Qin's Blade",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Solo"
+        ],
+        "simple": "Basics deal bonus damage from the target\u2019s item health. OB48: that bonus scales with your item Attack Damage and Strength (hotfix raised the AD/STR needed).",
+        "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
+        "when": "ADC/bruiser into stacked HP tanks.",
+        "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
+        "buy_as": "Carry/Solo shred flex. OB48 scaling still live.",
+        "featured": false,
+        "patch": "OB48"
+      },
+      {
         "name": "Rod Of Asclepius",
         "tags": [
           "concept",
@@ -1198,6 +1267,24 @@
         "buy_as": "Support 2nd\u20133rd with Sickle. Pop when dove or escaping. OB47 stack curve remade.",
         "featured": false,
         "patch": "OB47"
+      },
+      {
+        "name": "Soul Reaver",
+        "tags": [
+          "shred",
+          "concept"
+        ],
+        "roles": [
+          "Mid",
+          "Solo"
+        ],
+        "simple": "Ability hits deal extra damage from the target\u2019s health. OB48: that bonus now scales with your item Intelligence (later hotfix softened the %).",
+        "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
+        "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
+        "when_not": "All glass lobby and you need pure burst/CDR sooner.",
+        "buy_as": "Mid finisher with pen. OB48 INT scaling still live.",
+        "featured": false,
+        "patch": "OB48"
       },
       {
         "name": "Spectral Armor",
@@ -1949,6 +2036,182 @@
         "featured": false,
         "patch": ""
       },
+      "Demon Blade": {
+        "name": "Demon Blade",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Crit chance item that also buffs your attack speed on crit. OB49: Strength 30\u219235 and the AS buff 30%\u219235%.",
+        "how": "Buy on crit/AS physicals who already stack crit. More raw Strength and a juicier AS window after you crit.",
+        "when": "Carry/Jungle crit paths that already wanted Demon Blade.",
+        "when_not": "Pure ability burst with no crit plan.",
+        "buy_as": "Crit/AS physical core. Buffed OB49 Vigilant.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "demon blade": {
+        "name": "Demon Blade",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Crit chance item that also buffs your attack speed on crit. OB49: Strength 30\u219235 and the AS buff 30%\u219235%.",
+        "how": "Buy on crit/AS physicals who already stack crit. More raw Strength and a juicier AS window after you crit.",
+        "when": "Carry/Jungle crit paths that already wanted Demon Blade.",
+        "when_not": "Pure ability burst with no crit plan.",
+        "buy_as": "Crit/AS physical core. Buffed OB49 Vigilant.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "Rage": {
+        "name": "Rage",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle"
+        ],
+        "simple": "Cheap crit chance + Strength. OB49: Strength 30\u219235.",
+        "how": "Early crit power spike. Pairs with Deathbringer / Demon Blade paths.",
+        "when": "Crit ADC/assassin openers that already bought Rage.",
+        "when_not": "Non-crit power or tank shells.",
+        "buy_as": "Crit power flex. Buffed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "rage": {
+        "name": "Rage",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle"
+        ],
+        "simple": "Cheap crit chance + Strength. OB49: Strength 30\u219235.",
+        "how": "Early crit power spike. Pairs with Deathbringer / Demon Blade paths.",
+        "when": "Crit ADC/assassin openers that already bought Rage.",
+        "when_not": "Non-crit power or tank shells.",
+        "buy_as": "Crit power flex. Buffed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "Pendulum Blade": {
+        "name": "Pendulum Blade",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Strength power item for physical ability / hybrid paths. OB49: Strength 30\u219235.",
+        "how": "Power ADC and ability physical core. Heimdallr Carry and similar STR kits like the bump.",
+        "when": "Power ADC / ability physicals who already eyed Pendulum.",
+        "when_not": "Full crit AS builds that want Demon/Rage instead.",
+        "buy_as": "Power physical core. Buffed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "pendulum blade": {
+        "name": "Pendulum Blade",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Strength power item for physical ability / hybrid paths. OB49: Strength 30\u219235.",
+        "how": "Power ADC and ability physical core. Heimdallr Carry and similar STR kits like the bump.",
+        "when": "Power ADC / ability physicals who already eyed Pendulum.",
+        "when_not": "Full crit AS builds that want Demon/Rage instead.",
+        "buy_as": "Power physical core. Buffed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "Contagion": {
+        "name": "Contagion",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Support",
+          "Solo"
+        ],
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB49 cut max stacks 10\u21928 (after OB48 already trimmed stacks/damage).",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker again \u2014 still fine into AA/LS, worse as a greed core.",
+        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
+        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed again OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "contagion": {
+        "name": "Contagion",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Support",
+          "Solo"
+        ],
+        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB49 cut max stacks 10\u21928 (after OB48 already trimmed stacks/damage).",
+        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker again \u2014 still fine into AA/LS, worse as a greed core.",
+        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
+        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
+        "buy_as": "Tank flex; never your only anti-heal. Nerfed again OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "Riptalon": {
+        "name": "Riptalon",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Attack-speed / on-hit physical item. OB49 removed the 10% Basic Attack Damage while above 50% Health.",
+        "how": "Still an AS/on-hit toy \u2014 the healthy-AA damage rider is gone. Expect less free damage in lane and mid-fight.",
+        "when": "On-hit / AS paths that still want the rest of the item.",
+        "when_not": "You were buying it mainly for the 10% BA damage rider.",
+        "buy_as": "AS physical flex. Nerfed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
+      "riptalon": {
+        "name": "Riptalon",
+        "tags": [
+          "concept"
+        ],
+        "roles": [
+          "Carry",
+          "Jungle",
+          "Mid"
+        ],
+        "simple": "Attack-speed / on-hit physical item. OB49 removed the 10% Basic Attack Damage while above 50% Health.",
+        "how": "Still an AS/on-hit toy \u2014 the healthy-AA damage rider is gone. Expect less free damage in lane and mid-fight.",
+        "when": "On-hit / AS paths that still want the rest of the item.",
+        "when_not": "You were buying it mainly for the 10% BA damage rider.",
+        "buy_as": "AS physical flex. Nerfed OB49.",
+        "featured": true,
+        "patch": "OB49"
+      },
       "Soul Reaver": {
         "name": "Soul Reaver",
         "tags": [
@@ -1963,8 +2226,8 @@
         "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
         "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
         "when_not": "All glass lobby and you need pure burst/CDR sooner.",
-        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
-        "featured": true,
+        "buy_as": "Mid finisher with pen. OB48 INT scaling still live.",
+        "featured": false,
         "patch": "OB48"
       },
       "soul reaver": {
@@ -1981,8 +2244,8 @@
         "how": "Tank shred for mages. Still buy pen \u2014 this does not replace Deso/Obsidian. Better the fatter they are and the more INT you stacked.",
         "when": "Mid/offline mages into Thebes / Yogi / fat Solo shells.",
         "when_not": "All glass lobby and you need pure burst/CDR sooner.",
-        "buy_as": "Mid finisher with pen. OB48 Sleeping Giant INT scaling.",
-        "featured": true,
+        "buy_as": "Mid finisher with pen. OB48 INT scaling still live.",
+        "featured": false,
         "patch": "OB48"
       },
       "Qin's Blade": {
@@ -2000,8 +2263,8 @@
         "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
         "when": "ADC/bruiser into stacked HP tanks.",
         "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
-        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
-        "featured": true,
+        "buy_as": "Carry/Solo shred flex. OB48 scaling still live.",
+        "featured": false,
         "patch": "OB48"
       },
       "qin's blade": {
@@ -2019,42 +2282,8 @@
         "how": "Physical %HP chip on hit. Pair with AS / multi-hit kits. Hotfix made the scaling greedier \u2014 still a shred toy, less free.",
         "when": "ADC/bruiser into stacked HP tanks.",
         "when_not": "Pure burst assassin who barely basics; no tanks to shred.",
-        "buy_as": "Carry/Solo shred flex. OB48 Sleeping Giant.",
-        "featured": true,
-        "patch": "OB48"
-      },
-      "Contagion": {
-        "name": "Contagion",
-        "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Support",
-          "Solo"
-        ],
-        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
-        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
-        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
-        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
-        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
-        "featured": true,
-        "patch": "OB48"
-      },
-      "contagion": {
-        "name": "Contagion",
-        "tags": [
-          "concept"
-        ],
-        "roles": [
-          "Support",
-          "Solo"
-        ],
-        "simple": "Enemies who hit you or lifesteal off you stack Contagion; you AA or hard CC to explode % of YOUR max HP. OB48 cut stacks, LS-stack rate, and damage per stack.",
-        "how": "Not real anti-heal. Soft punish freefire/LS. You must detonate. Weaker than pre-OB48 \u2014 still fine into AA/LS, worse as a greed core.",
-        "when": "You\u2019re the freefire tank into LS ADC/bruisers.",
-        "when_not": "You need real antiheal (Stygian/Brawler\u2019s/Divine or Sundering); mid glass.",
-        "buy_as": "Tank flex; never your only anti-heal. Nerfed OB48.",
-        "featured": true,
+        "buy_as": "Carry/Solo shred flex. OB48 scaling still live.",
+        "featured": false,
         "patch": "OB48"
       },
       "Kinetic Cuirass": {
@@ -2071,8 +2300,8 @@
         "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
         "when": "Frontline into crit/AS carries who stay on you.",
         "when_not": "Ability-burst lobbies that never auto you.",
-        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
-        "featured": true,
+        "buy_as": "Solo/Support shell flex. OB48 nerf still live.",
+        "featured": false,
         "patch": "OB48"
       },
       "kinetic cuirass": {
@@ -2089,8 +2318,8 @@
         "how": "Punish AA dive. Slower payoff in short trades after the patch \u2014 better in extended freefire.",
         "when": "Frontline into crit/AS carries who stay on you.",
         "when_not": "Ability-burst lobbies that never auto you.",
-        "buy_as": "Solo/Support shell flex. Nerfed OB48.",
-        "featured": true,
+        "buy_as": "Solo/Support shell flex. OB48 nerf still live.",
+        "featured": false,
         "patch": "OB48"
       },
       "War Flag": {
@@ -3535,82 +3764,82 @@
   },
   "role_staples": {
     "Carry": {
-      "path_count": 24,
+      "path_count": 25,
       "staples": [
         {
           "name": "Odysseus' Bow",
-          "paths": 18,
-          "pct": 75.0
+          "paths": 19,
+          "pct": 76.0
         },
         {
           "name": "Tyrfing",
           "paths": 18,
-          "pct": 75.0
+          "pct": 72.0
         },
         {
           "name": "Qin's Blade",
           "paths": 16,
-          "pct": 66.7
+          "pct": 64.0
         },
         {
           "name": "Devourer's Gauntlet",
-          "paths": 14,
-          "pct": 58.3
-        },
-        {
-          "name": "Eye of the Storm",
-          "paths": 12,
-          "pct": 50.0
+          "paths": 15,
+          "pct": 60.0
         },
         {
           "name": "Deathbringer",
+          "paths": 13,
+          "pct": 52.0
+        },
+        {
+          "name": "Eye of the Storm",
           "paths": 11,
-          "pct": 45.8
+          "pct": 44.0
         },
         {
           "name": "Spear of Desolation",
           "paths": 5,
-          "pct": 20.8
-        },
-        {
-          "name": "Book of Thoth",
-          "paths": 5,
-          "pct": 20.8
+          "pct": 20.0
         },
         {
           "name": "The Cosmic Horror",
           "paths": 5,
-          "pct": 20.8
+          "pct": 20.0
+        },
+        {
+          "name": "Book of Thoth",
+          "paths": 5,
+          "pct": 20.0
+        },
+        {
+          "name": "Soul Reaver",
+          "paths": 5,
+          "pct": 20.0
         },
         {
           "name": "Sands Of Time",
           "paths": 4,
-          "pct": 16.7
+          "pct": 16.0
         },
         {
-          "name": "Soul Reaver",
+          "name": "Riptalon",
           "paths": 4,
-          "pct": 16.7
-        },
-        {
-          "name": "Bloodforge",
-          "paths": 3,
-          "pct": 12.5
-        },
-        {
-          "name": "Tekko-Kagi",
-          "paths": 3,
-          "pct": 12.5
-        },
-        {
-          "name": "Pendulum Blade",
-          "paths": 3,
-          "pct": 12.5
+          "pct": 16.0
         },
         {
           "name": "Transcendence",
-          "paths": 3,
-          "pct": 12.5
+          "paths": 4,
+          "pct": 16.0
+        },
+        {
+          "name": "Pendulum Blade",
+          "paths": 4,
+          "pct": 16.0
+        },
+        {
+          "name": "Demon Blade",
+          "paths": 4,
+          "pct": 16.0
         }
       ]
     },
@@ -3618,12 +3847,12 @@
       "path_count": 27,
       "staples": [
         {
-          "name": "The Cosmic Horror",
-          "paths": 26,
-          "pct": 96.3
+          "name": "Spear of Desolation",
+          "paths": 25,
+          "pct": 92.6
         },
         {
-          "name": "Spear of Desolation",
+          "name": "The Cosmic Horror",
           "paths": 25,
           "pct": 92.6
         },
@@ -3634,36 +3863,36 @@
         },
         {
           "name": "Chronos' Pendant",
-          "paths": 19,
-          "pct": 70.4
+          "paths": 20,
+          "pct": 74.1
         },
         {
-          "name": "Gem of Isolation",
+          "name": "Totem of Death",
           "paths": 9,
           "pct": 33.3
         },
         {
-          "name": "Totem of Death",
-          "paths": 7,
-          "pct": 25.9
-        },
-        {
-          "name": "Soul Reaver",
-          "paths": 5,
-          "pct": 18.5
-        },
-        {
-          "name": "Divine Ruin",
-          "paths": 5,
-          "pct": 18.5
+          "name": "Gem of Isolation",
+          "paths": 8,
+          "pct": 29.6
         },
         {
           "name": "Gluttonous Grimoire",
-          "paths": 4,
-          "pct": 14.8
+          "paths": 6,
+          "pct": 22.2
+        },
+        {
+          "name": "Divine Ruin",
+          "paths": 6,
+          "pct": 22.2
         },
         {
           "name": "Spear Of The Magus",
+          "paths": 6,
+          "pct": 22.2
+        },
+        {
+          "name": "Soul Reaver",
           "paths": 4,
           "pct": 14.8
         },
@@ -3673,22 +3902,22 @@
           "pct": 14.8
         },
         {
+          "name": "Gem of Focus",
+          "paths": 3,
+          "pct": 11.1
+        },
+        {
+          "name": "Doom Orb",
+          "paths": 3,
+          "pct": 11.1
+        },
+        {
           "name": "Breastplate of Valor",
           "paths": 2,
           "pct": 7.4
         },
         {
-          "name": "Doom Orb",
-          "paths": 2,
-          "pct": 7.4
-        },
-        {
-          "name": "Polynomicon",
-          "paths": 2,
-          "pct": 7.4
-        },
-        {
-          "name": "Staff of Myrddin",
+          "name": "Soul Gem",
           "paths": 2,
           "pct": 7.4
         }
@@ -3709,66 +3938,66 @@
         },
         {
           "name": "The Crusher",
-          "paths": 19,
-          "pct": 82.6
+          "paths": 20,
+          "pct": 87.0
         },
         {
           "name": "Heartseeker",
-          "paths": 16,
-          "pct": 69.6
+          "paths": 15,
+          "pct": 65.2
         },
         {
           "name": "The Reaper",
+          "paths": 12,
+          "pct": 52.2
+        },
+        {
+          "name": "Pendulum Blade",
           "paths": 11,
           "pct": 47.8
         },
         {
-          "name": "Pendulum Blade",
-          "paths": 9,
-          "pct": 39.1
-        },
-        {
-          "name": "Arondight",
-          "paths": 8,
-          "pct": 34.8
-        },
-        {
-          "name": "Tekko-Kagi",
-          "paths": 7,
-          "pct": 30.4
-        },
-        {
           "name": "Avatar's Parashu",
+          "paths": 6,
+          "pct": 26.1
+        },
+        {
+          "name": "Bloodforge",
           "paths": 5,
           "pct": 21.7
         },
         {
-          "name": "Qin's Blade",
-          "paths": 3,
-          "pct": 13.0
-        },
-        {
-          "name": "Bloodforge",
-          "paths": 3,
-          "pct": 13.0
-        },
-        {
           "name": "Damaru",
+          "paths": 4,
+          "pct": 17.4
+        },
+        {
+          "name": "Arondight",
+          "paths": 4,
+          "pct": 17.4
+        },
+        {
+          "name": "Tekko-Kagi",
+          "paths": 2,
+          "pct": 8.7
+        },
+        {
+          "name": "Spear of Desolation",
           "paths": 1,
           "pct": 4.3
         },
         {
-          "name": "Mystical Mail",
+          "name": "The Cosmic Horror",
           "paths": 1,
           "pct": 4.3
         },
         {
-          "name": "Contagion",
+          "name": "Spear Of The Magus",
           "paths": 1,
           "pct": 4.3
         },
         {
-          "name": "Hide of the Nemean Lion",
+          "name": "Rod of Tahuti",
           "paths": 1,
           "pct": 4.3
         }
@@ -3779,11 +4008,11 @@
       "staples": [
         {
           "name": "Shifter's Shield",
-          "paths": 13,
-          "pct": 61.9
+          "paths": 12,
+          "pct": 57.1
         },
         {
-          "name": "Genji's Guard",
+          "name": "Gauntlet of Thebes",
           "paths": 10,
           "pct": 47.6
         },
@@ -3793,7 +4022,12 @@
           "pct": 47.6
         },
         {
-          "name": "Gauntlet of Thebes",
+          "name": "Genji's Guard",
+          "paths": 10,
+          "pct": 47.6
+        },
+        {
+          "name": "Prophetic Cloak",
           "paths": 9,
           "pct": 42.9
         },
@@ -3803,9 +4037,9 @@
           "pct": 38.1
         },
         {
-          "name": "Prophetic Cloak",
-          "paths": 8,
-          "pct": 38.1
+          "name": "Leviathan's Hide",
+          "paths": 6,
+          "pct": 28.6
         },
         {
           "name": "Stone of Binding",
@@ -3813,44 +4047,39 @@
           "pct": 28.6
         },
         {
-          "name": "Breastplate of Valor",
-          "paths": 6,
-          "pct": 28.6
-        },
-        {
           "name": "Gladiator's Shield",
-          "paths": 4,
-          "pct": 19.0
-        },
-        {
-          "name": "Leviathan's Hide",
-          "paths": 4,
-          "pct": 19.0
-        },
-        {
-          "name": "Wyrmskin Hide",
-          "paths": 4,
-          "pct": 19.0
+          "paths": 5,
+          "pct": 23.8
         },
         {
           "name": "Shield of the Phoenix",
-          "paths": 4,
-          "pct": 19.0
-        },
-        {
-          "name": "Kinetic Cuirass",
-          "paths": 4,
-          "pct": 19.0
-        },
-        {
-          "name": "Midgardian Mail",
-          "paths": 4,
-          "pct": 19.0
+          "paths": 5,
+          "pct": 23.8
         },
         {
           "name": "Ethereal Staff",
+          "paths": 5,
+          "pct": 23.8
+        },
+        {
+          "name": "Mystical Mail",
           "paths": 4,
           "pct": 19.0
+        },
+        {
+          "name": "Breastplate of Valor",
+          "paths": 3,
+          "pct": 14.3
+        },
+        {
+          "name": "Regrowth Striders",
+          "paths": 3,
+          "pct": 14.3
+        },
+        {
+          "name": "Yogi's Necklace",
+          "paths": 2,
+          "pct": 9.5
         }
       ]
     },
@@ -3859,18 +4088,18 @@
       "staples": [
         {
           "name": "Gauntlet of Thebes",
-          "paths": 24,
-          "pct": 96.0
+          "paths": 23,
+          "pct": 92.0
         },
         {
           "name": "Gem of Isolation",
-          "paths": 15,
-          "pct": 60.0
+          "paths": 17,
+          "pct": 68.0
         },
         {
           "name": "Prophetic Cloak",
-          "paths": 12,
-          "pct": 48.0
+          "paths": 13,
+          "pct": 52.0
         },
         {
           "name": "Contagion",
@@ -3879,13 +4108,13 @@
         },
         {
           "name": "Stone of Binding",
-          "paths": 11,
-          "pct": 44.0
+          "paths": 10,
+          "pct": 40.0
         },
         {
           "name": "Ethereal Staff",
-          "paths": 8,
-          "pct": 32.0
+          "paths": 7,
+          "pct": 28.0
         },
         {
           "name": "Gladiator's Shield",
@@ -3893,7 +4122,12 @@
           "pct": 28.0
         },
         {
-          "name": "Stygian Anchor",
+          "name": "Spectral Armor",
+          "paths": 6,
+          "pct": 24.0
+        },
+        {
+          "name": "Midgardian Mail",
           "paths": 5,
           "pct": 20.0
         },
@@ -3903,12 +4137,7 @@
           "pct": 20.0
         },
         {
-          "name": "Midgardian Mail",
-          "paths": 4,
-          "pct": 16.0
-        },
-        {
-          "name": "Alchemist Coat",
+          "name": "Genji's Guard",
           "paths": 4,
           "pct": 16.0
         },
@@ -3923,14 +4152,14 @@
           "pct": 16.0
         },
         {
-          "name": "Genji's Guard",
+          "name": "Doublet of Binding",
           "paths": 4,
           "pct": 16.0
         },
         {
-          "name": "Breastplate of Valor",
-          "paths": 4,
-          "pct": 16.0
+          "name": "Stygian Anchor",
+          "paths": 3,
+          "pct": 12.0
         }
       ]
     }
@@ -3944,42 +4173,42 @@
       "answers": {
         "heal": {
           "label": "vs heals / sustain",
-          "covered": 1,
-          "total": 24,
-          "pct": 4.2,
+          "covered": 0,
+          "total": 25,
+          "pct": 0.0,
           "missing_sample": [
             "Cupid",
             "Sol",
+            "Chronos",
             "Hachiman",
+            "Heimdallr",
             "Anhur",
-            "Xbalanque",
-            "Ishtar",
+            "Hou Yi",
+            "Princess Bari",
             "Jing Wei",
+            "Xbalanque",
             "Danzaburou",
-            "Cernunnos",
-            "Apollo",
-            "Medusa",
-            "Ullr"
+            "Ishtar"
           ]
         },
         "tanks_hp": {
           "label": "vs high HP / tanks",
-          "covered": 9,
-          "total": 24,
-          "pct": 37.5,
+          "covered": 8,
+          "total": 25,
+          "pct": 32.0,
           "missing_sample": [
             "Cupid",
             "Hachiman",
+            "Heimdallr",
             "Anhur",
-            "Xbalanque",
-            "Ishtar",
+            "Hou Yi",
             "Jing Wei",
+            "Xbalanque",
             "Danzaburou",
-            "Apollo",
+            "Ishtar",
             "Medusa",
-            "Ullr",
             "Neith",
-            "Hou Yi"
+            "Rama"
           ]
         }
       },
@@ -3999,63 +4228,14 @@
           ]
         },
         {
+          "god": "Heimdallr",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
           "god": "Anhur",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Xbalanque",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Ishtar",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Jing Wei",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Danzaburou",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Apollo",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Medusa",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Ullr",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Neith",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4069,6 +4249,48 @@
           ]
         },
         {
+          "god": "Jing Wei",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Xbalanque",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Danzaburou",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Ishtar",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Medusa",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Neith",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
           "god": "Rama",
           "missing": [
             "heal",
@@ -4076,14 +4298,21 @@
           ]
         },
         {
-          "god": "Artemis",
+          "god": "Ullr",
           "missing": [
             "heal",
             "tanks_hp"
           ]
         },
         {
-          "god": "Tsukuyomi",
+          "god": "Cernunnos",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Apollo",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4100,46 +4329,53 @@
       "answers": {
         "heal": {
           "label": "vs heals / sustain",
-          "covered": 5,
+          "covered": 6,
           "total": 27,
-          "pct": 18.5,
+          "pct": 22.2,
           "missing_sample": [
             "Sol",
             "Hel",
-            "Ah Puch",
-            "Eset",
             "Scylla",
-            "Poseidon",
-            "Baron Samedi",
-            "Princess Bari",
+            "Ah Puch",
+            "Chronos",
             "Discordia",
+            "Eset",
+            "Princess Bari",
+            "Poseidon",
             "The Morrigan",
-            "Kukulkan",
-            "Vulcan"
+            "Ra",
+            "Neith"
           ]
         },
         "tanks_hp": {
           "label": "vs high HP / tanks",
-          "covered": 7,
+          "covered": 6,
           "total": 27,
-          "pct": 25.9,
+          "pct": 22.2,
           "missing_sample": [
+            "Sol",
             "Hel",
+            "Baron Samedi",
             "Ah Puch",
+            "Chronos",
             "Eset",
             "Poseidon",
-            "Baron Samedi",
-            "Kukulkan",
-            "Vulcan",
-            "Merlin",
-            "Neith",
             "Nu Wa",
-            "Chronos",
-            "Ix Chel"
+            "The Morrigan",
+            "Ra",
+            "Merlin",
+            "Neith"
           ]
         }
       },
       "multi_gap_sample": [
+        {
+          "god": "Sol",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
         {
           "god": "Hel",
           "missing": [
@@ -4149,6 +4385,13 @@
         },
         {
           "god": "Ah Puch",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Chronos",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4169,7 +4412,21 @@
           ]
         },
         {
-          "god": "Baron Samedi",
+          "god": "The Morrigan",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Ra",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Neith",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4190,27 +4447,6 @@
           ]
         },
         {
-          "god": "Neith",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Nu Wa",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Chronos",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
           "god": "Ix Chel",
           "missing": [
             "heal",
@@ -4218,14 +4454,7 @@
           ]
         },
         {
-          "god": "Morgan Le Fay",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Ra",
+          "god": "Janus",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4239,7 +4468,7 @@
           ]
         },
         {
-          "god": "Janus",
+          "god": "Anubis",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4261,17 +4490,17 @@
           "pct": 0.0,
           "missing_sample": [
             "Ne Zha",
-            "Odin",
-            "Ratatoskr",
             "Awilix",
             "Fenrir",
+            "Aladdin",
             "Mordred",
+            "Odin",
             "Thanatos",
-            "Cernunnos",
+            "Gilgamesh",
+            "Achilles",
             "Tsukuyomi",
-            "Nemesis",
-            "Mercury",
-            "Aladdin"
+            "Hun Batz",
+            "Mercury"
           ]
         },
         "tanks_hp": {
@@ -4281,37 +4510,23 @@
           "pct": 4.3,
           "missing_sample": [
             "Ne Zha",
-            "Odin",
-            "Ratatoskr",
             "Awilix",
             "Fenrir",
-            "Mordred",
-            "Thanatos",
-            "Cernunnos",
-            "Tsukuyomi",
-            "Mercury",
             "Aladdin",
-            "Gilgamesh"
+            "Mordred",
+            "Odin",
+            "Thanatos",
+            "Gilgamesh",
+            "Achilles",
+            "Tsukuyomi",
+            "Hun Batz",
+            "Mercury"
           ]
         }
       },
       "multi_gap_sample": [
         {
           "god": "Ne Zha",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Odin",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Ratatoskr",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4332,7 +4547,21 @@
           ]
         },
         {
+          "god": "Aladdin",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
           "god": "Mordred",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Odin",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4346,7 +4575,14 @@
           ]
         },
         {
-          "god": "Cernunnos",
+          "god": "Gilgamesh",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Achilles",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4360,34 +4596,6 @@
           ]
         },
         {
-          "god": "Mercury",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Aladdin",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Gilgamesh",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
-          "god": "Pele",
-          "missing": [
-            "heal",
-            "tanks_hp"
-          ]
-        },
-        {
           "god": "Hun Batz",
           "missing": [
             "heal",
@@ -4395,7 +4603,28 @@
           ]
         },
         {
-          "god": "Ravana",
+          "god": "Mercury",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Loki",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Ratatoskr",
+          "missing": [
+            "heal",
+            "tanks_hp"
+          ]
+        },
+        {
+          "god": "Cernunnos",
           "missing": [
             "heal",
             "tanks_hp"
@@ -4414,79 +4643,79 @@
       "answers": {
         "heal": {
           "label": "vs heals / sustain",
-          "covered": 2,
+          "covered": 1,
           "total": 21,
-          "pct": 9.5,
+          "pct": 4.8,
           "missing_sample": [
             "Sun Wukong",
             "Chaac",
+            "Osiris",
+            "Mordred",
+            "Cu Chulainn",
+            "Hua Mulan",
             "Amaterasu",
             "Odin",
-            "Cu Chulainn",
             "Bellona",
-            "Hua Mulan",
-            "Osiris",
-            "Hercules",
-            "Jormungandr",
             "Gilgamesh",
-            "Horus"
+            "Achilles",
+            "Guan Yu"
           ]
         },
         "physical": {
           "label": "vs physical damage",
-          "covered": 10,
+          "covered": 5,
           "total": 21,
-          "pct": 47.6,
+          "pct": 23.8,
           "missing_sample": [
             "Sun Wukong",
             "Chaac",
+            "Osiris",
             "Mordred",
             "Hua Mulan",
-            "Guan Yu",
-            "Hercules",
-            "Jormungandr",
+            "Amaterasu",
             "Gilgamesh",
-            "Horus",
-            "Nike",
-            "Cerberus"
+            "Achilles",
+            "Guan Yu",
+            "Artio",
+            "Jormungandr",
+            "Hercules"
           ]
         },
         "magic": {
           "label": "vs magic damage",
-          "covered": 11,
+          "covered": 12,
           "total": 21,
-          "pct": 52.4,
+          "pct": 57.1,
           "missing_sample": [
             "Sun Wukong",
-            "Odin",
+            "Amaterasu",
             "Bellona",
-            "Mordred",
-            "Jormungandr",
             "Gilgamesh",
-            "Horus",
             "Artio",
+            "Jormungandr",
             "Nike",
-            "Cabrakan"
+            "Cabrakan",
+            "Horus"
           ]
         },
         "cc_dive": {
           "label": "vs CC / dive",
-          "covered": 0,
+          "covered": 1,
           "total": 21,
-          "pct": 0.0,
+          "pct": 4.8,
           "missing_sample": [
             "Sun Wukong",
             "Chaac",
+            "Osiris",
+            "Mordred",
+            "Cu Chulainn",
             "Amaterasu",
             "Odin",
-            "Cu Chulainn",
             "Bellona",
-            "Mordred",
-            "Hua Mulan",
+            "Gilgamesh",
+            "Achilles",
             "Guan Yu",
-            "Osiris",
-            "Hercules",
-            "Jormungandr"
+            "Artio"
           ]
         }
       },
@@ -4509,22 +4738,46 @@
           ]
         },
         {
-          "god": "Amaterasu",
+          "god": "Osiris",
           "missing": [
             "heal",
+            "physical",
             "cc_dive"
           ]
         },
         {
-          "god": "Odin",
+          "god": "Mordred",
           "missing": [
             "heal",
-            "magic",
+            "physical",
             "cc_dive"
           ]
         },
         {
           "god": "Cu Chulainn",
+          "missing": [
+            "heal",
+            "cc_dive"
+          ]
+        },
+        {
+          "god": "Hua Mulan",
+          "missing": [
+            "heal",
+            "physical"
+          ]
+        },
+        {
+          "god": "Amaterasu",
+          "missing": [
+            "heal",
+            "physical",
+            "magic",
+            "cc_dive"
+          ]
+        },
+        {
+          "god": "Odin",
           "missing": [
             "heal",
             "cc_dive"
@@ -4539,15 +4792,16 @@
           ]
         },
         {
-          "god": "Mordred",
+          "god": "Gilgamesh",
           "missing": [
+            "heal",
             "physical",
             "magic",
             "cc_dive"
           ]
         },
         {
-          "god": "Hua Mulan",
+          "god": "Achilles",
           "missing": [
             "heal",
             "physical",
@@ -4557,22 +4811,17 @@
         {
           "god": "Guan Yu",
           "missing": [
+            "heal",
             "physical",
             "cc_dive"
           ]
         },
         {
-          "god": "Osiris",
-          "missing": [
-            "heal",
-            "cc_dive"
-          ]
-        },
-        {
-          "god": "Hercules",
+          "god": "Artio",
           "missing": [
             "heal",
             "physical",
+            "magic",
             "cc_dive"
           ]
         },
@@ -4586,28 +4835,10 @@
           ]
         },
         {
-          "god": "Gilgamesh",
+          "god": "Hercules",
           "missing": [
             "heal",
             "physical",
-            "magic",
-            "cc_dive"
-          ]
-        },
-        {
-          "god": "Horus",
-          "missing": [
-            "heal",
-            "physical",
-            "magic",
-            "cc_dive"
-          ]
-        },
-        {
-          "god": "Artio",
-          "missing": [
-            "heal",
-            "magic",
             "cc_dive"
           ]
         }
@@ -4624,22 +4855,22 @@
       "answers": {
         "crit": {
           "label": "vs crit",
-          "covered": 2,
+          "covered": 6,
           "total": 25,
-          "pct": 8.0,
+          "pct": 24.0,
           "missing_sample": [
-            "Nox",
-            "Hel",
-            "Ganesha",
             "Kumbhakarna",
+            "Hel",
             "Baron Samedi",
-            "Bacchus",
+            "Ganesha",
+            "Artio",
             "Ares",
-            "Charon",
-            "Guan Yu",
-            "Athena",
             "Jormungandr",
-            "Khepri"
+            "Khepri",
+            "Ix Chel",
+            "Athena",
+            "Bacchus",
+            "Horus"
           ]
         },
         "attack_speed": {
@@ -4649,65 +4880,71 @@
           "pct": 32.0,
           "missing_sample": [
             "Hel",
-            "Ganesha",
             "Ymir",
-            "Kumbhakarna",
-            "Charon",
-            "Athena",
+            "Guan Yu",
+            "Artio",
+            "Ares",
             "Jormungandr",
             "Khepri",
-            "Sobek",
             "Ix Chel",
-            "Horus",
-            "Sylvanus"
+            "Yemoja",
+            "Athena",
+            "Cabrakan",
+            "Horus"
           ]
         },
         "magic": {
           "label": "vs magic damage",
-          "covered": 5,
+          "covered": 6,
           "total": 25,
-          "pct": 20.0,
-          "missing_sample": [
-            "Nox",
-            "Hel",
-            "Baron Samedi",
-            "Bacchus",
-            "Ares",
-            "Guan Yu",
-            "Athena",
-            "Jormungandr",
-            "Khepri",
-            "Sobek",
-            "Horus",
-            "Artio"
-          ]
-        },
-        "heal": {
-          "label": "vs heals / sustain",
-          "covered": 5,
-          "total": 25,
-          "pct": 20.0,
+          "pct": 24.0,
           "missing_sample": [
             "Nox",
             "Hel",
             "Ganesha",
-            "Ymir",
-            "Kumbhakarna",
-            "Baron Samedi",
-            "Charon",
-            "Athena",
+            "Artio",
+            "Ares",
             "Jormungandr",
             "Khepri",
-            "Sobek",
-            "Ix Chel"
+            "Yemoja",
+            "Athena",
+            "Bacchus",
+            "Cabrakan",
+            "Horus"
+          ]
+        },
+        "heal": {
+          "label": "vs heals / sustain",
+          "covered": 3,
+          "total": 25,
+          "pct": 12.0,
+          "missing_sample": [
+            "Kumbhakarna",
+            "Nox",
+            "Hel",
+            "Baron Samedi",
+            "Ymir",
+            "Guan Yu",
+            "Artio",
+            "Ares",
+            "Jormungandr",
+            "Khepri",
+            "Ix Chel",
+            "Yemoja"
           ]
         }
       },
       "multi_gap_sample": [
         {
-          "god": "Nox",
+          "god": "Kumbhakarna",
           "missing": [
             "crit",
+            "heal"
+          ]
+        },
+        {
+          "god": "Nox",
+          "missing": [
             "magic",
             "heal"
           ]
@@ -4722,10 +4959,9 @@
           ]
         },
         {
-          "god": "Ganesha",
+          "god": "Baron Samedi",
           "missing": [
             "crit",
-            "attack_speed",
             "heal"
           ]
         },
@@ -4737,52 +4973,30 @@
           ]
         },
         {
-          "god": "Kumbhakarna",
-          "missing": [
-            "crit",
-            "attack_speed",
-            "heal"
-          ]
-        },
-        {
-          "god": "Baron Samedi",
-          "missing": [
-            "crit",
-            "magic",
-            "heal"
-          ]
-        },
-        {
-          "god": "Bacchus",
+          "god": "Ganesha",
           "missing": [
             "crit",
             "magic"
-          ]
-        },
-        {
-          "god": "Ares",
-          "missing": [
-            "crit",
-            "magic"
-          ]
-        },
-        {
-          "god": "Charon",
-          "missing": [
-            "crit",
-            "attack_speed",
-            "heal"
           ]
         },
         {
           "god": "Guan Yu",
           "missing": [
-            "crit",
-            "magic"
+            "attack_speed",
+            "heal"
           ]
         },
         {
-          "god": "Athena",
+          "god": "Artio",
+          "missing": [
+            "crit",
+            "attack_speed",
+            "magic",
+            "heal"
+          ]
+        },
+        {
+          "god": "Ares",
           "missing": [
             "crit",
             "attack_speed",
@@ -4809,7 +5023,23 @@
           ]
         },
         {
-          "god": "Sobek",
+          "god": "Ix Chel",
+          "missing": [
+            "crit",
+            "attack_speed",
+            "heal"
+          ]
+        },
+        {
+          "god": "Yemoja",
+          "missing": [
+            "attack_speed",
+            "magic",
+            "heal"
+          ]
+        },
+        {
+          "god": "Athena",
           "missing": [
             "crit",
             "attack_speed",
@@ -4818,10 +5048,10 @@
           ]
         },
         {
-          "god": "Ix Chel",
+          "god": "Bacchus",
           "missing": [
             "crit",
-            "attack_speed",
+            "magic",
             "heal"
           ]
         }
@@ -4870,6 +5100,18 @@
           "score": 2,
           "max": 4,
           "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": true,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
+          "god": "Baron Samedi",
+          "score": 2,
+          "max": 4,
+          "parts": {
             "anti_heal": true,
             "pct_hp": false,
             "pen": true,
@@ -4902,12 +5144,24 @@
           "complete": false
         },
         {
-          "god": "Nut",
+          "god": "Morgan Le Fay",
           "score": 2,
           "max": 4,
           "parts": {
             "anti_heal": false,
             "pct_hp": true,
+            "pen": true,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
+          "god": "Nu Wa",
+          "score": 2,
+          "max": 4,
+          "parts": {
+            "anti_heal": true,
+            "pct_hp": false,
             "pen": true,
             "shred": false
           },
@@ -4936,47 +5190,11 @@
             "shred": true
           },
           "complete": false
-        },
-        {
-          "god": "Sol",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "The Morrigan",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
         }
       ],
       "weak": [
         {
           "god": "Anubis",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": false,
-            "pen": true,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Baron Samedi",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5072,7 +5290,19 @@
           "complete": false
         },
         {
-          "god": "Morgan Le Fay",
+          "god": "Nut",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": true,
+            "shred": false
+          },
+          "complete": false
+        },
+        {
+          "god": "Poseidon",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5126,9 +5356,9 @@
           "max": 4,
           "parts": {
             "anti_heal": false,
-            "pct_hp": false,
+            "pct_hp": true,
             "pen": false,
-            "shred": true
+            "shred": false
           },
           "complete": false
         },
@@ -5158,18 +5388,6 @@
         },
         {
           "god": "Guan Yu",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": true,
-            "pct_hp": false,
-            "pen": false,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Hades",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5205,7 +5423,19 @@
           "complete": false
         },
         {
-          "god": "Mordred",
+          "god": "Osiris",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Thor",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5224,9 +5454,9 @@
           "max": 4,
           "parts": {
             "anti_heal": false,
-            "pct_hp": false,
+            "pct_hp": true,
             "pen": false,
-            "shred": true
+            "shred": false
           },
           "complete": false
         },
@@ -5256,18 +5486,6 @@
         },
         {
           "god": "Guan Yu",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": true,
-            "pct_hp": false,
-            "pen": false,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Hades",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5303,7 +5521,19 @@
           "complete": false
         },
         {
-          "god": "Mordred",
+          "god": "Osiris",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Thor",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5607,30 +5837,6 @@
       "pct_complete": 0.0,
       "leaders": [
         {
-          "god": "Atlas",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": false,
-            "shred": true
-          },
-          "complete": false
-        },
-        {
-          "god": "Bacchus",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": true,
-            "pct_hp": false,
-            "pen": false,
-            "shred": true
-          },
-          "complete": false
-        },
-        {
           "god": "Cerberus",
           "score": 2,
           "max": 4,
@@ -5644,18 +5850,6 @@
         },
         {
           "god": "Ganesha",
-          "score": 2,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": false,
-            "shred": true
-          },
-          "complete": false
-        },
-        {
-          "god": "Guan Yu",
           "score": 2,
           "max": 4,
           "parts": {
@@ -5683,10 +5877,10 @@
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": false,
+            "anti_heal": true,
             "pct_hp": false,
             "pen": false,
-            "shred": true
+            "shred": false
           },
           "complete": false
         },
@@ -5695,8 +5889,8 @@
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": true,
-            "pct_hp": false,
+            "anti_heal": false,
+            "pct_hp": true,
             "pen": false,
             "shred": false
           },
@@ -5707,10 +5901,46 @@
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": true,
+            "anti_heal": false,
             "pct_hp": false,
             "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Athena",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": false,
             "shred": false
+          },
+          "complete": false
+        },
+        {
+          "god": "Atlas",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Bacchus",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
           },
           "complete": false
         },
@@ -5733,10 +5963,10 @@
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": false,
+            "anti_heal": true,
             "pct_hp": false,
             "pen": false,
-            "shred": true
+            "shred": false
           },
           "complete": false
         },
@@ -5745,8 +5975,8 @@
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": true,
-            "pct_hp": false,
+            "anti_heal": false,
+            "pct_hp": true,
             "pen": false,
             "shred": false
           },
@@ -5757,10 +5987,46 @@
           "score": 1,
           "max": 4,
           "parts": {
-            "anti_heal": true,
+            "anti_heal": false,
             "pct_hp": false,
             "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Athena",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": true,
+            "pen": false,
             "shred": false
+          },
+          "complete": false
+        },
+        {
+          "god": "Atlas",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
+          },
+          "complete": false
+        },
+        {
+          "god": "Bacchus",
+          "score": 1,
+          "max": 4,
+          "parts": {
+            "anti_heal": false,
+            "pct_hp": false,
+            "pen": false,
+            "shred": true
           },
           "complete": false
         },
@@ -5777,19 +6043,7 @@
           "complete": false
         },
         {
-          "god": "Cabrakan",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": true,
-            "pen": false,
-            "shred": false
-          },
-          "complete": false
-        },
-        {
-          "god": "Charon",
+          "god": "Guan Yu",
           "score": 1,
           "max": 4,
           "parts": {
@@ -5823,30 +6077,6 @@
             "shred": false
           },
           "complete": false
-        },
-        {
-          "god": "Kumbhakarna",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": false,
-            "pen": false,
-            "shred": true
-          },
-          "complete": false
-        },
-        {
-          "god": "Nox",
-          "score": 1,
-          "max": 4,
-          "parts": {
-            "anti_heal": false,
-            "pct_hp": false,
-            "pen": false,
-            "shred": true
-          },
-          "complete": false
         }
       ]
     }
@@ -5857,21 +6087,33 @@
         {
           "entity_name": "Hachiman",
           "trajectory": "rising",
-          "recent_5_score": 9.62974670717419,
-          "recent_10_score": 10.20220235181197,
-          "net_weighted_score": 10.20220235181197,
+          "recent_5_score": 7.404234793449324,
+          "recent_10_score": 9.089128997437639,
+          "net_weighted_score": 9.089128997437639,
           "buff_events": 13,
           "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 47",
+          "last_patch": "SMITE 2 Open Beta 49",
           "last_direction": "neutral",
-          "patches_touched": 5
+          "patches_touched": 6
+        },
+        {
+          "entity_name": "Heimdallr",
+          "trajectory": "rising",
+          "recent_5_score": 4.186839270823168,
+          "recent_10_score": 4.186839270823168,
+          "net_weighted_score": 4.186839270823168,
+          "buff_events": 4,
+          "nerf_events": 2,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "new",
+          "patches_touched": 2
         },
         {
           "entity_name": "Ne Zha",
           "trajectory": "rising",
-          "recent_5_score": 4.053301550865398,
-          "recent_10_score": 4.053301550865398,
-          "net_weighted_score": 3.6135915354734225,
+          "recent_5_score": 3.3889350297861554,
+          "recent_10_score": 3.611081155902233,
+          "net_weighted_score": 3.2193440668360536,
           "buff_events": 9,
           "nerf_events": 8,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -5879,71 +6121,23 @@
           "patches_touched": 10
         },
         {
-          "entity_name": "Ah Puch",
-          "trajectory": "rising",
-          "recent_5_score": 3.7143173018793068,
-          "recent_10_score": 3.7227357672416272,
-          "net_weighted_score": 3.026655443161722,
-          "buff_events": 4,
-          "nerf_events": 4,
-          "last_patch": "SMITE 2 Open Beta 47",
-          "last_direction": "neutral",
-          "patches_touched": 7
-        },
-        {
           "entity_name": "Chronos",
           "trajectory": "rising",
-          "recent_5_score": 3.3430985005871245,
-          "recent_10_score": 2.009587342588581,
-          "net_weighted_score": 1.8724267366975125,
+          "recent_5_score": 2.567131144635273,
+          "recent_10_score": 3.1283621687899594,
+          "net_weighted_score": 1.8181425795355126,
           "buff_events": 4,
           "nerf_events": 6,
-          "last_patch": "SMITE 2 Open Beta 48",
+          "last_patch": "SMITE 2 Open Beta 49",
           "last_direction": "neutral",
-          "patches_touched": 11
-        },
-        {
-          "entity_name": "Ganesha",
-          "trajectory": "rising",
-          "recent_5_score": 3.0454472276192157,
-          "recent_10_score": 3.0454472276192157,
-          "net_weighted_score": 3.0004320449765522,
-          "buff_events": 3,
-          "nerf_events": 3,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 7
-        },
-        {
-          "entity_name": "Nox",
-          "trajectory": "rising",
-          "recent_5_score": 2.8740054865118454,
-          "recent_10_score": 2.8740054865118454,
-          "net_weighted_score": 2.8740054865118454,
-          "buff_events": 4,
-          "nerf_events": 4,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 2
-        },
-        {
-          "entity_name": "Hel",
-          "trajectory": "rising",
-          "recent_5_score": 2.6819235038093674,
-          "recent_10_score": 2.6819235038093674,
-          "net_weighted_score": 2.6819235038093674,
-          "buff_events": 2,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 47",
-          "last_direction": "neutral",
-          "patches_touched": 3
+          "patches_touched": 12
         },
         {
           "entity_name": "Merlin",
           "trajectory": "rising",
-          "recent_5_score": 2.606640702572005,
-          "recent_10_score": 2.606640702572005,
-          "net_weighted_score": 3.0327613123406283,
+          "recent_5_score": 2.3222528605738324,
+          "recent_10_score": 2.3222528605738324,
+          "net_weighted_score": 2.7018831655898787,
           "buff_events": 5,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 48",
@@ -5953,9 +6147,9 @@
         {
           "entity_name": "Hou Yi",
           "trajectory": "rising",
-          "recent_5_score": 2.4382377774603654,
-          "recent_10_score": 2.4382377774603654,
-          "net_weighted_score": 2.211367979871112,
+          "recent_5_score": 2.1722229104607886,
+          "recent_10_score": 2.1722229104607886,
+          "net_weighted_score": 1.9701048986037646,
           "buff_events": 4,
           "nerf_events": 7,
           "last_patch": "SMITE 2 Open Beta 48",
@@ -5965,9 +6159,9 @@
         {
           "entity_name": "Baron Samedi",
           "trajectory": "rising",
-          "recent_5_score": 2.1739130434782608,
-          "recent_10_score": 2.6739130434782608,
-          "net_weighted_score": 2.9573017838022606,
+          "recent_5_score": 1.9367363437833465,
+          "recent_10_score": 2.382185702853516,
+          "net_weighted_score": 2.634656368343573,
           "buff_events": 6,
           "nerf_events": 12,
           "last_patch": "SMITE 2 Open Beta 48",
@@ -5977,9 +6171,9 @@
         {
           "entity_name": "Sol",
           "trajectory": "rising",
-          "recent_5_score": 2.0710134467909294,
-          "recent_10_score": 2.0710134467909294,
-          "net_weighted_score": 2.050926613173291,
+          "recent_5_score": 1.8450632249974444,
+          "recent_10_score": 1.8450632249974444,
+          "net_weighted_score": 1.8271678906759918,
           "buff_events": 8,
           "nerf_events": 8,
           "last_patch": "SMITE 2 Open Beta 48",
@@ -5987,85 +6181,85 @@
           "patches_touched": 19
         },
         {
-          "entity_name": "Princess Bari",
+          "entity_name": "Hel",
           "trajectory": "rising",
-          "recent_5_score": 2.0379052251195735,
-          "recent_10_score": 2.0379052251195735,
-          "net_weighted_score": 2.054763467170555,
-          "buff_events": 19,
-          "nerf_events": 18,
-          "last_patch": "SMITE 2 Open Beta 44",
+          "recent_5_score": 1.8168665670564321,
+          "recent_10_score": 2.3893222116942123,
+          "net_weighted_score": 2.3893222116942123,
+          "buff_events": 2,
+          "nerf_events": 1,
+          "last_patch": "SMITE 2 Open Beta 47",
           "last_direction": "neutral",
-          "patches_touched": 12
+          "patches_touched": 3
+        },
+        {
+          "entity_name": "Cupid",
+          "trajectory": "rising",
+          "recent_5_score": 1.7033141661844426,
+          "recent_10_score": 1.847026359256453,
+          "net_weighted_score": 2.167379331314989,
+          "buff_events": 6,
+          "nerf_events": 6,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "neutral",
+          "patches_touched": 17
+        },
+        {
+          "entity_name": "Kumbhakarna",
+          "trajectory": "rising",
+          "recent_5_score": 1.7009737660988935,
+          "recent_10_score": 1.7009737660988935,
+          "net_weighted_score": 1.7009737660988935,
+          "buff_events": 2,
+          "nerf_events": 1,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 3
+        },
+        {
+          "entity_name": "Ah Puch",
+          "trajectory": "rising",
+          "recent_5_score": 1.3889759204721746,
+          "recent_10_score": 3.3165805230107583,
+          "net_weighted_score": 2.6964434545652582,
+          "buff_events": 4,
+          "nerf_events": 4,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 8
         }
       ],
       "falling": [
         {
           "entity_name": "Izanami",
           "trajectory": "falling",
-          "recent_5_score": -7.928526462075803,
-          "recent_10_score": -7.928526462075803,
-          "net_weighted_score": -8.002003281907268,
+          "recent_5_score": -5.925191136726132,
+          "recent_10_score": -7.063514061805093,
+          "net_weighted_score": -7.128974466405975,
           "buff_events": 1,
           "nerf_events": 13,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 16
-        },
-        {
-          "entity_name": "Susano",
-          "trajectory": "falling",
-          "recent_5_score": -5.855825471037427,
-          "recent_10_score": -5.855825471037427,
-          "net_weighted_score": -5.796562670975281,
-          "buff_events": 10,
-          "nerf_events": 17,
-          "last_patch": "SMITE 2 Open Beta 45",
-          "last_direction": "neutral",
-          "patches_touched": 15
-        },
-        {
-          "entity_name": "Horus",
-          "trajectory": "falling",
-          "recent_5_score": -3.7526314031370362,
-          "recent_10_score": -4.099283218543937,
-          "net_weighted_score": -4.101598973261679,
-          "buff_events": 4,
-          "nerf_events": 13,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 8
-        },
-        {
-          "entity_name": "Nut",
-          "trajectory": "falling",
-          "recent_5_score": -2.3505243105687392,
-          "recent_10_score": -2.3505243105687392,
-          "net_weighted_score": -2.513275367813411,
-          "buff_events": 1,
-          "nerf_events": 5,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 7
-        },
-        {
-          "entity_name": "Artemis",
-          "trajectory": "falling",
-          "recent_5_score": -2.2385551377959754,
-          "recent_10_score": -2.2385551377959754,
-          "net_weighted_score": -2.4047892464233773,
-          "buff_events": 1,
-          "nerf_events": 7,
-          "last_patch": "SMITE 2 Open Beta 47",
+          "last_patch": "SMITE 2 Open Beta 49",
           "last_direction": "neutral",
           "patches_touched": 17
         },
         {
+          "entity_name": "Nut",
+          "trajectory": "falling",
+          "recent_5_score": -2.0940790952433948,
+          "recent_10_score": -2.0940790952433948,
+          "net_weighted_score": -2.2390738035186577,
+          "buff_events": 1,
+          "nerf_events": 5,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 8
+        },
+        {
           "entity_name": "Da Ji",
           "trajectory": "falling",
-          "recent_5_score": -1.8981366459627331,
-          "recent_10_score": -1.8981366459627331,
-          "net_weighted_score": -3.110420276644839,
+          "recent_5_score": -1.6910475047434017,
+          "recent_10_score": -1.6910475047434017,
+          "net_weighted_score": -2.771069437340606,
           "buff_events": 1,
           "nerf_events": 10,
           "last_patch": "SMITE 2 Open Beta 48",
@@ -6073,47 +6267,47 @@
           "patches_touched": 13
         },
         {
-          "entity_name": "Cerberus",
+          "entity_name": "Susano",
           "trajectory": "falling",
-          "recent_5_score": -1.8892612353571494,
-          "recent_10_score": -1.8892612353571494,
-          "net_weighted_score": -2.582215844329686,
-          "buff_events": 0,
-          "nerf_events": 6,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 11
-        },
-        {
-          "entity_name": "Aphrodite",
-          "trajectory": "falling",
-          "recent_5_score": -1.450381969624133,
-          "recent_10_score": -4.277941037555203,
-          "net_weighted_score": -4.045422198322323,
-          "buff_events": 8,
-          "nerf_events": 15,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
-          "patches_touched": 20
-        },
-        {
-          "entity_name": "Agni",
-          "trajectory": "falling",
-          "recent_5_score": -1.395992871232863,
-          "recent_10_score": -1.395992871232863,
-          "net_weighted_score": -1.7711677581258531,
-          "buff_events": 1,
-          "nerf_events": 11,
+          "recent_5_score": -1.4856744620959361,
+          "recent_10_score": -5.216947405800792,
+          "net_weighted_score": -5.164150253192019,
+          "buff_events": 10,
+          "nerf_events": 17,
           "last_patch": "SMITE 2 Open Beta 45",
           "last_direction": "neutral",
-          "patches_touched": 18
+          "patches_touched": 15
+        },
+        {
+          "entity_name": "Artemis",
+          "trajectory": "falling",
+          "recent_5_score": -1.4438877829048855,
+          "recent_10_score": -1.9943259027489049,
+          "net_weighted_score": -2.142423657036259,
+          "buff_events": 1,
+          "nerf_events": 7,
+          "last_patch": "SMITE 2 Open Beta 47",
+          "last_direction": "neutral",
+          "patches_touched": 17
+        },
+        {
+          "entity_name": "Horus",
+          "trajectory": "falling",
+          "recent_5_score": -1.2472067586084294,
+          "recent_10_score": -2.7008656496951953,
+          "net_weighted_score": -3.654109267604562,
+          "buff_events": 4,
+          "nerf_events": 13,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 9
         },
         {
           "entity_name": "Hecate",
           "trajectory": "falling",
-          "recent_5_score": -1.2224368670764583,
-          "recent_10_score": -1.2224368670764583,
-          "net_weighted_score": -1.7762584688910341,
+          "recent_5_score": -1.089067437885909,
+          "recent_10_score": -1.089067437885909,
+          "net_weighted_score": -1.582466393020944,
           "buff_events": 8,
           "nerf_events": 12,
           "last_patch": "SMITE 2 Open Beta 48",
@@ -6121,23 +6315,59 @@
           "patches_touched": 20
         },
         {
-          "entity_name": "Hades",
+          "entity_name": "Cerberus",
           "trajectory": "falling",
-          "recent_5_score": -1.0443743752960981,
-          "recent_10_score": -1.0443743752960981,
-          "net_weighted_score": -1.0897965854810987,
+          "recent_5_score": -0.98160163261856,
+          "recent_10_score": -1.683140412811918,
+          "net_weighted_score": -2.300492785674991,
+          "buff_events": 0,
+          "nerf_events": 6,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "neutral",
+          "patches_touched": 11
+        },
+        {
+          "entity_name": "Charon",
+          "trajectory": "new",
+          "recent_5_score": -0.8663651922789491,
+          "recent_10_score": -0.8663651922789491,
+          "net_weighted_score": -0.17618830337858774,
+          "buff_events": 3,
+          "nerf_events": 1,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 8
+        },
+        {
+          "entity_name": "Aphrodite",
+          "trajectory": "falling",
+          "recent_5_score": -0.8150970670205168,
+          "recent_10_score": -3.8112121866378823,
+          "net_weighted_score": -3.6040614508218303,
           "buff_events": 8,
-          "nerf_events": 10,
-          "last_patch": "SMITE 2 Open Beta 45",
-          "last_direction": "buff",
-          "patches_touched": 16
+          "nerf_events": 15,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 21
+        },
+        {
+          "entity_name": "Thor",
+          "trajectory": "falling",
+          "recent_5_score": -0.8070240437455162,
+          "recent_10_score": 0.6739501303616665,
+          "net_weighted_score": -0.6975743809655747,
+          "buff_events": 4,
+          "nerf_events": 11,
+          "last_patch": "SMITE 2 Open Beta 46",
+          "last_direction": "neutral",
+          "patches_touched": 21
         },
         {
           "entity_name": "Cernunnos",
-          "trajectory": "falling",
-          "recent_5_score": -0.8908987181403393,
-          "recent_10_score": -0.8908987181403393,
-          "net_weighted_score": -0.8686674505821247,
+          "trajectory": "volatile",
+          "recent_5_score": -0.7937005259840998,
+          "recent_10_score": -0.7937005259840998,
+          "net_weighted_score": -0.7738947182138516,
           "buff_events": 6,
           "nerf_events": 2,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6150,8 +6380,8 @@
           "entity_name": "Aladdin",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
-          "recent_10_score": -2.891108363809252,
-          "net_weighted_score": -3.4687983840602548,
+          "recent_10_score": 0.0,
+          "net_weighted_score": -3.090348033846561,
           "buff_events": 1,
           "nerf_events": 23,
           "last_patch": "SMITE 2 Open Beta 39",
@@ -6163,31 +6393,67 @@
           "trajectory": "volatile",
           "recent_5_score": 0.0,
           "recent_10_score": 0.0,
-          "net_weighted_score": -3.310130352916048,
+          "net_weighted_score": -2.948990888290336,
           "buff_events": 4,
           "nerf_events": 21,
           "last_patch": "SMITE 2 Open Beta 38",
           "last_direction": "neutral",
-          "patches_touched": 16
+          "patches_touched": 17
+        },
+        {
+          "entity_name": "Ganesha",
+          "trajectory": "volatile",
+          "recent_5_score": 0.013363480772105089,
+          "recent_10_score": 2.71318503125001,
+          "net_weighted_score": 2.6730810627368076,
+          "buff_events": 3,
+          "nerf_events": 3,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "neutral",
+          "patches_touched": 7
+        },
+        {
+          "entity_name": "Ratatoskr",
+          "trajectory": "volatile",
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.3071228443643614,
+          "net_weighted_score": 2.003038165044431,
+          "buff_events": 5,
+          "nerf_events": 3,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 9
+        },
+        {
+          "entity_name": "Princess Bari",
+          "trajectory": "volatile",
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.8155671527505275,
+          "net_weighted_score": 1.8305861389838467,
+          "buff_events": 19,
+          "nerf_events": 18,
+          "last_patch": "SMITE 2 Open Beta 44",
+          "last_direction": "neutral",
+          "patches_touched": 12
         },
         {
           "entity_name": "Kali",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
-          "recent_10_score": -1.2430441898369227,
-          "net_weighted_score": -2.1676133961377655,
-          "buff_events": 4,
+          "recent_10_score": 0.005952753944880748,
+          "net_weighted_score": -1.8061239960429631,
+          "buff_events": 5,
           "nerf_events": 16,
           "last_patch": "SMITE 2 Open Beta 48",
           "last_direction": "neutral",
-          "patches_touched": 15
+          "patches_touched": 16
         },
         {
           "entity_name": "Ra",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
-          "recent_10_score": -2.0036265162481905,
-          "net_weighted_score": -1.9516855996720497,
+          "recent_10_score": -1.7850282949575067,
+          "net_weighted_score": -1.7387541989607884,
           "buff_events": 18,
           "nerf_events": 15,
           "last_patch": "SMITE 2 Open Beta 42",
@@ -6195,11 +6461,23 @@
           "patches_touched": 8
         },
         {
+          "entity_name": "Agni",
+          "trajectory": "volatile",
+          "recent_5_score": -0.6824572353597229,
+          "recent_10_score": -1.2436882595144094,
+          "net_weighted_score": -1.577931085325821,
+          "buff_events": 1,
+          "nerf_events": 11,
+          "last_patch": "SMITE 2 Open Beta 45",
+          "last_direction": "neutral",
+          "patches_touched": 18
+        },
+        {
           "entity_name": "Anubis",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
           "recent_10_score": 0.0,
-          "net_weighted_score": -1.6395944929838258,
+          "net_weighted_score": -1.4607126320692498,
           "buff_events": 4,
           "nerf_events": 13,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6207,73 +6485,61 @@
           "patches_touched": 21
         },
         {
+          "entity_name": "Sun Wukong",
+          "trajectory": "volatile",
+          "recent_5_score": -0.7071067811865476,
+          "recent_10_score": 1.3731082105172363,
+          "net_weighted_score": 1.3912883501469444,
+          "buff_events": 3,
+          "nerf_events": 2,
+          "last_patch": "SMITE 2 Open Beta 47",
+          "last_direction": "neutral",
+          "patches_touched": 11
+        },
+        {
           "entity_name": "Morgan Le Fay",
           "trajectory": "volatile",
-          "recent_5_score": -0.6299605249474366,
-          "recent_10_score": -0.6299605249474366,
-          "net_weighted_score": -1.4784079308156406,
+          "recent_5_score": 0.0,
+          "recent_10_score": -0.5612310241546865,
+          "net_weighted_score": -1.3171117304521656,
           "buff_events": 4,
           "nerf_events": 8,
-          "last_patch": "SMITE 2 Open Beta 44",
+          "last_patch": "SMITE 2 Open Beta 49",
           "last_direction": "neutral",
-          "patches_touched": 10
+          "patches_touched": 11
         },
         {
-          "entity_name": "Nu Wa",
+          "entity_name": "Chaac",
           "trajectory": "volatile",
-          "recent_5_score": 0.15,
-          "recent_10_score": -0.3930682737893295,
-          "net_weighted_score": -1.3231816549302446,
-          "buff_events": 30,
-          "nerf_events": 42,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "shift",
-          "patches_touched": 26
-        },
-        {
-          "entity_name": "Thor",
-          "trajectory": "volatile",
-          "recent_5_score": 0.7564834437841251,
-          "recent_10_score": 0.7564834437841251,
-          "net_weighted_score": -0.7830007685067619,
-          "buff_events": 4,
-          "nerf_events": 11,
-          "last_patch": "SMITE 2 Open Beta 46",
-          "last_direction": "neutral",
-          "patches_touched": 21
-        },
-        {
-          "entity_name": "Ares",
-          "trajectory": "volatile",
-          "recent_5_score": -0.3711289179581638,
-          "recent_10_score": -0.3711289179581638,
-          "net_weighted_score": -0.1864283243612545,
-          "buff_events": 8,
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.1712647460619545,
+          "net_weighted_score": 1.3060192934804045,
+          "buff_events": 19,
           "nerf_events": 6,
           "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "neutral",
-          "patches_touched": 18
+          "patches_touched": 24
         }
       ],
       "new_or_fresh": [
         {
-          "entity_name": "Nox",
+          "entity_name": "Heimdallr",
           "trajectory": "rising",
-          "recent_5_score": 2.8740054865118454,
-          "recent_10_score": 2.8740054865118454,
-          "net_weighted_score": 2.8740054865118454,
+          "recent_5_score": 4.186839270823168,
+          "recent_10_score": 4.186839270823168,
+          "net_weighted_score": 4.186839270823168,
           "buff_events": 4,
-          "nerf_events": 4,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "neutral",
+          "nerf_events": 2,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "new",
           "patches_touched": 2
         },
         {
           "entity_name": "Hel",
           "trajectory": "rising",
-          "recent_5_score": 2.6819235038093674,
-          "recent_10_score": 2.6819235038093674,
-          "net_weighted_score": 2.6819235038093674,
+          "recent_5_score": 1.8168665670564321,
+          "recent_10_score": 2.3893222116942123,
+          "net_weighted_score": 2.3893222116942123,
           "buff_events": 2,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6283,45 +6549,33 @@
         {
           "entity_name": "Kumbhakarna",
           "trajectory": "rising",
-          "recent_5_score": 1.7240722596448257,
-          "recent_10_score": 1.7240722596448257,
-          "net_weighted_score": 1.7240722596448257,
+          "recent_5_score": 1.7009737660988935,
+          "recent_10_score": 1.7009737660988935,
+          "net_weighted_score": 1.7009737660988935,
           "buff_events": 2,
           "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "new",
-          "patches_touched": 2
-        },
-        {
-          "entity_name": "Kuzenbo",
-          "trajectory": "rising",
-          "recent_5_score": 1.1246255506630327,
-          "recent_10_score": 1.1246255506630327,
-          "net_weighted_score": 1.1246255506630327,
-          "buff_events": 0,
-          "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "shift",
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
           "patches_touched": 3
         },
         {
-          "entity_name": "Ravana",
+          "entity_name": "Nox",
           "trajectory": "new",
-          "recent_5_score": 0.09449407874211549,
-          "recent_10_score": 0.6185158178725503,
-          "net_weighted_score": 0.6185158178725503,
-          "buff_events": 0,
-          "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "shift",
+          "recent_5_score": 0.6908825864704018,
+          "recent_10_score": 0.6908825864704018,
+          "net_weighted_score": 0.6908825864704018,
+          "buff_events": 4,
+          "nerf_events": 6,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
           "patches_touched": 3
         },
         {
           "entity_name": "Cu Chulainn",
           "trajectory": "rising",
-          "recent_5_score": 0.013363480772105089,
-          "recent_10_score": 5.19871184967953,
-          "net_weighted_score": 5.19871184967953,
+          "recent_5_score": 0.011905507889761496,
+          "recent_10_score": 4.631525722860486,
+          "net_weighted_score": 4.631525722860486,
           "buff_events": 15,
           "nerf_events": 0,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6329,28 +6583,16 @@
           "patches_touched": 3
         }
       ],
-      "total_tracked": 95
+      "total_tracked": 96
     },
     "items": {
       "rising": [
         {
-          "entity_name": "Gluttonous Grimoire",
-          "trajectory": "rising",
-          "recent_5_score": 3.749423913700529,
-          "recent_10_score": 3.749423913700529,
-          "net_weighted_score": 4.152792523822566,
-          "buff_events": 5,
-          "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 45",
-          "last_direction": "neutral",
-          "patches_touched": 4
-        },
-        {
           "entity_name": "Selflessness",
           "trajectory": "rising",
-          "recent_5_score": 3.747584825220775,
-          "recent_10_score": 3.747584825220775,
-          "net_weighted_score": 4.129691955719069,
+          "recent_5_score": 3.338718516911377,
+          "recent_10_score": 3.338718516911377,
+          "net_weighted_score": 3.6791372696645905,
           "buff_events": 3,
           "nerf_events": 2,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6360,9 +6602,9 @@
         {
           "entity_name": "War Flag",
           "trajectory": "rising",
-          "recent_5_score": 3.747584825220775,
-          "recent_10_score": 3.747584825220775,
-          "net_weighted_score": 3.780993527151038,
+          "recent_5_score": 3.338718516911377,
+          "recent_10_score": 3.338718516911377,
+          "net_weighted_score": 3.3684822866357806,
           "buff_events": 2,
           "nerf_events": 0,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6372,21 +6614,21 @@
         {
           "entity_name": "Qin's Blade",
           "trajectory": "rising",
-          "recent_5_score": 3.3913043478260874,
-          "recent_10_score": 3.3913043478260874,
-          "net_weighted_score": 3.349470186724152,
+          "recent_5_score": 3.0213086963020204,
+          "recent_10_score": 3.0213086963020204,
+          "net_weighted_score": 2.9840386958018295,
           "buff_events": 109,
           "nerf_events": 66,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "buff",
-          "patches_touched": 7
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 8
         },
         {
           "entity_name": "Eros' Bow",
           "trajectory": "rising",
-          "recent_5_score": 3.1686398327719267,
-          "recent_10_score": 3.7298708569266132,
-          "net_weighted_score": 3.5292932270967117,
+          "recent_5_score": 2.8229371652649284,
+          "recent_10_score": 3.3229371652649284,
+          "net_weighted_score": 3.1442428119618415,
           "buff_events": 4,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 46",
@@ -6394,11 +6636,47 @@
           "patches_touched": 5
         },
         {
+          "entity_name": "Shield",
+          "trajectory": "rising",
+          "recent_5_score": 2.7695652173913046,
+          "recent_10_score": 3.1664154803833546,
+          "net_weighted_score": 3.328962556988104,
+          "buff_events": 16,
+          "nerf_events": 16,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "buff",
+          "patches_touched": 30
+        },
+        {
+          "entity_name": "Eye of the Storm",
+          "trajectory": "rising",
+          "recent_5_score": 2.620906656354486,
+          "recent_10_score": 4.039869585271683,
+          "net_weighted_score": 4.033163182604839,
+          "buff_events": 6,
+          "nerf_events": 2,
+          "last_patch": "SMITE 2 Open Beta 46",
+          "last_direction": "buff",
+          "patches_touched": 9
+        },
+        {
+          "entity_name": "Kinetic Cuirass",
+          "trajectory": "rising",
+          "recent_5_score": 1.5590727567455938,
+          "recent_10_score": 1.5590727567455938,
+          "net_weighted_score": 1.7685496097543327,
+          "buff_events": 3,
+          "nerf_events": 2,
+          "last_patch": "SMITE 2 Open Beta 48",
+          "last_direction": "buff",
+          "patches_touched": 5
+        },
+        {
           "entity_name": "Xibalban Effigy",
           "trajectory": "rising",
-          "recent_5_score": 2.9012860775367884,
-          "recent_10_score": 2.9012860775367884,
-          "net_weighted_score": 2.9012860775367884,
+          "recent_5_score": 1.3219822430878934,
+          "recent_10_score": 2.584752047435938,
+          "net_weighted_score": 2.584752047435938,
           "buff_events": 3,
           "nerf_events": 0,
           "last_patch": "SMITE 2 Open Beta 46",
@@ -6408,9 +6686,9 @@
         {
           "entity_name": "Alchemist Coat",
           "trajectory": "rising",
-          "recent_5_score": 2.292981707634164,
-          "recent_10_score": 2.292981707634164,
-          "net_weighted_score": 2.520064043942761,
+          "recent_5_score": 1.0606601717798214,
+          "recent_10_score": 2.042814464050523,
+          "net_weighted_score": 2.2451218263801658,
           "buff_events": 4,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 46",
@@ -6418,62 +6696,38 @@
           "patches_touched": 3
         },
         {
-          "entity_name": "Helm of Darkness",
+          "entity_name": "Ashwhorl Acorn",
           "trajectory": "rising",
-          "recent_5_score": 2.136124505789573,
-          "recent_10_score": 2.136124505789573,
-          "net_weighted_score": 2.1519604376526464,
-          "buff_events": 5,
+          "recent_5_score": 1.0,
+          "recent_10_score": 1.0,
+          "net_weighted_score": 1.0375,
+          "buff_events": 1,
           "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 44",
+          "last_patch": "SMITE 2 Open Beta 49",
           "last_direction": "buff",
-          "patches_touched": 7
+          "patches_touched": 2
         },
         {
-          "entity_name": "Brawler\u2019s Beat Stick",
+          "entity_name": "Lotus Sickle",
           "trajectory": "rising",
-          "recent_5_score": 1.772835495931737,
-          "recent_10_score": 3.0478354959317366,
-          "net_weighted_score": 2.9364731561641944,
-          "buff_events": 4,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 4
-        },
-        {
-          "entity_name": "Kinetic Cuirass",
-          "trajectory": "rising",
-          "recent_5_score": 1.75,
-          "recent_10_score": 2.4109911215439466,
-          "net_weighted_score": 1.9851298175015906,
-          "buff_events": 3,
-          "nerf_events": 2,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "buff",
-          "patches_touched": 5
-        },
-        {
-          "entity_name": "Stygian Anchor",
-          "trajectory": "rising",
-          "recent_5_score": 1.7323914436054506,
-          "recent_10_score": 3.0073914436054503,
-          "net_weighted_score": 3.008952937282626,
+          "recent_5_score": 0.9198447154303437,
+          "recent_10_score": 1.4198447154303437,
+          "net_weighted_score": 1.4198447154303437,
           "buff_events": 2,
           "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "shift",
           "patches_touched": 3
         },
         {
-          "entity_name": "Wyrmskin Hide",
+          "entity_name": "Health Potion",
           "trajectory": "rising",
-          "recent_5_score": 1.7323914436054506,
-          "recent_10_score": 1.7323914436054506,
-          "net_weighted_score": 1.41670727662897,
-          "buff_events": 2,
-          "nerf_events": 2,
-          "last_patch": "SMITE 2 Open Beta 44",
+          "recent_5_score": 0.7937005259840998,
+          "recent_10_score": 0.7937005259840998,
+          "net_weighted_score": 0.8011414684152007,
+          "buff_events": 1,
+          "nerf_events": 0,
+          "last_patch": "SMITE 2 Open Beta 47",
           "last_direction": "buff",
           "patches_touched": 3
         }
@@ -6482,33 +6736,21 @@
         {
           "entity_name": "Contagion",
           "trajectory": "falling",
-          "recent_5_score": -3.7931438127090304,
-          "recent_10_score": -3.7931438127090304,
-          "net_weighted_score": -3.7389695301030392,
+          "recent_5_score": -3.379306960464434,
+          "recent_10_score": -3.379306960464434,
+          "net_weighted_score": -3.3310431615345837,
           "buff_events": 3,
           "nerf_events": 3,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "nerf",
-          "patches_touched": 7
-        },
-        {
-          "entity_name": "Daybreak Gavel",
-          "trajectory": "falling",
-          "recent_5_score": -3.030341324192694,
-          "recent_10_score": -3.030341324192694,
-          "net_weighted_score": -2.9524768476026737,
-          "buff_events": 2,
-          "nerf_events": 4,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "nerf",
-          "patches_touched": 4
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 8
         },
         {
           "entity_name": "Devourer's Gauntlet",
           "trajectory": "falling",
-          "recent_5_score": -2.252098780689136,
-          "recent_10_score": -2.252098780689136,
-          "net_weighted_score": -2.2704623337529344,
+          "recent_5_score": -2.0905765704645756,
+          "recent_10_score": -2.0063919168413724,
+          "net_weighted_score": -2.0227519827264127,
           "buff_events": 46,
           "nerf_events": 40,
           "last_patch": "SMITE 2 Open Beta 46",
@@ -6518,9 +6760,9 @@
         {
           "entity_name": "Sanguine Lash",
           "trajectory": "falling",
-          "recent_5_score": -1.7099070027179195,
-          "recent_10_score": -1.7024070027179197,
-          "net_weighted_score": -1.9161296121552407,
+          "recent_5_score": -1.523353956860584,
+          "recent_10_score": -1.5166722164745314,
+          "net_weighted_score": -1.7070774152598491,
           "buff_events": 1,
           "nerf_events": 7,
           "last_patch": "SMITE 2 Open Beta 46",
@@ -6530,21 +6772,21 @@
         {
           "entity_name": "Soul Reaver",
           "trajectory": "falling",
-          "recent_5_score": -1.25,
-          "recent_10_score": -1.25,
-          "net_weighted_score": -1.1670393365431002,
+          "recent_5_score": -1.1136233976754242,
+          "recent_10_score": -1.1136233976754242,
+          "net_weighted_score": -1.0397138489456,
           "buff_events": 4,
           "nerf_events": 5,
-          "last_patch": "SMITE 2 Open Beta 48",
-          "last_direction": "buff",
-          "patches_touched": 10
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 11
         },
         {
           "entity_name": "Heartwood Charm",
           "trajectory": "falling",
-          "recent_5_score": -1.1490485194281397,
-          "recent_10_score": -0.5803174952734533,
-          "net_weighted_score": -0.49790267393186527,
+          "recent_5_score": -1.0236858530395845,
+          "recent_10_score": -0.517004112653532,
+          "net_weighted_score": -0.4435808539645461,
           "buff_events": 2,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 45",
@@ -6552,23 +6794,23 @@
           "patches_touched": 5
         },
         {
-          "entity_name": "Riptalon",
+          "entity_name": "Runic Bomb",
           "trajectory": "falling",
-          "recent_5_score": -0.9449407874211548,
-          "recent_10_score": -0.9449407874211548,
-          "net_weighted_score": -1.129633351105839,
-          "buff_events": 1,
-          "nerf_events": 4,
-          "last_patch": "SMITE 2 Open Beta 46",
-          "last_direction": "neutral",
-          "patches_touched": 5
+          "recent_5_score": -0.85,
+          "recent_10_score": -0.8387439451962202,
+          "net_weighted_score": -1.2072060024833773,
+          "buff_events": 0,
+          "nerf_events": 3,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "shift",
+          "patches_touched": 13
         },
         {
           "entity_name": "Purification Beads",
-          "trajectory": "falling",
-          "recent_5_score": -0.8908987181403393,
-          "recent_10_score": -0.8908987181403393,
-          "net_weighted_score": -0.8889455931403393,
+          "trajectory": "volatile",
+          "recent_5_score": -0.7937005259840998,
+          "recent_10_score": -0.7937005259840998,
+          "net_weighted_score": -0.7919604894252319,
           "buff_events": 1,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6576,16 +6818,28 @@
           "patches_touched": 3
         },
         {
-          "entity_name": "Freya's Tears",
+          "entity_name": "Hastened Fatalis",
           "trajectory": "volatile",
-          "recent_5_score": -0.7424534758309075,
-          "recent_10_score": -0.0814623542869608,
-          "net_weighted_score": -0.0814623542869608,
-          "buff_events": 2,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 44",
+          "recent_5_score": -0.6299605249474366,
+          "recent_10_score": 1.3575293410264426,
+          "net_weighted_score": 1.3540873546580248,
+          "buff_events": 3,
+          "nerf_events": 3,
+          "last_patch": "SMITE 2 Open Beta 45",
           "last_direction": "nerf",
-          "patches_touched": 3
+          "patches_touched": 8
+        },
+        {
+          "entity_name": "Obsidian Dagger",
+          "trajectory": "stable",
+          "recent_5_score": -0.09849468014186251,
+          "recent_10_score": -0.09849468014186251,
+          "net_weighted_score": -0.10150676554012296,
+          "buff_events": 1,
+          "nerf_events": 2,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "nerf",
+          "patches_touched": 9
         }
       ],
       "volatile": [
@@ -6593,8 +6847,8 @@
           "entity_name": "Damaru",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
-          "recent_10_score": 4.883336305670118,
-          "net_weighted_score": 4.507099154492728,
+          "recent_10_score": 4.350558054969687,
+          "net_weighted_score": 4.015368859268979,
           "buff_events": 7,
           "nerf_events": 3,
           "last_patch": "SMITE 2 Open Beta 41",
@@ -6605,8 +6859,8 @@
           "entity_name": "The Cosmic Horror",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
-          "recent_10_score": 3.592705399522073,
-          "net_weighted_score": 3.639281897727096,
+          "recent_10_score": 3.2007366350900903,
+          "net_weighted_score": 3.2422315776364115,
           "buff_events": 9,
           "nerf_events": 4,
           "last_patch": "SMITE 2 Open Beta 41",
@@ -6614,71 +6868,23 @@
           "patches_touched": 6
         },
         {
-          "entity_name": "Totem of Death",
+          "entity_name": "Daybreak Gavel",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
-          "recent_10_score": 2.0753606081035434,
-          "net_weighted_score": 1.7654222846667487,
-          "buff_events": 5,
-          "nerf_events": 5,
-          "last_patch": "SMITE 2 Open Beta 42",
+          "recent_10_score": -2.6997272012509694,
+          "net_weighted_score": -2.6303578388682523,
+          "buff_events": 2,
+          "nerf_events": 4,
+          "last_patch": "SMITE 2 Open Beta 44",
           "last_direction": "nerf",
-          "patches_touched": 8
+          "patches_touched": 4
         },
         {
-          "entity_name": "Chandra's Grace",
+          "entity_name": "Brawler\u2019s Beat Stick",
           "trajectory": "volatile",
           "recent_5_score": 0.0,
-          "recent_10_score": -1.8103923839371077,
-          "net_weighted_score": -1.623995936041275,
-          "buff_events": 15,
-          "nerf_events": 10,
-          "last_patch": "SMITE 2 Open Beta 43",
-          "last_direction": "neutral",
-          "patches_touched": 3
-        },
-        {
-          "entity_name": "Soul Locket",
-          "trajectory": "volatile",
-          "recent_5_score": 0.4454493590701696,
-          "recent_10_score": 1.4947073607506705,
-          "net_weighted_score": 1.4947073607506705,
-          "buff_events": 3,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 47",
-          "last_direction": "nerf",
-          "patches_touched": 2
-        },
-        {
-          "entity_name": "Divine Ruin",
-          "trajectory": "volatile",
-          "recent_5_score": 0.0,
-          "recent_10_score": 1.275,
-          "net_weighted_score": 1.2593289409362494,
-          "buff_events": 1,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 42",
-          "last_direction": "buff",
-          "patches_touched": 7
-        },
-        {
-          "entity_name": "Shifter's Shield",
-          "trajectory": "volatile",
-          "recent_5_score": 0.0,
-          "recent_10_score": -1.0154111161288149,
-          "net_weighted_score": -1.0550350387083598,
-          "buff_events": 3,
-          "nerf_events": 5,
-          "last_patch": "SMITE 2 Open Beta 41",
-          "last_direction": "nerf",
-          "patches_touched": 5
-        },
-        {
-          "entity_name": "The World Stone",
-          "trajectory": "volatile",
-          "recent_5_score": 0.7874506561842958,
-          "recent_10_score": 0.7874506561842958,
-          "net_weighted_score": 1.0155077616610941,
+          "recent_10_score": 2.71531273642821,
+          "net_weighted_score": 2.6161001706801974,
           "buff_events": 4,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 44",
@@ -6686,61 +6892,109 @@
           "patches_touched": 4
         },
         {
-          "entity_name": "Leviathan's Hide",
+          "entity_name": "Totem of Death",
           "trajectory": "volatile",
-          "recent_5_score": 0.5480656567042699,
-          "recent_10_score": 0.9016190472975436,
-          "net_weighted_score": 0.8804727260424998,
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.8489361054384026,
+          "net_weighted_score": 1.572812450385996,
+          "buff_events": 5,
+          "nerf_events": 5,
+          "last_patch": "SMITE 2 Open Beta 42",
+          "last_direction": "nerf",
+          "patches_touched": 8
+        },
+        {
+          "entity_name": "Stone of Binding",
+          "trajectory": "volatile",
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.1425060134577547,
+          "net_weighted_score": 1.51539578635258,
+          "buff_events": 4,
+          "nerf_events": 1,
+          "last_patch": "SMITE 2 Open Beta 44",
+          "last_direction": "buff",
+          "patches_touched": 9
+        },
+        {
+          "entity_name": "Chandra's Grace",
+          "trajectory": "volatile",
+          "recent_5_score": 0.0,
+          "recent_10_score": -1.6128762541806019,
+          "net_weighted_score": -1.446815897684292,
+          "buff_events": 15,
+          "nerf_events": 10,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "neutral",
+          "patches_touched": 4
+        },
+        {
+          "entity_name": "Hastened Fatalis",
+          "trajectory": "volatile",
+          "recent_5_score": -0.6299605249474366,
+          "recent_10_score": 1.3575293410264426,
+          "net_weighted_score": 1.3540873546580248,
+          "buff_events": 3,
+          "nerf_events": 3,
+          "last_patch": "SMITE 2 Open Beta 45",
+          "last_direction": "nerf",
+          "patches_touched": 8
+        },
+        {
+          "entity_name": "Soul Locket",
+          "trajectory": "volatile",
+          "recent_5_score": 0.39685026299204984,
+          "recent_10_score": 1.331632871687702,
+          "net_weighted_score": 1.331632871687702,
+          "buff_events": 3,
+          "nerf_events": 1,
+          "last_patch": "SMITE 2 Open Beta 47",
+          "last_direction": "nerf",
+          "patches_touched": 2
+        },
+        {
+          "entity_name": "Wyrmskin Hide",
+          "trajectory": "volatile",
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.543385316425388,
+          "net_weighted_score": 1.2621426967288405,
           "buff_events": 2,
           "nerf_events": 2,
           "last_patch": "SMITE 2 Open Beta 44",
+          "last_direction": "buff",
+          "patches_touched": 3
+        },
+        {
+          "entity_name": "Divine Ruin",
+          "trajectory": "volatile",
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.1358958656289324,
+          "net_weighted_score": 1.1219345391971354,
+          "buff_events": 1,
+          "nerf_events": 1,
+          "last_patch": "SMITE 2 Open Beta 42",
           "last_direction": "buff",
           "patches_touched": 7
         },
         {
-          "entity_name": "Arondight",
+          "entity_name": "Riptalon",
           "trajectory": "volatile",
-          "recent_5_score": 0.5437866795536834,
-          "recent_10_score": 0.5437866795536834,
-          "net_weighted_score": 0.6175690489411323,
-          "buff_events": 2,
-          "nerf_events": 2,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 8
-        },
-        {
-          "entity_name": "Polynomicon",
-          "trajectory": "volatile",
-          "recent_5_score": 0.54658339664557,
-          "recent_10_score": 0.54658339664557,
-          "net_weighted_score": 0.44480387561674395,
+          "recent_5_score": 0.0,
+          "recent_10_score": -0.8418465362320298,
+          "net_weighted_score": -1.006388904468768,
           "buff_events": 1,
-          "nerf_events": 2,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 4
-        },
-        {
-          "entity_name": "Shield Splitter",
-          "trajectory": "volatile",
-          "recent_5_score": 0.7087055905658661,
-          "recent_10_score": 0.7087055905658661,
-          "net_weighted_score": 0.366650954700426,
-          "buff_events": 5,
           "nerf_events": 4,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 6
+          "last_patch": "SMITE 2 Open Beta 46",
+          "last_direction": "neutral",
+          "patches_touched": 5
         }
       ],
       "new_or_fresh": [
         {
           "entity_name": "War Flag",
           "trajectory": "rising",
-          "recent_5_score": 3.747584825220775,
-          "recent_10_score": 3.747584825220775,
-          "net_weighted_score": 3.780993527151038,
+          "recent_5_score": 3.338718516911377,
+          "recent_10_score": 3.338718516911377,
+          "net_weighted_score": 3.3684822866357806,
           "buff_events": 2,
           "nerf_events": 0,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6750,9 +7004,9 @@
         {
           "entity_name": "Xibalban Effigy",
           "trajectory": "rising",
-          "recent_5_score": 2.9012860775367884,
-          "recent_10_score": 2.9012860775367884,
-          "net_weighted_score": 2.9012860775367884,
+          "recent_5_score": 1.3219822430878934,
+          "recent_10_score": 2.584752047435938,
+          "net_weighted_score": 2.584752047435938,
           "buff_events": 3,
           "nerf_events": 0,
           "last_patch": "SMITE 2 Open Beta 46",
@@ -6762,9 +7016,9 @@
         {
           "entity_name": "Alchemist Coat",
           "trajectory": "rising",
-          "recent_5_score": 2.292981707634164,
-          "recent_10_score": 2.292981707634164,
-          "net_weighted_score": 2.520064043942761,
+          "recent_5_score": 1.0606601717798214,
+          "recent_10_score": 2.042814464050523,
+          "net_weighted_score": 2.2451218263801658,
           "buff_events": 4,
           "nerf_events": 1,
           "last_patch": "SMITE 2 Open Beta 46",
@@ -6772,59 +7026,35 @@
           "patches_touched": 3
         },
         {
-          "entity_name": "Stygian Anchor",
+          "entity_name": "Ashwhorl Acorn",
           "trajectory": "rising",
-          "recent_5_score": 1.7323914436054506,
-          "recent_10_score": 3.0073914436054503,
-          "net_weighted_score": 3.008952937282626,
+          "recent_5_score": 1.0,
+          "recent_10_score": 1.0,
+          "net_weighted_score": 1.0375,
+          "buff_events": 1,
+          "nerf_events": 0,
+          "last_patch": "SMITE 2 Open Beta 49",
+          "last_direction": "buff",
+          "patches_touched": 2
+        },
+        {
+          "entity_name": "Lotus Sickle",
+          "trajectory": "rising",
+          "recent_5_score": 0.9198447154303437,
+          "recent_10_score": 1.4198447154303437,
+          "net_weighted_score": 1.4198447154303437,
           "buff_events": 2,
           "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 3
-        },
-        {
-          "entity_name": "Wyrmskin Hide",
-          "trajectory": "rising",
-          "recent_5_score": 1.7323914436054506,
-          "recent_10_score": 1.7323914436054506,
-          "net_weighted_score": 1.41670727662897,
-          "buff_events": 2,
-          "nerf_events": 2,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 3
-        },
-        {
-          "entity_name": "Midgardian Mail",
-          "trajectory": "rising",
-          "recent_5_score": 1.0639958663187699,
-          "recent_10_score": 1.0639958663187699,
-          "net_weighted_score": 0.8746798887139476,
-          "buff_events": 1,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 46",
+          "last_patch": "SMITE 2 Open Beta 49",
           "last_direction": "shift",
-          "patches_touched": 3
-        },
-        {
-          "entity_name": "Regrowth Striders",
-          "trajectory": "rising",
-          "recent_5_score": 1.0124365579512373,
-          "recent_10_score": 1.0124365579512373,
-          "net_weighted_score": 0.9439531150284146,
-          "buff_events": 1,
-          "nerf_events": 1,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
           "patches_touched": 3
         },
         {
           "entity_name": "Health Potion",
           "trajectory": "rising",
-          "recent_5_score": 0.8908987181403393,
-          "recent_10_score": 0.8908987181403393,
-          "net_weighted_score": 0.899250893622905,
+          "recent_5_score": 0.7937005259840998,
+          "recent_10_score": 0.7937005259840998,
+          "net_weighted_score": 0.8011414684152007,
           "buff_events": 1,
           "nerf_events": 0,
           "last_patch": "SMITE 2 Open Beta 47",
@@ -6832,114 +7062,106 @@
           "patches_touched": 3
         },
         {
-          "entity_name": "Spear Of The Magus",
+          "entity_name": "Omen Drum",
           "trajectory": "rising",
-          "recent_5_score": 0.8504467086790395,
-          "recent_10_score": 0.8504467086790395,
-          "net_weighted_score": 0.8976937480500973,
-          "buff_events": 1,
+          "recent_5_score": 0.0,
+          "recent_10_score": 3.4411927057700025,
+          "net_weighted_score": 3.4411927057700025,
+          "buff_events": 5,
           "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 2
-        },
-        {
-          "entity_name": "Ethereal Staff",
-          "trajectory": "rising",
-          "recent_5_score": 0.7874506561842958,
-          "recent_10_score": 0.7874506561842958,
-          "net_weighted_score": 0.7874506561842958,
-          "buff_events": 1,
-          "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 44",
-          "last_direction": "buff",
-          "patches_touched": 2
-        },
-        {
-          "entity_name": "Gem of Isolation",
-          "trajectory": "rising",
-          "recent_5_score": 0.7244546036895521,
-          "recent_10_score": 0.7244546036895521,
-          "net_weighted_score": 0.7244546036895521,
-          "buff_events": 1,
-          "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 44",
+          "last_patch": "SMITE 2 Open Beta 41",
           "last_direction": "buff",
           "patches_touched": 1
         },
         {
-          "entity_name": "Lotus Sickle",
+          "entity_name": "Stygian Anchor",
           "trajectory": "rising",
-          "recent_5_score": 0.7177133829043458,
-          "recent_10_score": 1.2789444070590323,
-          "net_weighted_score": 1.2789444070590323,
+          "recent_5_score": 0.0,
+          "recent_10_score": 2.6792811820543205,
+          "net_weighted_score": 2.6806723147697,
           "buff_events": 2,
           "nerf_events": 0,
-          "last_patch": "SMITE 2 Open Beta 45",
+          "last_patch": "SMITE 2 Open Beta 44",
+          "last_direction": "buff",
+          "patches_touched": 3
+        },
+        {
+          "entity_name": "Toxic Blade",
+          "trajectory": "rising",
+          "recent_5_score": 0.0,
+          "recent_10_score": 1.4894492562222061,
+          "net_weighted_score": 1.4894492562222061,
+          "buff_events": 2,
+          "nerf_events": 0,
+          "last_patch": "SMITE 2 Open Beta 42",
           "last_direction": "buff",
           "patches_touched": 2
         }
       ],
-      "total_tracked": 226
+      "total_tracked": 228
     },
     "patch_axes_avg_r5": {
-      "damage": 0.145,
-      "general": 0.103,
-      "survivability": -0.033,
-      "cooldown": -0.025,
+      "damage": 0.115,
+      "general": 0.05,
+      "utility": 0.016,
+      "survivability": -0.016,
+      "attack_speed": -0.01,
+      "cooldown": -0.008,
       "mana": -0.007,
-      "heal": 0.006,
-      "pen": -0.004,
-      "crit": 0.003,
-      "attack_speed": 0.003,
-      "utility": 0.002
+      "heal": 0.005,
+      "crit": 0.0
     },
     "axis_note": "Average recent-5 patch axes across gods \u2014 positive = meta tilted toward that axis."
   },
   "role_tiers": {
     "Carry": {
-      "count": 22,
+      "count": 23,
       "s_tier": [
         {
           "name": "Cupid",
           "rank": 1,
-          "score": 91.6
+          "score": 90.8
         },
         {
           "name": "Sol",
           "rank": 2,
-          "score": 82.5
+          "score": 85.3
         },
         {
-          "name": "Hachiman",
+          "name": "Chronos",
           "rank": 3,
-          "score": 70.2
+          "score": 64.8
         }
       ],
       "a_tier": [
         {
-          "name": "Anhur",
+          "name": "Hachiman",
           "rank": 4,
-          "score": 65.3
+          "score": 64.1
         },
         {
-          "name": "Xbalanque",
+          "name": "Heimdallr",
           "rank": 5,
-          "score": 63.5
+          "score": 63.6
         },
         {
-          "name": "Ishtar",
+          "name": "Anhur",
           "rank": 6,
-          "score": 61.5
+          "score": 62.3
+        },
+        {
+          "name": "Hou Yi",
+          "rank": 7,
+          "score": 60.1
         },
         {
           "name": "Princess Bari",
-          "rank": 7,
-          "score": 60.7
+          "rank": 8,
+          "score": 59.6
         }
       ],
       "tier_counts": {
-        "A": 4,
+        "A": 5,
         "B": 6,
         "C": 5,
         "D": 4,
@@ -6952,49 +7174,49 @@
         {
           "name": "Sol",
           "rank": 1,
-          "score": 82.5
+          "score": 85.3
         },
         {
           "name": "Nox",
           "rank": 2,
-          "score": 79.1
+          "score": 71.9
         },
         {
           "name": "Hel",
           "rank": 3,
-          "score": 73.8
+          "score": 71.7
         },
         {
-          "name": "Ah Puch",
+          "name": "Scylla",
           "rank": 4,
-          "score": 68.6
+          "score": 65.1
         }
       ],
       "a_tier": [
         {
-          "name": "Eset",
-          "rank": 5,
-          "score": 63.9
-        },
-        {
-          "name": "Scylla",
-          "rank": 6,
-          "score": 62.1
-        },
-        {
-          "name": "Poseidon",
-          "rank": 7,
-          "score": 62.0
-        },
-        {
           "name": "Baron Samedi",
-          "rank": 8,
-          "score": 61.9
+          "rank": 5,
+          "score": 64.9
         },
         {
-          "name": "Princess Bari",
+          "name": "Ah Puch",
+          "rank": 6,
+          "score": 64.8
+        },
+        {
+          "name": "Chronos",
+          "rank": 7,
+          "score": 64.8
+        },
+        {
+          "name": "Discordia",
+          "rank": 8,
+          "score": 63.3
+        },
+        {
+          "name": "Eset",
           "rank": 9,
-          "score": 60.7
+          "score": 62.4
         }
       ],
       "tier_counts": {
@@ -7011,44 +7233,44 @@
         {
           "name": "Ne Zha",
           "rank": 1,
-          "score": 82.3
+          "score": 78.5
         },
         {
-          "name": "Odin",
+          "name": "Awilix",
           "rank": 2,
-          "score": 66.3
+          "score": 65.7
         },
         {
-          "name": "Ratatoskr",
+          "name": "Fenrir",
           "rank": 3,
-          "score": 62.9
+          "score": 63.1
         }
       ],
       "a_tier": [
         {
-          "name": "Awilix",
+          "name": "Aladdin",
           "rank": 4,
-          "score": 60.9
-        },
-        {
-          "name": "Fenrir",
-          "rank": 5,
-          "score": 60.4
+          "score": 61.8
         },
         {
           "name": "Mordred",
+          "rank": 5,
+          "score": 61.5
+        },
+        {
+          "name": "Odin",
           "rank": 6,
-          "score": 60.2
+          "score": 58.1
         },
         {
           "name": "Thanatos",
           "rank": 7,
-          "score": 58.1
+          "score": 57.0
         },
         {
-          "name": "Cernunnos",
+          "name": "Gilgamesh",
           "rank": 8,
-          "score": 57.0
+          "score": 56.9
         }
       ],
       "tier_counts": {
@@ -7065,39 +7287,39 @@
         {
           "name": "Sun Wukong",
           "rank": 1,
-          "score": 74.0
+          "score": 66.8
         },
         {
           "name": "Chaac",
           "rank": 2,
-          "score": 70.3
+          "score": 64.9
         },
         {
-          "name": "Amaterasu",
+          "name": "Osiris",
           "rank": 3,
-          "score": 67.9
+          "score": 62.3
         }
       ],
       "a_tier": [
         {
-          "name": "Odin",
+          "name": "Mordred",
           "rank": 4,
-          "score": 66.3
+          "score": 61.5
         },
         {
           "name": "Cu Chulainn",
           "rank": 5,
-          "score": 65.7
+          "score": 60.9
         },
         {
-          "name": "Bellona",
+          "name": "Hua Mulan",
           "rank": 6,
-          "score": 61.0
+          "score": 59.7
         },
         {
-          "name": "Mordred",
+          "name": "Amaterasu",
           "rank": 7,
-          "score": 60.2
+          "score": 58.7
         }
       ],
       "tier_counts": {
@@ -7112,46 +7334,46 @@
       "count": 25,
       "s_tier": [
         {
-          "name": "Nox",
+          "name": "Kumbhakarna",
           "rank": 1,
-          "score": 79.1
+          "score": 81.6
+        },
+        {
+          "name": "Nox",
+          "rank": 2,
+          "score": 71.9
         },
         {
           "name": "Hel",
-          "rank": 2,
-          "score": 73.8
-        },
-        {
-          "name": "Ganesha",
           "rank": 3,
-          "score": 64.8
+          "score": 71.7
         }
       ],
       "a_tier": [
         {
-          "name": "Ymir",
-          "rank": 4,
-          "score": 64.5
-        },
-        {
-          "name": "Kumbhakarna",
-          "rank": 5,
-          "score": 62.9
-        },
-        {
           "name": "Baron Samedi",
+          "rank": 4,
+          "score": 64.9
+        },
+        {
+          "name": "Ymir",
+          "rank": 5,
+          "score": 62.6
+        },
+        {
+          "name": "Ganesha",
           "rank": 6,
-          "score": 61.9
+          "score": 59.9
         },
         {
-          "name": "Bacchus",
+          "name": "Guan Yu",
           "rank": 7,
-          "score": 59.3
+          "score": 52.2
         },
         {
-          "name": "Ares",
+          "name": "Artio",
           "rank": 8,
-          "score": 58.3
+          "score": 51.0
         }
       ],
       "tier_counts": {
@@ -7164,98 +7386,115 @@
     }
   },
   "weekly_themes": [
-    "OB48 \u00b7 Sleeping Giant Update: Kumbhakarna joins as a new Classic, Sol\u2019s Conflagration aspect got a real rework, and Nox / Love Cupid / Baron got sharper tools. Contagion and Kinetic were trimmed. Tap a chip for the short version.",
-    "Looking stronger: Kumbhakarna, Sol, Nox, Cupid, Baron Samedi.",
-    "Got trimmed: Izanami, Da Ji, Ix Chel.",
-    "Items worth a look: Soul Reaver, Qin\u2019s Blade.",
-    "Support paths under-buy anti-crit (Spectral on ~8.0% of recs) \u2014 flex Spectral almost every game.",
-    "Support/Solo anti-heal is rare in defaults (~20.0% support) \u2014 Stygian/Brawler's is a live flex.",
-    "Gods rising (r5 patch): Hachiman, Ne Zha, Ah Puch, Chronos.",
-    "Items hot (r5 patch): Gluttonous Grimoire, Selflessness, War Flag, Qin's Blade.",
-    "Patch axes (avg r5): damage +0.14, general +0.10, survivability -0.03."
+    "OB49 \u00b7 The Vigilant Update: Heimdallr joins as a new Classic with Aspect of Vigilance, Kumbha and Nox got another round of buffs, Hercules and Prey Sobek / Rakshasa Ravana sharpened up, and Contagion / Riptalon got trimmed while Demon Blade, Rage, and Pendulum picked up Strength. Tap a chip for the short version.",
+    "Looking stronger: Heimdallr, Kumbhakarna, Nox, Hercules, Ravana.",
+    "Got trimmed: Aphrodite, Bacchus, Izanami, Hades, Horus.",
+    "Items worth a look: Demon Blade, Rage, Pendulum Blade.",
+    "Support paths under-buy anti-crit (Spectral on ~24.0% of recs) \u2014 flex Spectral almost every game.",
+    "Support/Solo anti-heal is rare in defaults (~12.0% support) \u2014 Stygian/Brawler's is a live flex.",
+    "Gods rising (r5 patch): Hachiman, Heimdallr, Ne Zha, Chronos.",
+    "Items hot (r5 patch): Selflessness, War Flag, Qin's Blade, Eros' Bow.",
+    "Patch axes (avg r5): damage +0.12, general +0.05, utility +0.02."
   ],
   "patch_overview": {
-    "current_patch": "OB48",
-    "current_patch_title": "Sleeping Giant Update",
-    "headline": "OB48 \u00b7 Sleeping Giant Update",
-    "summary": "Kumbhakarna joins as a new Classic, Sol\u2019s Conflagration aspect got a real rework, and Nox / Love Cupid / Baron got sharper tools. Contagion and Kinetic were trimmed. Tap a chip for the short version.",
-    "disclaimer": "Early reads from the OB48 notes and our build model \u2014 ranked inspiration refresh is blocked (tracker 403), so ladder copy is still thin. Featured paths are guided ideas.",
+    "current_patch": "OB49",
+    "current_patch_title": "The Vigilant Update",
+    "headline": "OB49 \u00b7 The Vigilant Update",
+    "summary": "Heimdallr joins as a new Classic with Aspect of Vigilance, Kumbha and Nox got another round of buffs, Hercules and Prey Sobek / Rakshasa Ravana sharpened up, and Contagion / Riptalon got trimmed while Demon Blade, Rage, and Pendulum picked up Strength. Tap a chip for the short version.",
+    "disclaimer": "Early reads from the OB49 notes and our build model \u2014 ranked inspiration refresh is blocked (tracker 403), so ladder copy is still thin. Featured paths are guided ideas.",
     "gods": [
+      {
+        "name": "Heimdallr",
+        "role": "Carry / Solo (Vigilance)",
+        "lean": "up",
+        "why": "Brand new Classic. Vision stacks feed Strength (or Protections on Aspect of Vigilance), Bifrost map control, Gjallarhorn cone, Through the Realms banish. Hotfix already bumped passive % and base AD."
+      },
       {
         "name": "Kumbhakarna",
         "role": "Support / Mid",
         "lean": "up",
-        "why": "Brand new Classic. Sleepy second life, yawn mesmerize (or damage on Rude Awakening), Epic Uppercut knock-up. Expect to see him everywhere while people learn the nap."
-      },
-      {
-        "name": "Sol",
-        "role": "Mid (Conflagration)",
-        "lean": "up",
-        "why": "Conflagration rework: placeable Radiance fields and Stellar Burst that can snap into those fields for a second explosion. Feels like a different aspect."
+        "why": "Groggy Strike damage and INT scaling up; Rude Awakening explosion damage and scaling up. Sleepy auras now keep working after the nap. Still the new Contested bully."
       },
       {
         "name": "Nox",
         "role": "Mid",
         "lean": "up",
-        "why": "Siphon scales harder and activates faster; Night Terror\u2019s opener scales more. Same candle Mid \u2014 snappier silence into ult."
+        "why": "Shadow Lock now ticks on apply (5 ticks); Siphon Darkness INT scaling 100% \u2192 110%. Candle Mid keeps climbing."
       },
       {
-        "name": "Cupid",
-        "role": "Support (Love)",
+        "name": "Hercules",
+        "role": "Solo",
         "lean": "up",
-        "why": "Aspect of Love dropped damage stacks and doubled heal stacks; Heart Bomb initial heal is full. Real enchanter path."
+        "why": "Earthbreaker Strength scaling 65% \u2192 75%; Mitigate Wounds AS up. Preservation aspect heal/Plating also bumped."
       },
       {
-        "name": "Baron Samedi",
-        "role": "Mid",
+        "name": "Ravana",
+        "role": "Jungle (Rakshasa King)",
         "lean": "up",
-        "why": "Vivid Gaze debuff lasts longer and scales harder with protections. Stickier setup mage."
+        "why": "Tenfold Manifestation CD 45s \u2192 30s; Chain of Blows now stacks movement speed. Sticky tempo king."
       },
       {
-        "name": "Cerberus",
-        "role": "Support (Souls)",
+        "name": "Sobek",
+        "role": "Support (Prey)",
         "lean": "up",
-        "why": "Aspect of Souls Ghastly Breath now has displacement immunity \u2014 harder to interrupt the breath."
+        "why": "Aspect of Prey Tail Whip CD 13s \u2192 8s. Slap cadence is the whole buff."
+      },
+      {
+        "name": "Aphrodite",
+        "role": "Mid (Heartbreak)",
+        "lean": "down",
+        "why": "Aspect of Heartbreak linked damage trimmed. Soften the link nuke."
+      },
+      {
+        "name": "Bacchus",
+        "role": "Support (Revelry)",
+        "lean": "down",
+        "why": "Aspect of Revelry duration and bonus damage cut. Shorter party window."
       },
       {
         "name": "Izanami",
-        "role": "Carry (Sickle)",
+        "role": "Carry",
         "lean": "down",
-        "why": "Sickle root smaller, Fade Away lost MS, Dark Portal softer, base AS/AD trimmed. Still playable \u2014 less free than launch."
+        "why": "Death Draws Nigh percent pen per stack down; Dark Portal base damage down. Another trim pass."
       },
       {
-        "name": "Da Ji",
-        "role": "Jungle",
+        "name": "Hades",
+        "role": "Solo / Support",
         "lean": "down",
-        "why": "Base One Thousand Cuts lost Strength scaling and mitigation. Aspect attack-item procs got a correctness buff, but base is softer."
+        "why": "Devour Souls heal INT scaling down; Pillar protections trimmed."
       },
       {
-        "name": "Ix Chel",
-        "role": "Mid",
+        "name": "Horus",
+        "role": "Solo / Support",
         "lean": "down",
-        "why": "Threads of Light costs more mana. Slightly greedier to spam."
+        "why": "Base Fracture cleave damage reduced."
       }
     ],
     "items": [
       {
-        "name": "Soul Reaver",
-        "lean": "watch",
-        "why": "OB48 added INT scaling on the item-health bonus, then a hotfix softened the %. Still a mage shred finisher \u2014 less free than launch notes."
+        "name": "Demon Blade",
+        "lean": "up",
+        "why": "Strength 30 \u2192 35; attack speed buff 30% \u2192 35%. Crit/AS physicals love it."
       },
       {
-        "name": "Qin\u2019s Blade",
-        "lean": "watch",
-        "why": "OB48 added AD/STR scaling on the item-health bonus, then a hotfix raised the AD/STR needed. Still shred into fat tanks \u2014 greedier than day-one."
+        "name": "Rage",
+        "lean": "up",
+        "why": "Strength 30 \u2192 35. Cheaper crit power bump."
+      },
+      {
+        "name": "Pendulum Blade",
+        "lean": "up",
+        "why": "Strength 30 \u2192 35. Power ADC / ability physical core."
       },
       {
         "name": "Contagion",
         "lean": "down",
-        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine into AA freefire \u2014 worse as a greed core."
+        "why": "Max stacks 10 \u2192 8. Another trim after the OB48 cuts \u2014 still fine into freefire, worse as a greed core."
       },
       {
-        "name": "Kinetic Cuirass",
+        "name": "Riptalon",
         "lean": "down",
-        "why": "Needs 4 hits for the bonus instead of 3. Slower payoff in short trades."
+        "why": "No longer grants 10% Basic Attack Damage while above 50% Health. Big AA power item nerf."
       }
     ]
   }

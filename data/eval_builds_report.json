@@ -24,11 +24,11 @@
         ],
         "starter": "Selflessness",
         "confidence": "high",
-        "ladder_games": 331,
+        "ladder_games": 101,
         "ladder_weight": 0.5,
         "aspect": null,
         "note": "Base Support Max-HP/reflect shell; no spirit LS cores",
-        "confidence_rationale": "331 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "101 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "kuzenbo_spirits_jungle",
@@ -64,11 +64,11 @@
         ],
         "starter": "Selflessness",
         "confidence": "high",
-        "ladder_games": 331,
+        "ladder_games": 101,
         "ladder_weight": 0.5,
         "aspect": "Aspect of Spirits",
         "note": "Spirits Support may keep Thebes; must not run reflect package",
-        "confidence_rationale": "331 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "101 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "kuzenbo_base_jungle",
@@ -77,10 +77,10 @@
         "items": [
           "Gluttonous Grimoire",
           "Chronos' Pendant",
-          "Gem of Isolation",
           "Ethereal Staff",
           "Contagion",
-          "Hide of the Nemean Lion"
+          "Hide of the Nemean Lion",
+          "Mystical Mail"
         ],
         "starter": "Bumba's Golden Dagger",
         "confidence": "low",
@@ -123,32 +123,32 @@
           "Breastplate of Valor"
         ],
         "starter": "Conduit Gem",
-        "confidence": "high",
-        "ladder_games": 183,
-        "ladder_weight": 0.5,
+        "confidence": "medium",
+        "ladder_games": 72,
+        "ladder_weight": 0.36,
         "aspect": null,
         "note": "Mana Mid: Thoth bank + real tank-melt pen (Deso/Magus/Cosmic/Obsidian; Doom alone insufficient)",
-        "confidence_rationale": "183 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "72 god\u00d7role games \u2192 ladder weight 0.36; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "scylla_devourer_mid",
         "ok": true,
         "errors": [],
         "items": [
-          "Spear Of The Magus",
           "Book of Thoth",
           "Doom Orb",
+          "The Cosmic Horror",
           "Gem of Isolation",
           "Yogi's Necklace",
           "Breastplate of Valor"
         ],
         "starter": "Conduit Gem",
         "confidence": "high",
-        "ladder_games": 941,
+        "ladder_games": 345,
         "ladder_weight": 0.5,
         "aspect": "Aspect of the Devourer",
         "note": "Devourer Mid: mana bank + flat/% pen; not a Thebes support shell",
-        "confidence_rationale": "941 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "345 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "cupid_love_carry",
@@ -164,31 +164,31 @@
         ],
         "starter": "Gilded Arrow",
         "confidence": "high",
-        "ladder_games": 893,
+        "ladder_games": 358,
         "ladder_weight": 0.5,
         "aspect": "Aspect of Love",
         "note": "Love Carry: ally heal/shield identity must land a heal-amp core",
-        "confidence_rationale": "893 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "358 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "apollo_harmony_carry",
         "ok": true,
         "errors": [],
         "items": [
-          "Gem of Isolation",
           "Ethereal Staff",
           "Gauntlet of Thebes",
-          "Leviathan's Hide",
           "Contagion",
+          "Prophetic Cloak",
+          "Leviathan's Hide",
           "Gladiator's Shield"
         ],
         "starter": "Gilded Arrow",
         "confidence": "high",
-        "ladder_games": 815,
+        "ladder_games": 325,
         "ladder_weight": 0.5,
         "aspect": "Aspect of Harmony",
         "note": "Harmony Carry: item-HP stack; no crit ADC package",
-        "confidence_rationale": "815 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "325 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "thanatos_reaping_jungle",
@@ -197,18 +197,18 @@
         "items": [
           "The Crusher",
           "Titan's Bane",
-          "Leviathan's Hide",
+          "Gauntlet of Thebes",
           "Contagion",
-          "Gladiator's Shield",
-          "Hide of the Nemean Lion"
+          "Leviathan's Hide",
+          "Gladiator's Shield"
         ],
         "starter": "Bumba's Golden Dagger",
         "confidence": "high",
-        "ladder_games": 644,
+        "ladder_games": 286,
         "ladder_weight": 0.5,
         "aspect": "Aspect of Reaping",
         "note": "Reaping Jungle: permanent Max-HP shell + Contagion; jungle tempo via normalize",
-        "confidence_rationale": "644 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "286 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "ymir_support_base",
@@ -224,31 +224,31 @@
         ],
         "starter": "Selflessness",
         "confidence": "high",
-        "ladder_games": 499,
+        "ladder_games": 210,
         "ladder_weight": 0.5,
         "aspect": null,
         "note": "Ymir Support: item-prot CC shell (Thebes + BoV/Genji)",
-        "confidence_rationale": "499 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "210 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "ravana_rakshasa_solo",
         "ok": true,
         "errors": [],
         "items": [
-          "Shifter's Shield",
           "Mystical Mail",
           "Breastplate of Valor",
+          "Gladiator's Shield",
+          "Gauntlet of Thebes",
           "Spectral Armor",
-          "Alchemist Coat",
-          "Resolute Mantle"
+          "Contagion"
         ],
         "starter": "Warrior's Axe",
         "confidence": "high",
-        "ladder_games": 287,
+        "ladder_games": 205,
         "ladder_weight": 0.5,
         "aspect": "Aspect of the Rakshasa King",
         "note": "Rakshasa Solo: Plat/Damp stack (\u22651 of Spectral/Alchemist/Mystical/Shifter)",
-        "confidence_rationale": "287 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "205 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "ra_thermo_mid",
@@ -264,11 +264,11 @@
         ],
         "starter": "Conduit Gem",
         "confidence": "high",
-        "ladder_games": 935,
+        "ladder_games": 405,
         "ladder_weight": 0.5,
         "aspect": "Aspect of Thermotherapy",
         "note": "Thermo Mid: enchanter Sickle+Asclepius; no power-mage cores",
-        "confidence_rationale": "935 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "405 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
       },
       {
         "name": "danza_fellowship_carry",
@@ -283,12 +283,12 @@
           "Odysseus' Bow"
         ],
         "starter": "Gilded Arrow",
-        "confidence": "high",
-        "ladder_games": 205,
-        "ladder_weight": 0.5,
+        "confidence": "medium",
+        "ladder_games": 65,
+        "ladder_weight": 0.325,
         "aspect": "Aspect of Fellowship",
         "note": "Fellowship Carry: hybrid INT+AS clone amp (Eros/Bragi/Death Metal) + on-hit volume; no pure crit glass",
-        "confidence_rationale": "205 god\u00d7role games \u2192 ladder weight 0.50; identity_lock on \u2014 kit cores outrank thin ladder"
+        "confidence_rationale": "65 god\u00d7role games \u2192 ladder weight 0.33; identity_lock on \u2014 kit cores outrank thin ladder"
       }
     ]
   },
@@ -297,46 +297,46 @@
     "holdout": 0.3,
     "min_games": 4,
     "mean_holdout_hit_rate": 0.252,
-    "mean_train_hit_rate": 0.422,
-    "mean_path_win_affinity": -0.0249,
-    "corr_hit_vs_wr": -0.072,
+    "mean_train_hit_rate": 0.432,
+    "mean_path_win_affinity": -0.0318,
+    "corr_hit_vs_wr": -0.07,
     "win_association": {
       "n": 48,
       "median_wr": 0.5,
       "high_wr_n": 29,
       "low_wr_n": 19,
-      "high_wr_mean_affinity": -0.0219,
-      "low_wr_mean_affinity": -0.0297,
-      "gap": 0.0078
+      "high_wr_mean_affinity": -0.0238,
+      "low_wr_mean_affinity": -0.0449,
+      "gap": 0.0211
     },
     "thin_sample_n": 2,
     "thin_mean_holdout_hit_rate": 0.0,
-    "fat_sample_n": 47,
-    "fat_mean_holdout_hit_rate": 0.262,
+    "fat_sample_n": 46,
+    "fat_mean_holdout_hit_rate": 0.265,
     "locked_n": 5,
-    "locked_mean_holdout_hit_rate": 0.1,
+    "locked_mean_holdout_hit_rate": 0.067,
     "unlocked_n": 44,
-    "unlocked_mean_holdout_hit_rate": 0.269,
+    "unlocked_mean_holdout_hit_rate": 0.273,
     "rows": [
       {
         "god": "Aphrodite",
         "role": "Support",
         "games": 7,
         "role_win_rate": 0.857,
-        "ladder_games": 192,
+        "ladder_games": 106,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Lotus Sickle",
-          "Gauntlet of Thebes",
-          "Chandra's Grace",
           "Rod Of Asclepius",
-          "Shogun's Ofuda",
-          "Stone of Binding"
+          "Magi's Cloak",
+          "Gem of Isolation",
+          "Oni Hunter's Garb",
+          "Stygian Anchor"
         ],
-        "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": 0.077,
+        "holdout_hit_rate": 0.167,
+        "train_hit_rate": 0.167,
+        "path_win_affinity": 0.0352,
         "holdout_size": 9,
         "identity_lock": false
       },
@@ -345,20 +345,20 @@
         "role": "Jungle",
         "games": 6,
         "role_win_rate": 0.833,
-        "ladder_games": 719,
+        "ladder_games": 323,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "The Crusher",
           "Hydra's Lament",
           "Jotunn's Revenge",
-          "Arondight",
+          "The Reaper",
           "Heartseeker",
           "Avatar's Parashu"
         ],
         "holdout_hit_rate": 0.5,
-        "train_hit_rate": 0.5,
-        "path_win_affinity": 0.0262,
+        "train_hit_rate": 0.667,
+        "path_win_affinity": 0.0207,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -367,7 +367,7 @@
         "role": "Mid",
         "games": 4,
         "role_win_rate": 0.25,
-        "ladder_games": 674,
+        "ladder_games": 295,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -389,20 +389,20 @@
         "role": "Solo",
         "games": 4,
         "role_win_rate": 0.75,
-        "ladder_games": 102,
-        "ladder_weight": 1.0,
-        "confidence": "high",
+        "ladder_games": 47,
+        "ladder_weight": 0.47,
+        "confidence": "medium",
         "algo_items": [
           "Prophetic Cloak",
-          "Genji's Guard",
-          "Midgardian Mail",
-          "Eye of the Storm",
-          "Doublet of Binding",
-          "Xibalban Effigy"
+          "Runeforged Hammer",
+          "Phoenix Feather",
+          "Shield of the Phoenix",
+          "Stone of Binding",
+          "Eye of the Storm"
         ],
         "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.167,
-        "path_win_affinity": -0.0184,
+        "path_win_affinity": -0.0212,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -411,7 +411,7 @@
         "role": "Solo",
         "games": 4,
         "role_win_rate": 0.5,
-        "ladder_games": 617,
+        "ladder_games": 210,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -433,20 +433,20 @@
         "role": "Mid",
         "games": 6,
         "role_win_rate": 0.5,
-        "ladder_games": 591,
+        "ladder_games": 221,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
+          "Spear Of The Magus",
           "Gluttonous Grimoire",
           "Spear of Desolation",
           "The Cosmic Horror",
           "Ethereal Staff",
-          "Bancroft's Talon",
-          "Gladiator's Shield"
+          "Totem of Death"
         ],
         "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.333,
-        "path_win_affinity": 0.0102,
+        "path_win_affinity": 0.0031,
         "holdout_size": 8,
         "identity_lock": false
       },
@@ -455,7 +455,7 @@
         "role": "Carry",
         "games": 4,
         "role_win_rate": 0.75,
-        "ladder_games": 712,
+        "ladder_games": 201,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -477,7 +477,7 @@
         "role": "Support",
         "games": 5,
         "role_win_rate": 1.0,
-        "ladder_games": 499,
+        "ladder_games": 210,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -499,7 +499,7 @@
         "role": "Solo",
         "games": 11,
         "role_win_rate": 0.364,
-        "ladder_games": 506,
+        "ladder_games": 375,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -521,7 +521,7 @@
         "role": "Jungle",
         "games": 7,
         "role_win_rate": 0.143,
-        "ladder_games": 323,
+        "ladder_games": 107,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -529,12 +529,12 @@
           "Hydra's Lament",
           "The Crusher",
           "The Reaper",
-          "Qin's Blade",
-          "Heartseeker"
+          "Heartseeker",
+          "Avatar's Parashu"
         ],
-        "holdout_hit_rate": 0.5,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": 0.0175,
+        "holdout_hit_rate": 0.667,
+        "train_hit_rate": 0.833,
+        "path_win_affinity": 0.0207,
         "holdout_size": 9,
         "identity_lock": false
       },
@@ -543,7 +543,7 @@
         "role": "Jungle",
         "games": 11,
         "role_win_rate": 0.818,
-        "ladder_games": 629,
+        "ladder_games": 285,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -565,20 +565,20 @@
         "role": "Solo",
         "games": 10,
         "role_win_rate": 0.2,
-        "ladder_games": 287,
+        "ladder_games": 205,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
+          "Shifter's Shield",
           "Prophetic Cloak",
           "Gladiator's Shield",
           "Gauntlet of Thebes",
           "Leviathan's Hide",
-          "Wyrmskin Hide",
           "Contagion"
         ],
         "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0341,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.0408,
         "holdout_size": 12,
         "identity_lock": false
       },
@@ -587,20 +587,20 @@
         "role": "Carry",
         "games": 5,
         "role_win_rate": 0.4,
-        "ladder_games": 898,
+        "ladder_games": 357,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Tyrfing",
           "Devourer's Gauntlet",
           "Tekko-Kagi",
-          "Qin's Blade",
-          "Bloodforge",
-          "Odysseus' Bow"
+          "Odysseus' Bow",
+          "Riptalon",
+          "Deathbringer"
         ],
-        "holdout_hit_rate": 0.167,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0063,
+        "holdout_hit_rate": 0.333,
+        "train_hit_rate": 0.667,
+        "path_win_affinity": -0.0408,
         "holdout_size": 7,
         "identity_lock": false
       },
@@ -609,7 +609,7 @@
         "role": "Carry",
         "games": 11,
         "role_win_rate": 0.455,
-        "ladder_games": 1093,
+        "ladder_games": 385,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -631,7 +631,7 @@
         "role": "Mid",
         "games": 6,
         "role_win_rate": 0.5,
-        "ladder_games": 902,
+        "ladder_games": 455,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -653,20 +653,20 @@
         "role": "Jungle",
         "games": 6,
         "role_win_rate": 0.5,
-        "ladder_games": 644,
+        "ladder_games": 286,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Jotunn's Revenge",
-          "Tekko-Kagi",
           "Hydra's Lament",
           "The Reaper",
+          "Bloodforge",
           "The Crusher",
           "Heartseeker"
         ],
-        "holdout_hit_rate": 1.0,
+        "holdout_hit_rate": 0.833,
         "train_hit_rate": 0.833,
-        "path_win_affinity": 0.0221,
+        "path_win_affinity": 0.0175,
         "holdout_size": 8,
         "identity_lock": false
       },
@@ -675,7 +675,7 @@
         "role": "Support",
         "games": 6,
         "role_win_rate": 1.0,
-        "ladder_games": 303,
+        "ladder_games": 124,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -697,7 +697,7 @@
         "role": "Carry",
         "games": 7,
         "role_win_rate": 0.429,
-        "ladder_games": 786,
+        "ladder_games": 320,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -706,11 +706,11 @@
           "Qin's Blade",
           "Odysseus' Bow",
           "Eye of the Storm",
-          "Deathbringer"
+          "Demon Blade"
         ],
         "holdout_hit_rate": 0.167,
-        "train_hit_rate": 0.5,
-        "path_win_affinity": -0.0189,
+        "train_hit_rate": 0.333,
+        "path_win_affinity": -0.0342,
         "holdout_size": 7,
         "identity_lock": false
       },
@@ -719,7 +719,7 @@
         "role": "Mid",
         "games": 6,
         "role_win_rate": 0.833,
-        "ladder_games": 1318,
+        "ladder_games": 732,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -741,16 +741,16 @@
         "role": "Solo",
         "games": 6,
         "role_win_rate": 0.5,
-        "ladder_games": 204,
-        "ladder_weight": 1.0,
-        "confidence": "high",
+        "ladder_games": 53,
+        "ladder_weight": 0.53,
+        "confidence": "medium",
         "algo_items": [
           "Breastplate of Valor",
           "Genji's Guard",
           "Gauntlet of Thebes",
           "Spectral Armor",
           "Contagion",
-          "Stone of Binding"
+          "Gluttonous Grimoire"
         ],
         "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.333,
@@ -763,15 +763,15 @@
         "role": "Support",
         "games": 5,
         "role_win_rate": 0.6,
-        "ladder_games": 283,
+        "ladder_games": 147,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Gauntlet of Thebes",
           "Prophetic Cloak",
-          "Leviathan's Hide",
           "Contagion",
           "Gladiator's Shield",
+          "Wyrmskin Hide",
           "Ethereal Staff"
         ],
         "holdout_hit_rate": 0.167,
@@ -790,15 +790,15 @@
         "confidence": "low",
         "algo_items": [
           "Jotunn's Revenge",
-          "Tekko-Kagi",
-          "Hydra's Lament",
-          "Bloodforge",
           "The Crusher",
+          "Hydra's Lament",
+          "Damaru",
+          "Bloodforge",
           "Heartseeker"
         ],
         "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.0,
-        "path_win_affinity": 0.0276,
+        "path_win_affinity": 0.023,
         "holdout_size": 8,
         "identity_lock": false
       },
@@ -807,20 +807,20 @@
         "role": "Support",
         "games": 4,
         "role_win_rate": 0.5,
-        "ladder_games": 220,
+        "ladder_games": 124,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Lotus Sickle",
-          "Chandra's Grace",
+          "Leviathan's Hide",
           "Gem of Isolation",
-          "Stygian Anchor",
-          "Midgardian Mail",
+          "Stone of Binding",
+          "Doublet of Binding",
           "Rod Of Asclepius"
         ],
-        "holdout_hit_rate": 0.167,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0048,
+        "holdout_hit_rate": 0.0,
+        "train_hit_rate": 0.167,
+        "path_win_affinity": 0.0276,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -829,7 +829,7 @@
         "role": "Carry",
         "games": 11,
         "role_win_rate": 0.545,
-        "ladder_games": 571,
+        "ladder_games": 247,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -851,7 +851,7 @@
         "role": "Mid",
         "games": 6,
         "role_win_rate": 0.333,
-        "ladder_games": 251,
+        "ladder_games": 139,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -873,20 +873,20 @@
         "role": "Carry",
         "games": 4,
         "role_win_rate": 0.25,
-        "ladder_games": 169,
-        "ladder_weight": 1.0,
-        "confidence": "high",
+        "ladder_games": 73,
+        "ladder_weight": 0.73,
+        "confidence": "medium",
         "algo_items": [
           "Book of Thoth",
           "Gluttonous Grimoire",
           "The Cosmic Horror",
           "Spear of Desolation",
-          "The World Stone",
+          "Rod of Tahuti",
           "Soul Reaver"
         ],
         "holdout_hit_rate": 0.0,
-        "train_hit_rate": 0.167,
-        "path_win_affinity": 0.0395,
+        "train_hit_rate": 0.333,
+        "path_win_affinity": 0.0083,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -895,7 +895,7 @@
         "role": "Carry",
         "games": 5,
         "role_win_rate": 0.2,
-        "ladder_games": 316,
+        "ladder_games": 133,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -917,7 +917,7 @@
         "role": "Support",
         "games": 5,
         "role_win_rate": 0.4,
-        "ladder_games": 597,
+        "ladder_games": 269,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -925,12 +925,12 @@
           "Prophetic Cloak",
           "Contagion",
           "Gladiator's Shield",
-          "Mystical Mail",
-          "Breastplate of Valor"
+          "Ethereal Staff",
+          "Hide of the Nemean Lion"
         ],
-        "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0784,
+        "holdout_hit_rate": 0.167,
+        "train_hit_rate": 0.167,
+        "path_win_affinity": -0.1509,
         "holdout_size": 7,
         "identity_lock": true
       },
@@ -939,7 +939,7 @@
         "role": "Carry",
         "games": 4,
         "role_win_rate": null,
-        "ladder_games": 451,
+        "ladder_games": 198,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -961,7 +961,7 @@
         "role": "Carry",
         "games": 10,
         "role_win_rate": 0.6,
-        "ladder_games": 658,
+        "ladder_games": 217,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -970,11 +970,11 @@
           "Qin's Blade",
           "Eye of the Storm",
           "Odysseus' Bow",
-          "Deathbringer"
+          "Demon Blade"
         ],
         "holdout_hit_rate": 0.333,
         "train_hit_rate": 0.5,
-        "path_win_affinity": -0.0189,
+        "path_win_affinity": -0.0342,
         "holdout_size": 9,
         "identity_lock": false
       },
@@ -983,7 +983,7 @@
         "role": "Mid",
         "games": 12,
         "role_win_rate": 0.5,
-        "ladder_games": 758,
+        "ladder_games": 269,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -1005,7 +1005,7 @@
         "role": "Carry",
         "games": 4,
         "role_win_rate": 0.25,
-        "ladder_games": 642,
+        "ladder_games": 189,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -1027,7 +1027,7 @@
         "role": "Jungle",
         "games": 6,
         "role_win_rate": 0.667,
-        "ladder_games": 942,
+        "ladder_games": 442,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -1049,7 +1049,7 @@
         "role": "Support",
         "games": 5,
         "role_win_rate": 0.8,
-        "ladder_games": 529,
+        "ladder_games": 223,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -1071,7 +1071,7 @@
         "role": "Jungle",
         "games": 6,
         "role_win_rate": 0.167,
-        "ladder_games": 458,
+        "ladder_games": 169,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -1093,16 +1093,16 @@
         "role": "Mid",
         "games": 4,
         "role_win_rate": 0.5,
-        "ladder_games": 485,
+        "ladder_games": 226,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
+          "Gluttonous Grimoire",
           "Book of Thoth",
           "Chronos' Pendant",
           "Spear of Desolation",
           "The Cosmic Horror",
-          "Gem of Isolation",
-          "Prophetic Cloak"
+          "Gem of Isolation"
         ],
         "holdout_hit_rate": 0.333,
         "train_hit_rate": 0.333,
@@ -1115,20 +1115,20 @@
         "role": "Jungle",
         "games": 4,
         "role_win_rate": 0.25,
-        "ladder_games": 261,
-        "ladder_weight": 1.0,
+        "ladder_games": 97,
+        "ladder_weight": 0.97,
         "confidence": "high",
         "algo_items": [
           "Tyrfing",
-          "The Reaper",
           "Jotunn's Revenge",
+          "Pendulum Blade",
           "Hydra's Lament",
           "Hastened Fatalis",
-          "Qin's Blade"
+          "Runeforged Hammer"
         ],
         "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.333,
-        "path_win_affinity": -0.1037,
+        "path_win_affinity": -0.1286,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -1137,7 +1137,7 @@
         "role": "Mid",
         "games": 7,
         "role_win_rate": 0.429,
-        "ladder_games": 739,
+        "ladder_games": 342,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -1159,20 +1159,20 @@
         "role": "Carry",
         "games": 5,
         "role_win_rate": 0.6,
-        "ladder_games": 886,
+        "ladder_games": 336,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
+          "Devourer's Gauntlet",
           "Tyrfing",
           "Qin's Blade",
-          "Eye of the Storm",
-          "Tekko-Kagi",
+          "The Reaper",
           "Odysseus' Bow",
           "Deathbringer"
         ],
         "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.0,
-        "path_win_affinity": -0.0036,
+        "path_win_affinity": -0.0189,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -1181,20 +1181,20 @@
         "role": "Mid",
         "games": 10,
         "role_win_rate": 0.6,
-        "ladder_games": 935,
+        "ladder_games": 405,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Spear of Desolation",
           "Chronos' Pendant",
+          "Gem of Focus",
           "The Cosmic Horror",
           "Gem of Isolation",
-          "Polynomicon",
-          "Ancient Signet"
+          "Jade Scepter"
         ],
         "holdout_hit_rate": 0.167,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": -0.0732,
+        "train_hit_rate": 0.5,
+        "path_win_affinity": -0.056,
         "holdout_size": 10,
         "identity_lock": false
       },
@@ -1203,20 +1203,20 @@
         "role": "Support",
         "games": 11,
         "role_win_rate": 0.273,
-        "ladder_games": 651,
+        "ladder_games": 272,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Gauntlet of Thebes",
           "Prophetic Cloak",
-          "Leviathan's Hide",
           "Gladiator's Shield",
           "Contagion",
-          "Ethereal Staff"
+          "Ethereal Staff",
+          "Hide of the Nemean Lion"
         ],
         "holdout_hit_rate": 0.5,
-        "train_hit_rate": 0.667,
-        "path_win_affinity": -0.0993,
+        "train_hit_rate": 0.833,
+        "path_win_affinity": -0.1509,
         "holdout_size": 13,
         "identity_lock": false
       },
@@ -1225,7 +1225,7 @@
         "role": "Jungle",
         "games": 5,
         "role_win_rate": 0.8,
-        "ladder_games": 488,
+        "ladder_games": 221,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
@@ -1247,20 +1247,20 @@
         "role": "Carry",
         "games": 4,
         "role_win_rate": 0.5,
-        "ladder_games": 815,
+        "ladder_games": 325,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Tyrfing",
           "Devourer's Gauntlet",
-          "Qin's Blade",
           "Tekko-Kagi",
+          "Riptalon",
           "Odysseus' Bow",
           "Deathbringer"
         ],
         "holdout_hit_rate": 0.167,
-        "train_hit_rate": 0.5,
-        "path_win_affinity": -0.0189,
+        "train_hit_rate": 0.667,
+        "path_win_affinity": -0.0408,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -1269,20 +1269,20 @@
         "role": "Carry",
         "games": 4,
         "role_win_rate": 1.0,
-        "ladder_games": 436,
+        "ladder_games": 136,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Tyrfing",
-          "The Executioner",
           "Devourer's Gauntlet",
+          "Qin's Blade",
           "Eye of the Storm",
           "Odysseus' Bow",
           "Demon Blade"
         ],
-        "holdout_hit_rate": 0.333,
-        "train_hit_rate": 0.5,
-        "path_win_affinity": -0.055,
+        "holdout_hit_rate": 0.5,
+        "train_hit_rate": 0.333,
+        "path_win_affinity": -0.0342,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -1291,20 +1291,20 @@
         "role": "Solo",
         "games": 4,
         "role_win_rate": 0.75,
-        "ladder_games": 314,
-        "ladder_weight": 1.0,
+        "ladder_games": 89,
+        "ladder_weight": 0.89,
         "confidence": "high",
         "algo_items": [
           "Ethereal Staff",
           "Prophetic Cloak",
+          "Gladiator's Shield",
           "Gauntlet of Thebes",
-          "Contagion",
-          "Gluttonous Grimoire",
-          "Wyrmskin Hide"
+          "Leviathan's Hide",
+          "Contagion"
         ],
-        "holdout_hit_rate": 0.0,
+        "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.167,
-        "path_win_affinity": 0.0112,
+        "path_win_affinity": 0.0041,
         "holdout_size": 4,
         "identity_lock": false
       },
@@ -1313,20 +1313,20 @@
         "role": "Support",
         "games": 6,
         "role_win_rate": 0.333,
-        "ladder_games": 668,
+        "ladder_games": 322,
         "ladder_weight": 1.0,
         "confidence": "high",
         "algo_items": [
           "Gauntlet of Thebes",
+          "Prophetic Cloak",
           "Contagion",
           "Gem of Isolation",
           "Stone of Binding",
-          "Doublet of Binding",
           "Ethereal Staff"
         ],
         "holdout_hit_rate": 0.0,
-        "train_hit_rate": 0.167,
-        "path_win_affinity": -0.0694,
+        "train_hit_rate": 0.333,
+        "path_win_affinity": -0.0993,
         "holdout_size": 7,
         "identity_lock": true
       },
@@ -1335,20 +1335,20 @@
         "role": "Mid",
         "games": 5,
         "role_win_rate": 0.8,
-        "ladder_games": 188,
-        "ladder_weight": 1.0,
-        "confidence": "high",
+        "ladder_games": 74,
+        "ladder_weight": 0.74,
+        "confidence": "medium",
         "algo_items": [
+          "Spear Of The Magus",
           "Spear of Desolation",
           "Book of Thoth",
           "The Cosmic Horror",
-          "Soul Reaver",
           "Alchemist Coat",
           "Totem of Death"
         ],
         "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.167,
-        "path_win_affinity": -0.0236,
+        "path_win_affinity": -0.0206,
         "holdout_size": 6,
         "identity_lock": false
       },
@@ -1361,16 +1361,16 @@
         "ladder_weight": 0.04,
         "confidence": "low",
         "algo_items": [
+          "Amanita Charm",
           "Gauntlet of Thebes",
+          "Shield of the Phoenix",
           "Gem of Isolation",
           "Stone of Binding",
-          "Regrowth Striders",
-          "Xibalban Effigy",
           "Spectral Armor"
         ],
         "holdout_hit_rate": 0.0,
         "train_hit_rate": 0.0,
-        "path_win_affinity": 0.0017,
+        "path_win_affinity": -0.0224,
         "holdout_size": 5,
         "identity_lock": false
       },
@@ -1379,20 +1379,20 @@
         "role": "Mid",
         "games": 5,
         "role_win_rate": 0.4,
-        "ladder_games": 208,
-        "ladder_weight": 1.0,
-        "confidence": "high",
+        "ladder_games": 71,
+        "ladder_weight": 0.71,
+        "confidence": "medium",
         "algo_items": [
           "Gem of Focus",
-          "Gluttonous Grimoire",
           "Spear of Desolation",
-          "The Cosmic Horror",
+          "Chronos' Pendant",
           "Soul Gem",
-          "Heartwood Charm"
+          "Heartwood Charm",
+          "Totem of Death"
         ],
         "holdout_hit_rate": 0.167,
         "train_hit_rate": 0.333,
-        "path_win_affinity": -0.0171,
+        "path_win_affinity": -0.017,
         "holdout_size": 5,
         "identity_lock": false
       }
@@ -1404,8 +1404,8 @@
     "unit_ok": true,
     "holdout_mean_hit_rate": 0.252,
     "holdout_n": 49,
-    "mean_path_win_affinity": -0.0249,
-    "corr_hit_vs_wr": -0.072,
-    "win_assoc_gap": 0.0078
+    "mean_path_win_affinity": -0.0318,
+    "corr_hit_vs_wr": -0.07,
+    "win_assoc_gap": 0.0211
   }
 }

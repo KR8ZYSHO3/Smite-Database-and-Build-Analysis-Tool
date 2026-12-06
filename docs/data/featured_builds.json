@@ -1,295 +1,312 @@
 {
   "title": "Featured Builds",
-  "blurb": "OB48 \u00b7 Sleeping Giant \u2014 new Classic Kumbhakarna, Sol Conflagration rework, and the patch\u2019s real buffs. Plain English on the kit, the items, and how to play them.",
+  "blurb": "OB49 \u00b7 The Vigilant Update \u2014 new Classic Heimdallr, Aspect of Vigilance, and the patch\u2019s real buffs. Plain English on the kit, the items, and how to play them.",
   "builds": [
     {
-      "id": "kumbha-support",
-      "god": "Kumbhakarna",
-      "role": "Support",
+      "id": "heimdallr-carry",
+      "god": "Heimdallr",
+      "role": "Carry",
       "aspect": null,
-      "patch": "OB48",
-      "patch_label": "OB48 \u00b7 Sleeping Giant",
-      "headline": "Sleepy lockdown Support",
-      "tagline": "New Classic. Die into a nap, yawn to mesmerize, then uppercut the dive off your Carry.",
-      "hook_label": "New god \u00b7 Sleepy second life",
-      "ability_plain": "Kumbhakarna is the new Classic Support. Sleepy: when you would die you fall asleep instead \u2014 if you survive the nap you wake with a chunk of health and mana. Throw Back dashes into the first enemy and can yeet minions through the wave. Groggy Strike roots after a windup. Mighty Yawn mesmerizes nearby gods (they wake early if damaged, then take a slow and attack-speed cut). You can Yawn while asleep. Epic Uppercut dashes, uppercuts the first god, then knocks back the landing zone. You\u2019re a peel tank: nap, yawn the assassin, uppercut the clump.",
-      "playstyle": "Selflessness into Thebes. Genji and Alchemist for magical poke. Isolation and Binding so yawned targets stay stuck. Wyrmskin when the ADC is the problem. Save Beads for the real dive; your passive is the panic button. Level ult, then Throw Back, then Yawn, then Groggy. Skills 4 > 1 > 2 > 3.",
-      "starter_why": "Selflessness \u2014 Support gold and shared sustain for the new tank.",
-      "relics_why": "Beads and Aegis \u2014 classic Support peel while Sleepy covers the true death.",
+      "patch": "OB49",
+      "patch_label": "OB49 \u00b7 The Vigilant",
+      "headline": "Vision power Carry",
+      "tagline": "New Classic. See the map, stack The Vigilant, horn the wave, then banish someone through the realms.",
+      "hook_label": "New god \u00b7 vision Strength stacks",
+      "ability_plain": "Heimdallr is the new Classic Carry. The Vigilant: every enemy god you have vision of grants Strength from items and Attack Damage (up to 5). When they leave vision you keep seeing them for a few seconds \u2014 even stealthed. Piercing Sight throws your sword to reveal, then calls it down for damage; revealed gods double their passive grant. Gjallarhorn channels a cone of damage and slow, then knocks back \u2014 full channel hits harder and needs no line of sight. Bifrost drops two portals you can hop between; enemies crossing the link are revealed. Through the Realms dashes, stuns the first god, strikes them, and banishes them to a random spot in front of you. Crit bonus is capped at 50%. Hotfix bumped passive stacks to 5% STR/AD and raised base Attack Damage.",
+      "playstyle": "Gilded into Devourer\u2019s and Transcendence. Qin\u2019s and Pendulum for shred. O-Bow and Deathbringer to finish. Keep vision up \u2014 wards, Sight, and Bifrost links feed the passive. Horn for clear and peel, Sight to light up the dive, ult when someone is already soft. Skills 4 > 2 > 1 > 3. Beads and Aegis.",
+      "starter_why": "Gilded Arrow \u2014 Carry farm into the vision power core.",
+      "relics_why": "Beads and Aegis \u2014 live through the horn channel and the ult dash.",
       "item_why": [
         {
-          "match": "thebes",
-          "why": "Assist stacks of Health and prots \u2014 you need a body for Sleepy naps and yawn channels."
-        },
-        {
-          "match": "genji",
-          "why": "Magical protections and cooldown so Yawn and Uppercut come up every fight."
-        },
-        {
-          "match": "alchemist",
-          "why": "Softer ability poke while you set roots and yawns in duo."
-        },
-        {
-          "match": "isolation",
-          "why": "Slow stick after Yawn so they can\u2019t walk out of Uppercut."
-        },
-        {
-          "match": "binding",
-          "why": "Prot shred on crowd-controlled targets \u2014 root or yawn into Binding feels nasty."
-        },
-        {
-          "match": "wyrmskin",
-          "why": "Physical shell when the enemy Carry is cooking your ADC."
-        }
-      ]
-    },
-    {
-      "id": "kumbha-rude-awakening-mid",
-      "god": "Kumbhakarna",
-      "role": "Mid",
-      "aspect": "Aspect of the Rude Awakening",
-      "patch": "OB48",
-      "patch_label": "OB48 \u00b7 Sleeping Giant",
-      "headline": "Rude Awakening Mid",
-      "tagline": "Yawn deals damage and spreads; Groggy hits harder without the root \u2014 sleepy mage bully.",
-      "hook_label": "New aspect \u00b7 damage yawn chain",
-      "ability_plain": "Aspect of the Rude Awakening flips the Support kit into a damage plan. Throw Back knocks gods back a short distance. Groggy Strike no longer roots but hits harder. Mighty Yawn no longer mesmerizes \u2014 it deals damage, then enemies yawn again shortly after and damage everyone around them. Sleepy and Epic Uppercut still give you the second life and the knock-up finisher. This Mid path is Book of Thoth into pen: you\u2019re a zone mage who chains yawns, not a Thebes peel bot.",
-      "playstyle": "Conduit \u2192 Thoth \u2192 Chronos\u2019 Pendant for yawn uptime. Desolation and Cosmic Horror for pen. Soul Reaver and Isolation to finish. Dash in with Throw Back, smash Groggy, drop Yawn for the bounce damage, ult when someone is already soft. Skills 4 > 1 > 2 > 3.",
-      "starter_why": "Conduit Gem \u2014 Mid starter into the Thoth bank for yawn damage.",
-      "relics_why": "Beads and Aegis \u2014 Mid peel; Sleepy is backup, not a plan to face-check every fight.",
-      "item_why": [
-        {
-          "match": "thoth",
-          "why": "Intelligence bank so Yawn chain damage and Uppercut actually chunk."
-        },
-        {
-          "match": "chronos",
-          "why": "Cooldown \u2014 more Yawns and Groggy smashes every rotate."
-        },
-        {
-          "match": "desolation",
-          "why": "Flat pen so the aspect damage plan punches tanks."
-        },
-        {
-          "match": "cosmic",
-          "why": "More pen and burst after the yawn bounce lands."
-        },
-        {
-          "match": "reaver",
-          "why": "Punishes high-HP targets once Uppercut and yawns have softened them."
-        },
-        {
-          "match": "isolation",
-          "why": "Slow stick so the second yawn bounce hits the same clump."
-        }
-      ]
-    },
-    {
-      "id": "sol-conflagration-mid",
-      "god": "Sol",
-      "role": "Mid",
-      "aspect": "Aspect of Conflagration",
-      "patch": "OB48",
-      "patch_label": "OB48 \u00b7 Sleeping Giant",
-      "headline": "Conflagration rework Mid",
-      "tagline": "Radiance is a placeable field; Stellar Burst can bounce into it for a second boom.",
-      "hook_label": "Aspect rework \u00b7 Radiance + Burst combo",
-      "ability_plain": "OB48 reworks Aspect of Conflagration. Radiance now lasts 6 seconds and can be cast up to 8m away \u2014 it no longer grows extra radius from Passive Heat. If Stellar Burst fully expands while a Radiance field is on the map, a projectile flies to that field and Burst goes off again there (two fields = two projectiles). Disapparate no longer leaves a trail. You\u2019re playing field + burst combo Mid, not the old heat-radius plan.",
-      "playstyle": "Conduit into Magus and Thoth. Chronos keeps Radiance and Burst ready. Desolation and Cosmic for pen. Isolation to hold people on the field. Drop Radiance on the wave or fight, expand Stellar Burst so it snaps to the field for the second boom. Skills 4 > 1 > 3 > 2.",
-      "starter_why": "Conduit Gem \u2014 Mid opener into the Magus/Thoth Conflagration core.",
-      "relics_why": "Beads and Aegis \u2014 you need to finish the Burst expand; dying mid-combo wastes the rework.",
-      "item_why": [
-        {
-          "match": "magus",
-          "why": "Magical shred so Radiance and the double Burst actually melt."
-        },
-        {
-          "match": "thoth",
-          "why": "Intelligence bank for both Burst explosions."
-        },
-        {
-          "match": "chronos",
-          "why": "Cooldown so Radiance fields are up for every Burst combo."
-        },
-        {
-          "match": "desolation",
-          "why": "Flat pen on the mage nuke plan."
-        },
-        {
-          "match": "cosmic",
-          "why": "More pen and burst when the second boom lands."
-        },
-        {
-          "match": "isolation",
-          "why": "Slow so enemies stay on the Radiance field for the snap Burst."
-        }
-      ]
-    },
-    {
-      "id": "nox-mid-ob48",
-      "god": "Nox",
-      "role": "Mid",
-      "aspect": null,
-      "patch": "OB48",
-      "patch_label": "OB48 \u00b7 Sleeping Giant",
-      "headline": "Faster Siphon Mid",
-      "tagline": "Siphon hits harder and comes out quicker; Night Terror initial scaling up \u2014 same candle Mid, sharper buttons.",
-      "hook_label": "Patch buff \u00b7 Siphon / Terror",
-      "ability_plain": "Base Nox Mid got real help in OB48. Siphon Darkness Intelligence scaling went 90% \u2192 100% and the activation delay dropped 0.7s \u2192 0.4s (cancel now respects CC immunity). Night Terror initial hit INT scaling 40% \u2192 50%. Shadow Lock DoT numbers were shuffled (slightly fewer ticks, a bit more per tick). Same candle Mid fantasy \u2014 lock, silence, ult \u2014 just snappier and meaner on the big buttons.",
-      "playstyle": "Conduit \u2192 Thoth \u2192 Chronos. Desolation and Cosmic for pen. Soul Reaver / Soul Gem to finish. Fight after a couple candles. Lock \u2192 faster Siphon \u2192 Night Terror. Skills 4 > 1 > 2 > 3. Beads and Aegis as usual.",
-      "starter_why": "Conduit Gem \u2014 Mid starter into candle Intelligence.",
-      "relics_why": "Beads and Aegis \u2014 live through Lock long enough to land the faster Siphon and Terror.",
-      "item_why": [
-        {
-          "match": "thoth",
-          "why": "Intelligence bank \u2014 Siphon\u2019s new 100% INT scaling loves this."
-        },
-        {
-          "match": "chronos",
-          "why": "Cooldown so Lock and Siphon are ready every rotate."
-        },
-        {
-          "match": "desolation",
-          "why": "Flat pen for Lock ticks and the stronger Terror opener."
-        },
-        {
-          "match": "cosmic",
-          "why": "More pen and burst after the silence lands."
-        },
-        {
-          "match": "reaver",
-          "why": "Punishes health bars after DoTs soften them."
-        },
-        {
-          "match": "soul gem",
-          "why": "Sustain and ability proc while you chain Lock into Siphon."
-        }
-      ]
-    },
-    {
-      "id": "cupid-love-support",
-      "god": "Cupid",
-      "role": "Support",
-      "aspect": "Aspect of Love",
-      "patch": "OB48",
-      "patch_label": "OB48 \u00b7 Sleeping Giant",
-      "headline": "Love heal Support",
-      "tagline": "Aspect of Love dropped the damage stacks and doubled healing \u2014 full Heart Bomb heals, enchanter path.",
-      "hook_label": "Patch buff \u00b7 Aspect of Love heals",
-      "ability_plain": "Aspect of Love no longer grants increased damage per Lovestruck stack \u2014 healing per stack went 2% \u2192 4%. Heart Bomb\u2019s initial heal is now full healing (was half). This is the enchanter Support read: stack Love for heals, bomb allies for real restore, peel with Thebes and Asclepius. You\u2019re not the crit Carry on this aspect anymore.",
-      "playstyle": "Selflessness into Lotus Sickle and Thebes. Phoenix for the panic shield. Transcendence / Midgardian / Asclepius for the heal shell. Sit on your Carry, stack Love, Heart Bomb when they take a spike. Skills 4 > 1 > 2 > 3.",
-      "starter_why": "Selflessness \u2014 Support income into the heal shell.",
-      "relics_why": "Beads and Aegis \u2014 live long enough for Love stacks and Heart Bomb to matter.",
-      "item_why": [
-        {
-          "match": "sickle",
-          "why": "Heal/share Support toy that rides the stronger Love healing."
-        },
-        {
-          "match": "thebes",
-          "why": "Assist HP/prot stacks while you body-block for Heart Bomb windows."
-        },
-        {
-          "match": "phoenix",
-          "why": "Panic Support active when the dive is already on your Carry."
+          "match": "devourer",
+          "why": "Lifesteal stacker so you can stay in lane while the passive ramps."
         },
         {
           "match": "transcendence",
-          "why": "Mana and power so you can keep stacking Love and bombing."
+          "why": "Mana and power bank \u2014 Bifrost hops and horn channels cost you uptime without it."
         },
         {
-          "match": "midgardian",
-          "why": "Slow people who auto your Carry during the heal window."
+          "match": "qin",
+          "why": "%HP shred once The Vigilant stacks are live into fat Supports."
         },
         {
-          "match": "asclepius",
-          "why": "Heal amp \u2014 the whole point of the Love buff this patch."
+          "match": "pendulum",
+          "why": "OB49 Strength bump \u2014 power ADC core that loves the passive STR grants."
+        },
+        {
+          "match": "odysseus",
+          "why": "Wave clear and poke while you set Bifrost and Sight."
+        },
+        {
+          "match": "deathbringer",
+          "why": "Crit finisher \u2014 your crit bonus is capped at 50%, so raw Strength still matters."
+        }
+      ]
+    },
+    {
+      "id": "heimdallr-vigilance-solo",
+      "god": "Heimdallr",
+      "role": "Solo",
+      "aspect": "Aspect of Vigilance",
+      "patch": "OB49",
+      "patch_label": "OB49 \u00b7 The Vigilant",
+      "headline": "Vigilance bruiser Solo",
+      "tagline": "Passive grants protections instead of Strength. Melee cleave basics, Sight pulls in, full horn heals.",
+      "hook_label": "New aspect \u00b7 prot melee Heim",
+      "ability_plain": "Aspect of Vigilance flips the Carry kit into a frontline plan. The Vigilant no longer gives Strength and Attack Damage \u2014 it grants Protections from vision stacks instead. Your basic attack becomes two cleaving melee hits plus a short-range projectile. Piercing Sight knocks enemies toward you. Gjallarhorn heals over time when you finish the channel. Same Bifrost map control and Through the Realms banish. You\u2019re a vision tank who pulls people in and horns for sustain, not a glass ADC.",
+      "playstyle": "Warrior\u2019s Axe into Shifter\u2019s and Genji. Phoenix Feather for the magic shell. Eye of the Storm and Avenging Blade for echo/pressure. Kinetic when they freefire. Keep vision of the enemy Solo and Mid so the prot stacks stay high. Sight to yank, full horn to heal, ult to delete the rotate. Skills 4 > 2 > 1 > 3.",
+      "starter_why": "Warrior\u2019s Axe \u2014 Solo opener into the Vigilance prot shell.",
+      "relics_why": "Beads and Aegis \u2014 finish the horn channel; dying mid-horn wastes the heal.",
+      "item_why": [
+        {
+          "match": "shifter",
+          "why": "Hybrid power/prot so you still hit while the passive loads protections."
+        },
+        {
+          "match": "genji",
+          "why": "Magical shell and cooldown for Sight and horn every wave."
+        },
+        {
+          "match": "phoenix",
+          "why": "OB49 Feather mprot bump \u2014 magic bulk on a vision tank."
+        },
+        {
+          "match": "eye of the storm",
+          "why": "Echo storm pressure while you hold the lane with Bifrost."
+        },
+        {
+          "match": "avenging",
+          "why": "Punish the person who just got yanked by Sight."
+        },
+        {
+          "match": "kinetic",
+          "why": "Freefire punish when the enemy Carry sits on you after a pull."
+        }
+      ]
+    },
+    {
+      "id": "hercules-solo-ob49",
+      "god": "Hercules",
+      "role": "Solo",
+      "aspect": null,
+      "patch": "OB49",
+      "patch_label": "OB49 \u00b7 The Vigilant",
+      "headline": "Harder Earthbreaker Solo",
+      "tagline": "Earthbreaker Strength scaling up; Mitigate Wounds attack speed up \u2014 same bull charge, meaner trades.",
+      "hook_label": "Patch buff \u00b7 Earthbreaker / Mitigate",
+      "ability_plain": "OB49 buffs base Hercules. Earthbreaker Strength scaling 65% \u2192 75%. Mitigate Wounds attack speed 15\u201325% \u2192 20\u201330%. Aspect of Preservation also got heal-per-stack and Plating bumps, but this Featured path is the classic Solo bully: Driving Strike into Earthbreaker, Mitigate for the AS window, then Apotheosis when they burn Beads.",
+      "playstyle": "Warrior\u2019s Axe into Shifter\u2019s and Genji. Binding for shred after the stun. Regrowth and Eye of the Storm for sustain pressure. Draconic for the hybrid shell. Stun \u2192 Earthbreaker wall \u2192 freefire with Mitigate up. Skills 4 > 1 > 2 > 3.",
+      "starter_why": "Warrior\u2019s Axe \u2014 Solo lane sustain into the buffed Earthbreaker plan.",
+      "relics_why": "Beads and Aegis \u2014 you need to finish the knockback combo; dying mid-charge wastes the buff.",
+      "item_why": [
+        {
+          "match": "shifter",
+          "why": "Power when healthy so the new Earthbreaker scaling actually chunks."
+        },
+        {
+          "match": "genji",
+          "why": "Magic prot and CDR so Driving Strike and Earthbreaker are up every wave."
+        },
+        {
+          "match": "binding",
+          "why": "Prot shred after the stun \u2014 Earthbreaker into Binding feels nasty."
+        },
+        {
+          "match": "regrowth",
+          "why": "Boots sustain so you can keep taking Mitigate trades."
+        },
+        {
+          "match": "eye of the storm",
+          "why": "Echo pressure while you sit in their face with Mitigate AS."
+        },
+        {
+          "match": "draconic",
+          "why": "Hybrid shell when both damage types are hitting the Solo."
+        }
+      ]
+    },
+    {
+      "id": "ravana-rakshasa-jungle",
+      "god": "Ravana",
+      "role": "Jungle",
+      "aspect": "Aspect of the Rakshasa King",
+      "patch": "OB49",
+      "patch_label": "OB49 \u00b7 The Vigilant",
+      "headline": "Rakshasa tempo Jungle",
+      "tagline": "Tenfold Manifestation cooldown 45s \u2192 30s; Chain of Blows now stacks movement speed \u2014 sticky king tempo.",
+      "hook_label": "Patch buff \u00b7 Tenfold / Chain MS",
+      "ability_plain": "Aspect of the Rakshasa King got real help in OB49. Tenfold Manifestation cooldown dropped 45s \u2192 30s \u2014 the enhanced-ability window is up way more often. Chain of Blows now grants 3% Movement Speed every 8 Combo stacks for 8s, stacking up to 3 times. You\u2019re a sustain assassin who chains enhanced buttons and runs people down, not a one-and-done gank bot.",
+      "playstyle": "Bumba\u2019s Golden Dagger into Jotunn\u2019s and Crusher. Heartseeker for the finish. Thebes / Contagion / Mystical for the sticky shell while Combo ramps. Clear, stack Combo for MS, pop Tenfold, dive. Skills 4 > 1 > 3 > 2.",
+      "starter_why": "Bumba\u2019s Golden Dagger \u2014 Jungle clear into the Rakshasa tempo plan.",
+      "relics_why": "Beads and Blink \u2014 gap close into Tenfold windows; Beads for the counter-CC.",
+      "item_why": [
+        {
+          "match": "jotunn",
+          "why": "Cooldown so Tenfold\u2019s new 30s window is ready every rotate."
+        },
+        {
+          "match": "crusher",
+          "why": "Pen and ability pressure on the enhanced-ability plan."
+        },
+        {
+          "match": "heartseeker",
+          "why": "Execute when Chain MS has already stuck you to the target."
+        },
+        {
+          "match": "thebes",
+          "why": "Assist stacks while you live through extended Combo fights."
+        },
+        {
+          "match": "contagion",
+          "why": "Soft punish freefire while you freefire them back \u2014 still useful, just fewer stacks after OB49."
+        },
+        {
+          "match": "mystical",
+          "why": "Aura tick damage while you stick with the new Chain MS stacks."
+        }
+      ]
+    },
+    {
+      "id": "sobek-prey-support",
+      "god": "Sobek",
+      "role": "Support",
+      "aspect": "Aspect of Prey",
+      "patch": "OB49",
+      "patch_label": "OB49 \u00b7 The Vigilant",
+      "headline": "Prey slap Support",
+      "tagline": "Aspect Tail Whip cooldown 13s \u2192 8s \u2014 slap, pluck, slap again before they leave the river.",
+      "hook_label": "Patch buff \u00b7 Prey Tail Whip CD",
+      "ability_plain": "Aspect of Prey\u2019s Tail Whip cooldown dropped from 13s to 8s in OB49. That\u2019s the whole story: the aspect slap is up almost every short trade. Charge from the grass, whip, Charge again, Sickening Strike for the anti-heal, then Lurking in the Waters when the collapse is real. You\u2019re a Contested peel bully with a much shorter slap timer.",
+      "playstyle": "Selflessness into Thebes and Prophetic. Gladiator\u2019s and Contagion for the freefire shell. Ethereal / Leviathan for magic bulk. Whip on cooldown in river fights \u2014 the 8s timer is the point. Skills 4 > 3 > 1 > 2.",
+      "starter_why": "Selflessness \u2014 Support income into the Prey slap shell.",
+      "relics_why": "Beads and Aegis \u2014 live through the pluck so the second whip lands.",
+      "item_why": [
+        {
+          "match": "thebes",
+          "why": "Assist HP/prot stacks while you body-block after every whip."
+        },
+        {
+          "match": "prophetic",
+          "why": "Hybrid shell that scales as the Contested fight goes long."
+        },
+        {
+          "match": "gladiator",
+          "why": "Ability pressure on a slap-every-8s Contested plan."
+        },
+        {
+          "match": "contagion",
+          "why": "Soft AA punish \u2014 max stacks are 8 now, still fine into freefire ADCs."
+        },
+        {
+          "match": "ethereal",
+          "why": "Health and INT so Sickening Strike and whip still hurt."
+        },
+        {
+          "match": "leviathan",
+          "why": "Magic bulk when Mid is cooking your duo."
         }
       ]
     }
   ],
-  "current_patch": "OB48",
-  "current_patch_title": "Sleeping Giant Update",
+  "current_patch": "OB49",
+  "current_patch_title": "The Vigilant Update",
   "overview": {
-    "headline": "OB48 \u00b7 Sleeping Giant Update",
-    "summary": "Kumbhakarna joins as a new Classic, Sol\u2019s Conflagration aspect got a real rework, and Nox / Love Cupid / Baron got sharper tools. Contagion and Kinetic were trimmed. Tap a chip for the short version.",
-    "disclaimer": "Early reads from the OB48 notes and our build model \u2014 ranked inspiration refresh is blocked (tracker 403), so ladder copy is still thin. Featured paths are guided ideas.",
+    "headline": "OB49 \u00b7 The Vigilant Update",
+    "summary": "Heimdallr joins as a new Classic with Aspect of Vigilance, Kumbha and Nox got another round of buffs, Hercules and Prey Sobek / Rakshasa Ravana sharpened up, and Contagion / Riptalon got trimmed while Demon Blade, Rage, and Pendulum picked up Strength. Tap a chip for the short version.",
+    "disclaimer": "Early reads from the OB49 notes and our build model \u2014 ranked inspiration refresh is blocked (tracker 403), so ladder copy is still thin. Featured paths are guided ideas.",
     "gods": [
+      {
+        "name": "Heimdallr",
+        "role": "Carry / Solo (Vigilance)",
+        "lean": "up",
+        "why": "Brand new Classic. Vision stacks feed Strength (or Protections on Aspect of Vigilance), Bifrost map control, Gjallarhorn cone, Through the Realms banish. Hotfix already bumped passive % and base AD."
+      },
       {
         "name": "Kumbhakarna",
         "role": "Support / Mid",
         "lean": "up",
-        "why": "Brand new Classic. Sleepy second life, yawn mesmerize (or damage on Rude Awakening), Epic Uppercut knock-up. Expect to see him everywhere while people learn the nap."
-      },
-      {
-        "name": "Sol",
-        "role": "Mid (Conflagration)",
-        "lean": "up",
-        "why": "Conflagration rework: placeable Radiance fields and Stellar Burst that can snap into those fields for a second explosion. Feels like a different aspect."
+        "why": "Groggy Strike damage and INT scaling up; Rude Awakening explosion damage and scaling up. Sleepy auras now keep working after the nap. Still the new Contested bully."
       },
       {
         "name": "Nox",
         "role": "Mid",
         "lean": "up",
-        "why": "Siphon scales harder and activates faster; Night Terror\u2019s opener scales more. Same candle Mid \u2014 snappier silence into ult."
+        "why": "Shadow Lock now ticks on apply (5 ticks); Siphon Darkness INT scaling 100% \u2192 110%. Candle Mid keeps climbing."
       },
       {
-        "name": "Cupid",
-        "role": "Support (Love)",
+        "name": "Hercules",
+        "role": "Solo",
         "lean": "up",
-        "why": "Aspect of Love dropped damage stacks and doubled heal stacks; Heart Bomb initial heal is full. Real enchanter path."
+        "why": "Earthbreaker Strength scaling 65% \u2192 75%; Mitigate Wounds AS up. Preservation aspect heal/Plating also bumped."
       },
       {
-        "name": "Baron Samedi",
-        "role": "Mid",
+        "name": "Ravana",
+        "role": "Jungle (Rakshasa King)",
         "lean": "up",
-        "why": "Vivid Gaze debuff lasts longer and scales harder with protections. Stickier setup mage."
+        "why": "Tenfold Manifestation CD 45s \u2192 30s; Chain of Blows now stacks movement speed. Sticky tempo king."
       },
       {
-        "name": "Cerberus",
-        "role": "Support (Souls)",
+        "name": "Sobek",
+        "role": "Support (Prey)",
         "lean": "up",
-        "why": "Aspect of Souls Ghastly Breath now has displacement immunity \u2014 harder to interrupt the breath."
+        "why": "Aspect of Prey Tail Whip CD 13s \u2192 8s. Slap cadence is the whole buff."
+      },
+      {
+        "name": "Aphrodite",
+        "role": "Mid (Heartbreak)",
+        "lean": "down",
+        "why": "Aspect of Heartbreak linked damage trimmed. Soften the link nuke."
+      },
+      {
+        "name": "Bacchus",
+        "role": "Support (Revelry)",
+        "lean": "down",
+        "why": "Aspect of Revelry duration and bonus damage cut. Shorter party window."
       },
       {
         "name": "Izanami",
-        "role": "Carry (Sickle)",
+        "role": "Carry",
         "lean": "down",
-        "why": "Sickle root smaller, Fade Away lost MS, Dark Portal softer, base AS/AD trimmed. Still playable \u2014 less free than launch."
+        "why": "Death Draws Nigh percent pen per stack down; Dark Portal base damage down. Another trim pass."
       },
       {
-        "name": "Da Ji",
-        "role": "Jungle",
+        "name": "Hades",
+        "role": "Solo / Support",
         "lean": "down",
-        "why": "Base One Thousand Cuts lost Strength scaling and mitigation. Aspect attack-item procs got a correctness buff, but base is softer."
+        "why": "Devour Souls heal INT scaling down; Pillar protections trimmed."
       },
       {
-        "name": "Ix Chel",
-        "role": "Mid",
+        "name": "Horus",
+        "role": "Solo / Support",
         "lean": "down",
-        "why": "Threads of Light costs more mana. Slightly greedier to spam."
+        "why": "Base Fracture cleave damage reduced."
       }
     ],
     "items": [
       {
-        "name": "Soul Reaver",
-        "lean": "watch",
-        "why": "OB48 added INT scaling on the item-health bonus, then a hotfix softened the %. Still a mage shred finisher \u2014 less free than launch notes."
+        "name": "Demon Blade",
+        "lean": "up",
+        "why": "Strength 30 \u2192 35; attack speed buff 30% \u2192 35%. Crit/AS physicals love it."
       },
       {
-        "name": "Qin\u2019s Blade",
-        "lean": "watch",
-        "why": "OB48 added AD/STR scaling on the item-health bonus, then a hotfix raised the AD/STR needed. Still shred into fat tanks \u2014 greedier than day-one."
+        "name": "Rage",
+        "lean": "up",
+        "why": "Strength 30 \u2192 35. Cheaper crit power bump."
+      },
+      {
+        "name": "Pendulum Blade",
+        "lean": "up",
+        "why": "Strength 30 \u2192 35. Power ADC / ability physical core."
       },
       {
         "name": "Contagion",
         "lean": "down",
-        "why": "Fewer stacks, less damage per stack, harder to stack from lifesteal. Still fine into AA freefire \u2014 worse as a greed core."
+        "why": "Max stacks 10 \u2192 8. Another trim after the OB48 cuts \u2014 still fine into freefire, worse as a greed core."
       },
       {
-        "name": "Kinetic Cuirass",
+        "name": "Riptalon",
         "lean": "down",
-        "why": "Needs 4 hits for the bonus instead of 3. Slower payoff in short trades."
+        "why": "No longer grants 10% Basic Attack Damage while above 50% Health. Big AA power item nerf."
       }
     ]
   }

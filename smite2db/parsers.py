@@ -350,18 +350,38 @@ def split_patch_changes(wikitext: str) -> list[dict[str, Any]]:
             # '''Sol''' (Aspect of Conflagration) - Rework
             bold = re.match(
                 r"^'{2,3}([^']+)'{2,3}\s*(?:\([^)]*\))?\s*(?:[-–—:]\s*.*)?$",
-                line,
+                line.strip(),
             )
             if bold:
                 _set_entity_from_title(bold.group(1))
                 continue
+        if not inline:
+            # OB49-style bullet entity headers: * '''Aphrodite''' / * '''Contagion'''
+            # Multi-name item lines (* '''A, B, C''') stay as change text under Item Balance.
+            bullet_bold = re.match(
+                r"^\*+\s*'{2,3}([^']+)'{2,3}\s*(?:\([^)]*\))?\s*(?:[-–—:]\s*.*)?$",
+                line.strip(),
+            )
+            if bullet_bold:
+                title = bullet_bold.group(1).strip()
+                # Keep parent god when notes bold ability / aspect release lines
+                # e.g. * '''Passive: The Vigilant''' / * '''Aspect of Vigilance releasing…'''
+                if re.match(
+                    r"^(Passive|Ability\s*\d|Ultimate(?:\s+Ability)?)\b",
+                    title,
+                    re.I,
+                ) or re.search(r"\breleasing\b", title, re.I):
+                    continue
+                if "," not in title and " and " not in title.lower():
+                    _set_entity_from_title(title)
+                    continue
         if not inline:
             # Bare god/item header when wiki drops bold: Izanami
             bare = re.match(r"^([A-Za-z][A-Za-z0-9'’ .\-]{1,40})$", line.strip())
             if bare and not line.strip().startswith("*") and not line.strip().startswith("="):
                 title = _strip_title(bare.group(1))
                 if title and len(title) >= 2 and not re.search(
-                    r"^(buffs?|nerfs?|general|echo item pass|gameplay|ui|bug|contents)\b",
+                    r"^(buffs?|nerfs?|general|echo item pass|gameplay|ui|bug|contents|buffs)\b",
                     title,
                     re.I,
                 ):

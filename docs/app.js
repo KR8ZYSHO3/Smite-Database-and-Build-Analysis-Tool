@@ -1973,7 +1973,7 @@ function matchItemWhy(itemName, whyList) {
 
 function featuredCurrentPatch() {
   const data = state.featured_builds || {};
-  return String(data.current_patch || "OB48").toUpperCase();
+  return String(data.current_patch || "OB49").toUpperCase();
 }
 
 function featuredEntryPatch(entry) {
